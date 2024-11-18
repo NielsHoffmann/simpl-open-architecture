@@ -59,4 +59,16 @@
         xsi:type="archimate:SystemSoftware"
         href="SystemSoftware_id-bd21182811a543d5a73a1ac23113ce0d.xml#id-bd21182811a543d5a73a1ac23113ce0d"/>
   </children>
+  <children
+      xsi:type="archimate:DiagramModelArchimateObject"
+      id="id-d233c76e975a4dcdbd4c7488c684070d">
+    <bounds
+        x="708"
+        y="240"
+        width="205"
+        height="97"/>
+    <archimateElement
+        xsi:type="archimate:ApplicationComponent"
+        href="ApplicationComponent_id-31e0653952df4bc89d0d764b66d810bd.xml#id-31e0653952df4bc89d0d764b66d810bd"/>
+  </children>
 </archimate:ArchimateDiagramModel>
