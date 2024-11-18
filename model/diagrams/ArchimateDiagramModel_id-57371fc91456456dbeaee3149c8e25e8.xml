@@ -16,6 +16,15 @@
           xsi:type="archimate:RealizationRelationship"
           href="RealizationRelationship_id-759903f0278b45dfad969972224e6175.xml#id-759903f0278b45dfad969972224e6175"/>
     </sourceConnections>
+    <sourceConnections
+        xsi:type="archimate:DiagramModelArchimateConnection"
+        id="id-ffb6ada7d90b49b29ec793a5b1d82ffa"
+        source="id-948c173b5829454b85c41a98de9148ec"
+        target="id-d233c76e975a4dcdbd4c7488c684070d">
+      <archimateRelationship
+          xsi:type="archimate:TriggeringRelationship"
+          href="TriggeringRelationship_id-e427415b07f24eefa5b5ddbee36a80ad.xml#id-e427415b07f24eefa5b5ddbee36a80ad"/>
+    </sourceConnections>
     <bounds
         x="342"
         y="240"
@@ -61,7 +70,8 @@
   </children>
   <children
       xsi:type="archimate:DiagramModelArchimateObject"
-      id="id-d233c76e975a4dcdbd4c7488c684070d">
+      id="id-d233c76e975a4dcdbd4c7488c684070d"
+      targetConnections="id-ffb6ada7d90b49b29ec793a5b1d82ffa">
     <bounds
         x="708"
         y="240"
