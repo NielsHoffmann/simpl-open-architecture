@@ -71,4 +71,16 @@
         xsi:type="archimate:ApplicationComponent"
         href="ApplicationComponent_id-31e0653952df4bc89d0d764b66d810bd.xml#id-31e0653952df4bc89d0d764b66d810bd"/>
   </children>
+  <children
+      xsi:type="archimate:DiagramModelArchimateObject"
+      id="id-c761afc9b3e74a84822d7847461e4539">
+    <bounds
+        x="720"
+        y="63"
+        width="205"
+        height="97"/>
+    <archimateElement
+        xsi:type="archimate:ApplicationComponent"
+        href="ApplicationComponent_id-85ebe9ec532d4f119f15e7f32d1b4310.xml#id-85ebe9ec532d4f119f15e7f32d1b4310"/>
+  </children>
 </archimate:ArchimateDiagramModel>
