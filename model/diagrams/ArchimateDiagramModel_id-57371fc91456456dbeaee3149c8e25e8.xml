@@ -5,8 +5,7 @@
     id="id-57371fc91456456dbeaee3149c8e25e8">
   <children
       xsi:type="archimate:DiagramModelArchimateObject"
-      id="id-948c173b5829454b85c41a98de9148ec"
-      targetConnections="id-b795ae8aacec484298b602757db58cfd">
+      id="id-948c173b5829454b85c41a98de9148ec">
     <sourceConnections
         xsi:type="archimate:DiagramModelArchimateConnection"
         id="id-2f37ec9a3c074441a5a0ad31f0d468ff"
@@ -46,27 +45,6 @@
     <archimateElement
         xsi:type="archimate:BusinessService"
         href="BusinessService_id-59dc86df43ca4fb58fed71256e96cb94.xml#id-59dc86df43ca4fb58fed71256e96cb94"/>
-  </children>
-  <children
-      xsi:type="archimate:DiagramModelArchimateObject"
-      id="id-a092cfa68e174e249aa97b876fa89f01">
-    <sourceConnections
-        xsi:type="archimate:DiagramModelArchimateConnection"
-        id="id-b795ae8aacec484298b602757db58cfd"
-        source="id-a092cfa68e174e249aa97b876fa89f01"
-        target="id-948c173b5829454b85c41a98de9148ec">
-      <archimateRelationship
-          xsi:type="archimate:RealizationRelationship"
-          href="RealizationRelationship_id-714c7a426368460fa7d8c982a1867d9f.xml#id-714c7a426368460fa7d8c982a1867d9f"/>
-    </sourceConnections>
-    <bounds
-        x="385"
-        y="468"
-        width="120"
-        height="55"/>
-    <archimateElement
-        xsi:type="archimate:SystemSoftware"
-        href="SystemSoftware_id-bd21182811a543d5a73a1ac23113ce0d.xml#id-bd21182811a543d5a73a1ac23113ce0d"/>
   </children>
   <children
       xsi:type="archimate:DiagramModelArchimateObject"
