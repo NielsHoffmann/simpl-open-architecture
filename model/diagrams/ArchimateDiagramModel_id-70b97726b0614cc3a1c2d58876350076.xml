@@ -510,6 +510,10 @@
       <features
           name="labelExpression"
           value="15"/>
+      <bendpoints
+          startX="-12"
+          startY="117"
+          endY="-75"/>
       <archimateRelationship
           xsi:type="archimate:TriggeringRelationship"
           href="TriggeringRelationship_id-e5dc0253214143f482ce3628487b8766.xml#id-e5dc0253214143f482ce3628487b8766"/>
