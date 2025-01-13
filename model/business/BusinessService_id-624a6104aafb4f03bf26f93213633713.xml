@@ -1,0 +1,5 @@
+<archimate:BusinessService
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Blockchain"
+    id="id-624a6104aafb4f03bf26f93213633713"
+    documentation="https://confluence.simplprogramme.eu/display/SIMPL/Annex+6+-+Architecture+building+blocks&#xD;&#xA;Simpl will provide blockchain services to enable building applications where a &#xD;&#xA;decentralised, shared system of records is needed. Its most important advantages are &#xD;&#xA;data integrity, reliability, the speed of the storage, immutability and transparency, &#xD;&#xA;therefore, it is ideal for, for example, recording logs for audit and regulatory &#xD;&#xA;compliance or documenting payments"/>

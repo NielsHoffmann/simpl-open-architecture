@@ -1,0 +1,5 @@
+<archimate:BusinessService
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Microfrontend Framework"
+    id="id-09eb5fcc4daf4e6f927e458cf520cea0"
+    documentation="https://confluence.simplprogramme.eu/display/SIMPL/Annex+6+-+Architecture+building+blocks&#xD;&#xA;Micro frontends allow to break down a frontend application into smaller, independent pieces that can each be developed, deployed, and scaled separately.&#xD;&#xA;"/>

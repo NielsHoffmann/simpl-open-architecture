@@ -1,0 +1,5 @@
+<archimate:BusinessService
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Performance"
+    id="id-5a699105f1f74133a4040d00492c84c3"
+    documentation="Allows the analysis of the performance of each of the functionalities to serve as a &#xD;&#xA;source for the general report building block. Along with the monitoring block, provides &#xD;&#xA;past performance and history records of the metrics gathered at the monitoring stage."/>

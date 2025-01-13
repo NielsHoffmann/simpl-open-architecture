@@ -1,0 +1,5 @@
+<archimate:BusinessService
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="AI Provisioning"
+    id="id-9f032ceeb92349978e5b7ad5e902d6e5"
+    documentation="https://confluence.simplprogramme.eu/display/SIMPL/Annex+6+-+Architecture+building+blocks&#xD;&#xA;Simpl may provide abstractions to allow for a simple deployment and execution of &#xD;&#xA;AI models. The end users may select from the AI services provided through the SMP &#xD;&#xA;and use them to gain insights from their own data set(s). Many solutions can be found &#xD;&#xA;in the LF &amp; AI landscape founded by Linux, for instance TensorFlow"/>

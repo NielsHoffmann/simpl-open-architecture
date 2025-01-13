@@ -1,0 +1,5 @@
+<archimate:BusinessService
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Performance Usage"
+    id="id-687c903e827d4135a8646111016b06c0"
+    documentation="Creates reports and supervises the use of the global SMP platform in both the &#xD;&#xA;infrastructure and data layer by the consumers and providers"/>

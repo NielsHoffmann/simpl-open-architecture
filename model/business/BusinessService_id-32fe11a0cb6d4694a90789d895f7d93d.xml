@@ -1,0 +1,5 @@
+<archimate:BusinessService
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Firewall"
+    id="id-32fe11a0cb6d4694a90789d895f7d93d"
+    documentation="https://confluence.simplprogramme.eu/display/SIMPL/Annex+6+-+Architecture+building+blocks&#xD;&#xA;This building block allows the creation of firewall rules in order to restrict the inbound &#xD;&#xA;and outbound traffic of the private networks. It provides an additional protection layer &#xD;&#xA;on top of identity and access management"/>

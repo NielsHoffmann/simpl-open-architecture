@@ -1,0 +1,5 @@
+<archimate:BusinessService
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Usage Contract"
+    id="id-5cff67575a974ace94761fed35ecc0a7"
+    documentation="https://confluence.simplprogramme.eu/display/SIMPL/Annex+6+-+Architecture+building+blocks&#xD;&#xA;&#x9;&#xD;&#xA;It administrates the types of resources that will be provided to the consumers by the resources providers, and the conditions which consumers must adhere to."/>

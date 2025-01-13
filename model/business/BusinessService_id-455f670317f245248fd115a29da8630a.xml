@@ -1,0 +1,5 @@
+<archimate:BusinessService
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Data Quality Rules"
+    id="id-455f670317f245248fd115a29da8630a"
+    documentation="https://confluence.simplprogramme.eu/display/SIMPL/Annex+6+-+Architecture+building+blocks&#xD;&#xA;The consumers can assess the data quality of the offered data. The data quality will be &#xD;&#xA;described in the data catalogue according to certain data quality rules. These rules can &#xD;&#xA;contain attributes like data accuracy, whether data is complete, up to date, or &#xD;&#xA;available"/>

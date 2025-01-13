@@ -1,0 +1,5 @@
+<archimate:BusinessService
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="License Asset Management"
+    id="id-77b3fbf543b2487b9c10570b7ebb9e2b"
+    documentation="https://confluence.simplprogramme.eu/display/SIMPL/Annex+6+-+Architecture+building+blocks&#xD;&#xA;Administrates any topic related to recommended licenses by both Simpl-Open and the Members States, compatibility and harmonization between the different data spaces."/>

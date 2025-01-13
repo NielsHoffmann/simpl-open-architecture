@@ -1,0 +1,5 @@
+<archimate:BusinessService
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Time Series Database"
+    id="id-cd9d2f7b6d51446abb72d92bbf867047"
+    documentation="https://confluence.simplprogramme.eu/display/SIMPL/Annex+6+-+Architecture+building+blocks&#xD;&#xA;Databases designed specifically for the storage and retrieval of data associated with a &#xD;&#xA;timestamp (time series data). These databases are typically the most suitable for &#xD;&#xA;storing sensor data, as they can compress, manage and summarize the time series &#xD;&#xA;data, and handle time-aware queries. As this type of data is useful for monitoring and &#xD;&#xA;reporting capabilities, tools like Prometheus and Graphana combined become a &#xD;&#xA;powerful stack for this purpose"/>

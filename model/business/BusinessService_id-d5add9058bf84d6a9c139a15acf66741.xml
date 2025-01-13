@@ -1,0 +1,5 @@
+<archimate:BusinessService
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Anonymisation"
+    id="id-d5add9058bf84d6a9c139a15acf66741"
+    documentation="https://confluence.simplprogramme.eu/display/SIMPL/Annex+6+-+Architecture+building+blocks&#xD;&#xA;To ensure the privacy of data subject, data possibly has to be anonymised before it can &#xD;&#xA;be shared to certain data consumers. This anonymisation typically involves aggregating &#xD;&#xA;data from multiple data subjects such that individual records cannot be recovered."/>

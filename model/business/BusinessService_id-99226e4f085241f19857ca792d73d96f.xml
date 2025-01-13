@@ -1,0 +1,5 @@
+<archimate:BusinessService
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="SQL Database"
+    id="id-99226e4f085241f19857ca792d73d96f"
+    documentation="https://confluence.simplprogramme.eu/display/SIMPL/Annex+6+-+Architecture+building+blocks&#xD;&#xA;Standard relational databases. These are the most suitable option for storing primarily &#xD;&#xA;structured, transaction-oriented data, in case the structure does not change frequently &#xD;&#xA;and when the data integrity is important. The database options provided by the SMP &#xD;&#xA;can be open-source or commercially licensed. A relevant tool example include MySQL &#xD;&#xA;as the most prominent open source solution in the current market."/>

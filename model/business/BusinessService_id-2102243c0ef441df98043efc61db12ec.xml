@@ -1,0 +1,5 @@
+<archimate:BusinessService
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="HPC"
+    id="id-2102243c0ef441df98043efc61db12ec"
+    documentation="https://confluence.simplprogramme.eu/display/SIMPL/Annex+6+-+Architecture+building+blocks&#xD;&#xA;In a later phase, Simpl will provide high performance computing power to enable &#xD;&#xA;parallel data processing and the conduction of complex, resource-intensive &#xD;&#xA;calculations."/>

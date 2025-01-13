@@ -1,0 +1,5 @@
+<archimate:BusinessService
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Policy Enforcement"
+    id="id-b3977e35388642a6b0f88a8748b102fb"
+    documentation="https://confluence.simplprogramme.eu/display/SIMPL/Annex+6+-+Architecture+building+blocks&#xD;&#xA;&#xD;&#xA;This building block ensures that all usage policies are effectively enforced within the data spaces."/>

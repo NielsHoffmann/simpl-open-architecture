@@ -1,0 +1,5 @@
+<archimate:BusinessService
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Message Busses"
+    id="id-f4ac5729dcee40e3b5a120c2d6fa948b"
+    documentation="https://confluence.simplprogramme.eu/display/SIMPL/Annex+6+-+Architecture+building+blocks&#xD;&#xA;The messaging busses mediate the message exchange between different systems via &#xD;&#xA;a shared set of interfaces (message bus). The sender may publish messages on a queue, &#xD;&#xA;which will be transferred to the subscribing receiver(s). Apache Kafka is a relevant &#xD;&#xA;solution that specifically implements a messaging system as described"/>

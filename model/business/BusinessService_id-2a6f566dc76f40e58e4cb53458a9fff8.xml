@@ -1,0 +1,5 @@
+<archimate:BusinessService
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Search Engine"
+    id="id-2a6f566dc76f40e58e4cb53458a9fff8"
+    documentation="The federated catalogue mentioned above implement query algorithms to facilitate &#xD;&#xA;filtering to make it possible to find the best assets based on query parameters and &#xD;&#xA;matching metadata descriptions&#xD;&#xA;&#xD;&#xA;https://confluence.simplprogramme.eu/display/SIMPL/Annex+6+-+Architecture+building+blocks"/>

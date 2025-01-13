@@ -1,0 +1,5 @@
+<archimate:BusinessService
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Data Profiling"
+    id="id-02850d00ba7441b5ad2e2653676ce1e2"
+    documentation="https://confluence.simplprogramme.eu/display/SIMPL/Annex+6+-+Architecture+building+blocks&#xD;&#xA;Data profiling is essentially the execution of the data governance strategy. It involves &#xD;&#xA;collecting descriptive statistics on the data, collecting data types, tagging data with &#xD;&#xA;keywords, and other steps. It helps in analysing data, implementing a data governance &#xD;&#xA;strategy, and determining data quality."/>

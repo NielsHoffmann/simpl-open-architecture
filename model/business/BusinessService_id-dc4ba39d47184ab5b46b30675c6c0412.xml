@@ -1,0 +1,5 @@
+<archimate:BusinessService
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="User Roles"
+    id="id-dc4ba39d47184ab5b46b30675c6c0412"
+    documentation="https://confluence.simplprogramme.eu/display/SIMPL/Annex+6+-+Architecture+building+blocks&#xD;&#xA;&#xD;&#xA;The roles needed to grant permissions and access to determined building blocks within Simpl-Open are assigned at this stage of the Access Control &amp; Trust. Common roles across Simpl-Open enabled data spaces will provide interoperability."/>

@@ -1,0 +1,5 @@
+<archimate:BusinessService
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Federation Orchestration"
+    id="id-75534920999440c4a3958db817467661"
+    documentation="https://confluence.simplprogramme.eu/display/SIMPL/Annex+6+-+Architecture+building+blocks&#xD;&#xA;Provides the means to connect resources in a service network. Manages the operation &#xD;&#xA;of networks including processes for monitoring, runtime issues, evaluation, etc. to &#xD;&#xA;meet the main principles of interoperability and federation. It also configures the &#xD;&#xA;system components of the SMP network to smoothly collaborate in a data space."/>

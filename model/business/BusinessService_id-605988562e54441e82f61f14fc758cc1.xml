@@ -1,0 +1,5 @@
+<archimate:BusinessService
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Distribution Execution"
+    id="id-605988562e54441e82f61f14fc758cc1"
+    documentation="Infrastructure management &#xD;&#xA;The infrastructure management runs and clusters the underlying networked &#xD;&#xA;computers from different providers to create the impression that a single and reliable &#xD;&#xA;machine is processing the computations. It allows computations to be executed close &#xD;&#xA;to where the data is located&#xD;&#xA;&#xD;&#xA;https://confluence.simplprogramme.eu/display/SIMPL/Annex+6+-+Architecture+building+blocks&#xD;&#xA;As Simpl-Open connects data, applications and infrastructure, it should enable a distributed execution of algorithms. This building block manages the distribution of the data assets in such process."/>

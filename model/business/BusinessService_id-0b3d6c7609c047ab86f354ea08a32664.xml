@@ -1,0 +1,5 @@
+<archimate:BusinessService
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Performance Monitoring"
+    id="id-0b3d6c7609c047ab86f354ea08a32664"
+    documentation="As a previous stage to the performance reporting building block, usage and service &#xD;&#xA;availability performance is monitored in a real-time basis to feed the information sets &#xD;&#xA;needed by the reporting block"/>

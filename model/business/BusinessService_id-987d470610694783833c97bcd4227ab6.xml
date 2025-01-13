@@ -1,0 +1,5 @@
+<archimate:BusinessService
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Data Streaming"
+    id="id-987d470610694783833c97bcd4227ab6"
+    documentation="https://confluence.simplprogramme.eu/display/SIMPL/Annex+6+-+Architecture+building+blocks&#xD;&#xA;Data streaming concerns a specific use case where the data exchange is not a singular &#xD;&#xA;occurrence, but should happen periodically. Small chunks of data are continuously &#xD;&#xA;being transmitted from provider to consumer. Possible sources for data streaming can &#xD;&#xA;be sensors or server logs. The use of data streaming typically coincides with real-time &#xD;&#xA;and near real-time data processing."/>

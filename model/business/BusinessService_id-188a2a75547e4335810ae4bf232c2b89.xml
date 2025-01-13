@@ -1,0 +1,5 @@
+<archimate:BusinessService
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="VPN"
+    id="id-188a2a75547e4335810ae4bf232c2b89"
+    documentation="https://confluence.simplprogramme.eu/display/SIMPL/Annex+6+-+Architecture+building+blocks&#xD;&#xA;Virtual private networks may be created in order to protect the data traffic of the &#xD;&#xA;middleware from external threats. The VPNs are also to be used to transfer data or &#xD;&#xA;applications within and across data spaces over the public internet"/>

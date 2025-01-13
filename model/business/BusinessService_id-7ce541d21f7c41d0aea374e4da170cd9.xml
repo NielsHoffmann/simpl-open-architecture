@@ -1,0 +1,5 @@
+<archimate:BusinessService
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Usage Policies"
+    id="id-7ce541d21f7c41d0aea374e4da170cd9"
+    documentation="Integration of usage control capabilities regarding the policies that can be defined in &#xD;&#xA;the environment. These policies will describe the terms and conditions under which &#xD;&#xA;apps, data or infra can be used on the consumer side&#xD;&#xA;&#xD;&#xA;&#xD;&#xA;https://confluence.simplprogramme.eu/display/SIMPL/Infrastructure+Usage&#xD;&#xA;2 types of usage policy are considered, which can be technically enforced and billed:&#xD;&#xA;&#xD;&#xA;Based on duration (e.g. access to a VM for 7 days);&#xD;&#xA;Based on resource utilisation (e.g. CPU, RAM, storage, bandwidth).&#xD;&#xA;In the first case, monitoring the status of the infrastructure resource is sufficient and in the second case, it requires access to infrastructure metrics of the resource."/>

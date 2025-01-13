@@ -1,0 +1,5 @@
+<archimate:BusinessService
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Data Lineage"
+    id="id-70dbb0e8a5284bcda01b6edf2c7ce202"
+    documentation="https://confluence.simplprogramme.eu/display/SIMPL/Annex+6+-+Architecture+building+blocks&#xD;&#xA;To monitor and ensure data integrity, tracking errors during data processing, it must &#xD;&#xA;be possible to show the complete flow of the data, from start to finish. Data lineage &#xD;&#xA;provides a complete overview of the actions that have been taken on the data by all &#xD;&#xA;participants."/>

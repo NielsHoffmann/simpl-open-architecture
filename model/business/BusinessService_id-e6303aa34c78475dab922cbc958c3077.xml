@@ -1,0 +1,5 @@
+<archimate:BusinessService
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Distributed Management"
+    id="id-e6303aa34c78475dab922cbc958c3077"
+    documentation="As the SMP connects data, applications and infrastructure, it should enable a &#xD;&#xA;distributed execution of algorithms. This building block manages the distribution of the &#xD;&#xA;data assets in such process.&#xD;&#xA;"/>

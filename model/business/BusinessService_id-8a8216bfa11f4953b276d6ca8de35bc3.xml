@@ -1,0 +1,5 @@
+<archimate:BusinessService
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Data Store connector"
+    id="id-8a8216bfa11f4953b276d6ca8de35bc3"
+    documentation="https://confluence.simplprogramme.eu/display/SIMPL/Annex+6+-+Architecture+building+blocks&#xD;&#xA;The data store connector foresees the integration with the internal data federation of &#xD;&#xA;a data provider. This connector foresees integrations with multiple popular data &#xD;&#xA;management solutions, such as NTFS file systems, MySQL or PostgreSQL relational &#xD;&#xA;databases, MongoDB key-value databases, …"/>

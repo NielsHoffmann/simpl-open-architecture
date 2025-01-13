@@ -1,0 +1,5 @@
+<archimate:BusinessService
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Configuration Service"
+    id="id-c74d8a564d0d4f908d580a5ada99247b"
+    documentation="https://confluence.simplprogramme.eu/display/SIMPL/Annex+6+-+Architecture+building+blocks&#xD;&#xA;This building block provides the necessary feature to configure all the other building blocks of Simpl-Open.&#xD;&#xA;"/>

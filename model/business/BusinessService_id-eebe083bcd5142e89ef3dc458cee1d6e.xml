@@ -1,0 +1,5 @@
+<archimate:BusinessService
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Infrastructure Orchestration"
+    id="id-eebe083bcd5142e89ef3dc458cee1d6e"
+    documentation="https://confluence.simplprogramme.eu/display/SIMPL/Annex+6+-+Architecture+building+blocks&#xD;&#xA;This building block is responsible for automating the provisioning of the infrastructure &#xD;&#xA;services needed for the computations conducted on the middleware. It allows the &#xD;&#xA;various infrastructure providers to interconnect and exposes them via a standard &#xD;&#xA;interface"/>
