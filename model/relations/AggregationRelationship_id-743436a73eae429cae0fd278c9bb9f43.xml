@@ -1,0 +1,11 @@
+<archimate:AggregationRelationship
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    id="id-743436a73eae429cae0fd278c9bb9f43">
+  <source
+      xsi:type="archimate:Grouping"
+      href="Grouping_id-8a640711e5fc47afa7424b1837816f96.xml#id-8a640711e5fc47afa7424b1837816f96"/>
+  <target
+      xsi:type="archimate:Grouping"
+      href="Grouping_id-4241f26446e04fa89602d32ea1b0bed7.xml#id-4241f26446e04fa89602d32ea1b0bed7"/>
+</archimate:AggregationRelationship>

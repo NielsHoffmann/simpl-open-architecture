@@ -1,0 +1,5 @@
+<archimate:BusinessService
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Incident Response"
+    id="id-94b5dfcbb43b415c936d46fc4d8a0bba"
+    documentation="Coordination at the administration layer will give a response to security incidents with &#xD;&#xA;proper procedures to restore full SMP functionality as soon as possible"/>

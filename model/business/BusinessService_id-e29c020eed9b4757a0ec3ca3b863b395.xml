@@ -1,0 +1,5 @@
+<archimate:BusinessService
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Data Analytics"
+    id="id-e29c020eed9b4757a0ec3ca3b863b395"
+    documentation="https://confluence.simplprogramme.eu/display/SIMPL/Annex+6+-+Architecture+building+blocks&#xD;&#xA;Simpl provides access to basic data processing tools like Hadoop Ecosystem, Spark &#xD;&#xA;and Jupyter notebook to create scripts for processing data and execute this scripts on &#xD;&#xA;shared data. "/>

@@ -1,0 +1,5 @@
+<archimate:BusinessService
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Onboarding"
+    id="id-1484dd300d954324b7e0e07b53915065"
+    documentation="https://confluence.simplprogramme.eu/display/SIMPL/Annex+6+-+Architecture+building+blocks&#xD;&#xA;&#xD;&#xA;Provides the necessary features to submit/review/approve onboarding requests and deliver to the applicant the necessary security credentials to join a data space."/>

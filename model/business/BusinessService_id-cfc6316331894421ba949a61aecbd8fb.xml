@@ -1,0 +1,5 @@
+<archimate:BusinessService
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="QoS Metrics &amp; Alerts"
+    id="id-cfc6316331894421ba949a61aecbd8fb"
+    documentation="Monitoring supervision will be reflected in a functionality that gathers metrics and &#xD;&#xA;gives alerts regarding the general state of the SMP in terms of data, app and infra &#xD;&#xA;usage, providing information about the quality of service that is being given."/>

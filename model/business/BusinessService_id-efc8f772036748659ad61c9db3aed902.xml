@@ -1,0 +1,5 @@
+<archimate:BusinessService
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Data Visualisation"
+    id="id-efc8f772036748659ad61c9db3aed902"
+    documentation="https://confluence.simplprogramme.eu/display/SIMPL/Annex+6+-+Architecture+building+blocks&#xD;&#xA;Simpl provides access to open-source data visualizations tools like d3.js or leaflet"/>

@@ -1,0 +1,5 @@
+<archimate:BusinessService
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Energy Metrics &amp; Alerts"
+    id="id-0aaf60a3ba624505a3cafcc9dbe5cbc2"
+    documentation="Monitoring supervision will be reflected in a functionality that gathers metrics and &#xD;&#xA;gives alerts regarding the general state of the SMP in terms of data, app and infra usage &#xD;&#xA;in order to optimize energy usage and meet sustainability goals"/>

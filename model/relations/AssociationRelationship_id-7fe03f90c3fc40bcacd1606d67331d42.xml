@@ -1,0 +1,12 @@
+<archimate:AssociationRelationship
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Tier II IAA"
+    id="id-7fe03f90c3fc40bcacd1606d67331d42">
+  <source
+      xsi:type="archimate:Grouping"
+      href="Grouping_id-d226ce0e9a704317a93d4de99b9797b5.xml#id-d226ce0e9a704317a93d4de99b9797b5"/>
+  <target
+      xsi:type="archimate:Capability"
+      href="Capability_id-eaea8dca6bcf40da83f637a53cdd4d5c.xml#id-eaea8dca6bcf40da83f637a53cdd4d5c"/>
+</archimate:AssociationRelationship>

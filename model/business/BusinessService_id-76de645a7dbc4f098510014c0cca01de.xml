@@ -1,0 +1,5 @@
+<archimate:BusinessService
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Serverless Computing"
+    id="id-76de645a7dbc4f098510014c0cca01de"
+    documentation="https://confluence.simplprogramme.eu/display/SIMPL/Annex+6+-+Architecture+building+blocks&#xD;&#xA;Serverless computing abstracts away most of the OS configuration, maintenance tasks, &#xD;&#xA;and notion of the underlying instances that software runs on. The SMP offers &#xD;&#xA;serverless computing services provided by the infrastructure."/>

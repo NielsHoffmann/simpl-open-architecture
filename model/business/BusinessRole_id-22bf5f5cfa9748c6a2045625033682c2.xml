@@ -1,0 +1,5 @@
+<archimate:BusinessRole
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Participant"
+    id="id-22bf5f5cfa9748c6a2045625033682c2"
+    documentation="https://confluence.simplprogramme.eu/display/SIMPL/Actors&#xD;&#xA;&#xD;&#xA;https://dssc.eu/space/Glossary/176554052/2.+Core+Concepts&#xD;&#xA;https://confluence.simplprogramme.eu/display/SIMPL/Annex+1+-+Glossary+of+Terms&#xD;&#xA;A party that has committed to the governance framework of a particular data space and may have one or more roles in it."/>

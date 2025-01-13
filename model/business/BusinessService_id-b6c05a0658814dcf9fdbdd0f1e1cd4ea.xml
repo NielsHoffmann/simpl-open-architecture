@@ -1,0 +1,5 @@
+<archimate:BusinessService
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Encryption"
+    id="id-b6c05a0658814dcf9fdbdd0f1e1cd4ea"
+    documentation="https://confluence.simplprogramme.eu/display/SIMPL/Annex+6+-+Architecture+building+blocks&#xD;&#xA;Supports the creation and management of encryption and decryption, as well as key &#xD;&#xA;management in secure vaults.&#xD;&#xA;"/>

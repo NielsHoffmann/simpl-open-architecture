@@ -1,0 +1,5 @@
+<archimate:BusinessService
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Metadata Description"
+    id="id-b04aa5d2ba8740a5bdefb94c49a33eae"
+    documentation="Assets need a metadata description to be discoverable by consumers. This &#xD;&#xA;metadata description informs application consumers about the content of the &#xD;&#xA;application, as well as its location, author, usage policy, &#xD;&#xA;&#xD;&#xA;The metadata descriptions make the search for the infrastructure components easier &#xD;&#xA;and user-friendly by giving the opportunity for the user to retrieve the infrastructure &#xD;&#xA;services by searching for the metadata (e.g., keywords in the description, the &#xD;&#xA;author/publisher of the infrastructure, the compute power of the provided &#xD;&#xA;infrastructure, …)&#xD;&#xA;&#xD;&#xA;https://confluence.simplprogramme.eu/display/SIMPL/Annex+6+-+Architecture+building+blocks&#xD;&#xA;Resources (data, application and infrastructure) need a metadata description to be discoverable by consumers. This metadata description informs consumers about the content of the resource, as well as its location, author, usage policy, etc."/>

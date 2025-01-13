@@ -1,0 +1,5 @@
+<archimate:BusinessService
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Log Info Extraction"
+    id="id-91b4f46a13924472a5e28448dd192652"
+    documentation="Provides the information needed obtained from sources such as the audit logging &#xD;&#xA;helping to generate a comprehensive report of the functionalities"/>

@@ -1,0 +1,5 @@
+<archimate:BusinessService
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Machine Learning Model"
+    id="id-1d844dc6f52e4741aeb74f19e9e511fe"
+    documentation="https://confluence.simplprogramme.eu/display/SIMPL/Annex+6+-+Architecture+building+blocks&#xD;&#xA;Simple-Open provides access to an ecosystem to share machine learning models. This is &#xD;&#xA;possible if the providers make these models discoverable and apply the correct access &#xD;&#xA;control policies such that consumers are authorised to access these machine learning &#xD;&#xA;models"/>

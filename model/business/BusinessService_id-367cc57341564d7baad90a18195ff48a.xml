@@ -1,0 +1,5 @@
+<archimate:BusinessService
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Simple Data Transfer"
+    id="id-367cc57341564d7baad90a18195ff48a"
+    documentation="https://confluence.simplprogramme.eu/display/SIMPL/Annex+6+-+Architecture+building+blocks&#xD;&#xA;Simple data transfer services are used for the exchange of small to medium sized sets &#xD;&#xA;of data between participants. The size of the data is typically less than a few MB’s to &#xD;&#xA;100 MB’s. Simple data transfers can happen synchronously using a single network &#xD;&#xA;connection between participants"/>

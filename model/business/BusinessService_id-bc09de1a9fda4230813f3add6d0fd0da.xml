@@ -1,0 +1,5 @@
+<archimate:BusinessService
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Analytics Database"
+    id="id-bc09de1a9fda4230813f3add6d0fd0da"
+    documentation="https://confluence.simplprogramme.eu/display/SIMPL/Annex+6+-+Architecture+building+blocks&#xD;&#xA;Analytics provisioning&#xD;&#xA;This building block enables the end users of the SMP to access high-level data analytics &#xD;&#xA;services without the need to provision the tooling manually (e.g., ETL services, Apache &#xD;&#xA;Spark)"/>

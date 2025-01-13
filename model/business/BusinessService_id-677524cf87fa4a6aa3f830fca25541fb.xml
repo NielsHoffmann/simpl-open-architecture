@@ -1,0 +1,5 @@
+<archimate:BusinessService
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Exporting"
+    id="id-677524cf87fa4a6aa3f830fca25541fb"
+    documentation="Exporting building block allows information gathered by the reporting processes to be &#xD;&#xA;external and available outside of the SMP environment"/>

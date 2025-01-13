@@ -1,0 +1,5 @@
+<archimate:BusinessService
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Bulk Data Transfer"
+    id="id-8dd89840d1104e54ae890897579743b2"
+    documentation="https://confluence.simplprogramme.eu/display/SIMPL/Annex+6+-+Architecture+building+blocks&#xD;&#xA;Bulk transfer services are used for the exchange of large chunks of data between &#xD;&#xA;participants. The size of the data is in the range of 100 MB’s and above. Bulk transfer &#xD;&#xA;services typically proceed as asynchronous processes where data is transmitted in &#xD;&#xA;digestible chunks and recombined at the receiver side. Bulk data transfer can be sped &#xD;&#xA;up by using multiple network connections"/>

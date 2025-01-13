@@ -1,0 +1,5 @@
+<archimate:BusinessService
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Guaranteed Autenticity / Integrity"
+    id="id-4e561ec1d372401e9d35e4731460862f"
+    documentation="https://confluence.simplprogramme.eu/display/SIMPL/Annex+6+-+Architecture+building+blocks&#xD;&#xA;Supports the measures in place to ensure end-to-end data integrity, such that actors &#xD;&#xA;can validate the authenticity of the delivered information. This building block links to &#xD;&#xA;the key management services"/>

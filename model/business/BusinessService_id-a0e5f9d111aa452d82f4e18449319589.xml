@@ -1,0 +1,5 @@
+<archimate:BusinessService
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Calculation Algorithm"
+    id="id-a0e5f9d111aa452d82f4e18449319589"
+    documentation="https://confluence.simplprogramme.eu/display/SIMPL/Annex+6+-+Architecture+building+blocks&#xD;&#xA;Simple will provide the means to share basic data science algorithms (e.g., linear &#xD;&#xA;regression, logistic regression, Random Forest, K-means, …). The participant can &#xD;&#xA;download these tools in the infrastructure of their choosing."/>

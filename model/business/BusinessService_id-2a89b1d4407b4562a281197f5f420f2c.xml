@@ -1,0 +1,5 @@
+<archimate:BusinessService
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Software Apps (Rendering Engine)"
+    id="id-2a89b1d4407b4562a281197f5f420f2c"
+    documentation="https://confluence.simplprogramme.eu/display/SIMPL/Annex+6+-+Architecture+building+blocks&#xD;&#xA;In general, Simpl-open could provide access to any type of software application. An &#xD;&#xA;example is a 3D rendering engine that can process the data from Destination Earth. &#xD;&#xA;This is possible if the providers make these apps discoverable and apply the correct &#xD;&#xA;access control policies such that consumers are authorised to access these machine &#xD;&#xA;learning models"/>

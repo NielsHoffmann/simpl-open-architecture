@@ -1,0 +1,5 @@
+<archimate:Capability
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Monitoring"
+    id="id-5ffa04709b68477795d75bdda21fe23e"
+    documentation="https://confluence.simplprogramme.eu/display/SIMPL/Monitoring&#xD;&#xA;&#xD;&#xA;Consumption of a resource (infrastructure/data/application) is logged and monitored for 2 main uses cases :&#xD;&#xA;&#xD;&#xA;Policy enforcement;&#xD;&#xA;Billing.&#xD;&#xA;The following (sub-)processes are considered:&#xD;&#xA;&#xD;&#xA;Data Consumption&#xD;&#xA;Direct access to the dataset (BP 09A);&#xD;&#xA;&#xD;&#xA;Data is accessible from an infrastructure tenant (BP TBD - possibly extension of 09A);&#xD;&#xA;&#xD;&#xA;Data is accessible through a built-in application deployed on infrastructure tenant (BP 09B);&#xD;&#xA;&#xD;&#xA;Infrastructure Consumption (BP 08).&#xD;&#xA;For each of these scenarios, below Data Usage and Infrastructure Usage sections depict the applicable types of usage policy (which also drives billing) and how consumption can be monitored for each of them."/>

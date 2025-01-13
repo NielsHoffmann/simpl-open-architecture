@@ -1,0 +1,5 @@
+<archimate:BusinessService
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Policy Engine"
+    id="id-ac6da0428c1946bda2d164ae9017217a"
+    documentation="https://confluence.simplprogramme.eu/display/SIMPL/Annex+6+-+Architecture+building+blocks&#xD;&#xA;This building blocks provides technical enabler capability for the Policy Enforcement building block."/>

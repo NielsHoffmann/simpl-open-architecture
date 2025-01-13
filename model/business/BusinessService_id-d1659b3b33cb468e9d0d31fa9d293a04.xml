@@ -1,0 +1,5 @@
+<archimate:BusinessService
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="SLA Management"
+    id="id-d1659b3b33cb468e9d0d31fa9d293a04"
+    documentation="https://confluence.simplprogramme.eu/display/SIMPL/Annex+6+-+Architecture+building+blocks&#xD;&#xA;Hosts the mechanism that defines and shares the Service Level Agreements between contractors. Administration capabiltiies will handle SLA-related issues as well as SLA sharing when required."/>

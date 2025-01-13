@@ -1,0 +1,5 @@
+<archimate:BusinessService
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Identity Provider Federation"
+    id="id-f87fd58b8bf44e778ad31f1eb22c9baf"
+    documentation="https://confluence.simplprogramme.eu/display/SIMPL/Annex+6+-+Architecture+building+blocks&#xD;&#xA;&#xD;&#xA;Provides an identity federation for the participants of Simpl-Open. This block includes the identity information validation, creation and management."/>

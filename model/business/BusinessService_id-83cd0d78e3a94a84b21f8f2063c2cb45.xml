@@ -1,0 +1,5 @@
+<archimate:BusinessService
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Graph Database"
+    id="id-83cd0d78e3a94a84b21f8f2063c2cb45"
+    documentation="https://confluence.simplprogramme.eu/display/SIMPL/Annex+6+-+Architecture+building+blocks&#xD;&#xA;Graph databases are built to allow an easy/performant way to query relationships. &#xD;&#xA;Graph databases use nodes to store data entities and edges to store relationships. The &#xD;&#xA;best examples are (social) networks or supply chains"/>

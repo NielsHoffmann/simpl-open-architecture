@@ -1,0 +1,5 @@
+<archimate:BusinessService
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Security Attribute Provider Federation"
+    id="id-e21174d451f141f9a0836928237c7443"
+    documentation="https://confluence.simplprogramme.eu/display/SIMPL/Annex+6+-+Architecture+building+blocks&#xD;&#xA;&#xD;&#xA;For each type of resource, different policies will apply. Often, the providers will define the access policies by assigned security attributes to users. In general, security attribute providers can be third-parties. This building block federates the attribute providers."/>

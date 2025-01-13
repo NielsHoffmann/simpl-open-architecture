@@ -1,0 +1,5 @@
+<archimate:BusinessService
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="NoSQL Database"
+    id="id-ee4eb088d3c741c6871bcbfb0b913316"
+    documentation="https://confluence.simplprogramme.eu/display/SIMPL/Annex+6+-+Architecture+building+blocks&#xD;&#xA;NoSQL databases are the best option in case the user needs more flexible schemas &#xD;&#xA;and/or horizontal scaling. They also enable faster queries due to the data model. The &#xD;&#xA;SMP may offer cloud-native or open-source non-relational databases for the users.&#xD;&#xA;Among others, tools like Apache Cassandra or MongoDB provide this type of database &#xD;&#xA;management"/>
