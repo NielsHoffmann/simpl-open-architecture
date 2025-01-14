@@ -563,7 +563,7 @@
       <children
           xsi:type="archimate:DiagramModelNote"
           id="id-da9a43b150174264bdcac4810c881a55"
-          font="1|Lucida Grande|8.0|0|COCOA|1|LucidaGrande"
+          font="1|Lucida Grande|6.0|0|COCOA|1|LucidaGrande"
           fontColor="#cc0000"
           fillColor="#ffffff"
           content="17"
@@ -601,8 +601,8 @@
       <children
           xsi:type="archimate:DiagramModelNote"
           id="id-7f238103a4674e22a8eb03cde5379efa"
-          font="1|Lucida Grande|8.0|0|COCOA|1|LucidaGrande"
-          fontColor="#006633"
+          font="1|Lucida Grande|6.0|0|COCOA|1|LucidaGrande"
+          fontColor="#cc0000"
           fillColor="#ffffff"
           content="D"
           textPosition="1"
@@ -938,7 +938,7 @@
       <children
           xsi:type="archimate:DiagramModelNote"
           id="id-8f947bc3c145432bb9d5c417ee982b58"
-          font="1|Lucida Grande|8.0|0|COCOA|1|LucidaGrande"
+          font="1|Lucida Grande|6.0|0|COCOA|1|LucidaGrande"
           fontColor="#cc0000"
           fillColor="#ffffff"
           content="18"
@@ -975,8 +975,8 @@
       <children
           xsi:type="archimate:DiagramModelNote"
           id="id-494606fd4ecc4b6b8b445da7d5818c89"
-          font="1|Lucida Grande|8.0|0|COCOA|1|LucidaGrande"
-          fontColor="#006633"
+          font="1|Lucida Grande|6.0|0|COCOA|1|LucidaGrande"
+          fontColor="#cc0000"
           fillColor="#ffffff"
           content="B"
           textPosition="1"
@@ -1186,7 +1186,7 @@
       <children
           xsi:type="archimate:DiagramModelNote"
           id="id-46a5ee9b8f374b728e37ca84a8c4b894"
-          font="1|Lucida Grande|8.0|0|COCOA|1|LucidaGrande"
+          font="1|Lucida Grande|6.0|0|COCOA|1|LucidaGrande"
           fontColor="#cc0000"
           fillColor="#ffffff"
           content="16"
@@ -1223,8 +1223,8 @@
       <children
           xsi:type="archimate:DiagramModelNote"
           id="id-9ff3fc4146ae4e6497da97f111c0313c"
-          font="1|Lucida Grande|8.0|0|COCOA|1|LucidaGrande"
-          fontColor="#006633"
+          font="1|Lucida Grande|6.0|0|COCOA|1|LucidaGrande"
+          fontColor="#cc0000"
           fillColor="#ffffff"
           content="C"
           textPosition="1"
@@ -1422,7 +1422,7 @@
       <children
           xsi:type="archimate:DiagramModelNote"
           id="id-6af88f4331f74f9cabaddbdd659771a8"
-          font="1|Lucida Grande|8.0|0|COCOA|1|LucidaGrande"
+          font="1|Lucida Grande|6.0|0|COCOA|1|LucidaGrande"
           fontColor="#cc0000"
           fillColor="#ffffff"
           content="14"
@@ -1459,8 +1459,8 @@
       <children
           xsi:type="archimate:DiagramModelNote"
           id="id-50211dfcb0bd469fb2320e5d60a9566c"
-          font="1|Lucida Grande|8.0|0|COCOA|1|LucidaGrande"
-          fontColor="#006633"
+          font="1|Lucida Grande|6.0|0|COCOA|1|LucidaGrande"
+          fontColor="#cc0000"
           fillColor="#ffffff"
           content="E"
           textPosition="1"
@@ -2096,7 +2096,7 @@
       <children
           xsi:type="archimate:DiagramModelNote"
           id="id-2c377f8c583746aa9e3494dbeee03130"
-          font="1|Lucida Grande|8.0|0|COCOA|1|LucidaGrande"
+          font="1|Lucida Grande|6.0|0|COCOA|1|LucidaGrande"
           fontColor="#cc0000"
           fillColor="#ffffff"
           content="15"
@@ -2133,8 +2133,8 @@
       <children
           xsi:type="archimate:DiagramModelNote"
           id="id-626cd3c68685416aa8d033d1def9b5e9"
-          font="1|Lucida Grande|8.0|0|COCOA|1|LucidaGrande"
-          fontColor="#006633"
+          font="1|Lucida Grande|6.0|0|COCOA|1|LucidaGrande"
+          fontColor="#cc0000"
           fillColor="#ffffff"
           content="A"
           textPosition="1"
@@ -2522,7 +2522,7 @@
       <children
           xsi:type="archimate:DiagramModelNote"
           id="id-0a99b3bac8ae4d8cb66ae07acb7bc665"
-          font="1|Lucida Grande|8.0|0|COCOA|1|LucidaGrande"
+          font="1|Lucida Grande|6.0|0|COCOA|1|LucidaGrande"
           fontColor="#cc0000"
           fillColor="#ffffff"
           content="13"
@@ -3075,7 +3075,7 @@
       <children
           xsi:type="archimate:DiagramModelNote"
           id="id-844967df19c648f0a8ef9bc15a8ce7b9"
-          font="1|Lucida Grande|8.0|0|COCOA|1|LucidaGrande"
+          font="1|Lucida Grande|6.0|0|COCOA|1|LucidaGrande"
           fontColor="#cc0000"
           fillColor="#ffffff"
           content="14"
@@ -3112,8 +3112,8 @@
       <children
           xsi:type="archimate:DiagramModelNote"
           id="id-07e9d61d580846c9bb54b91bd8fa504b"
-          font="1|Lucida Grande|8.0|0|COCOA|1|LucidaGrande"
-          fontColor="#006633"
+          font="1|Lucida Grande|6.0|0|COCOA|1|LucidaGrande"
+          fontColor="#cc0000"
           fillColor="#ffffff"
           content="E"
           textPosition="1"
@@ -3822,7 +3822,7 @@
       <children
           xsi:type="archimate:DiagramModelNote"
           id="id-2b7e7c0c4b314de0a9f200fdb8d625c8"
-          font="1|Lucida Grande|8.0|0|COCOA|1|LucidaGrande"
+          font="1|Lucida Grande|6.0|0|COCOA|1|LucidaGrande"
           fontColor="#cc0000"
           fillColor="#ffffff"
           content="15"
@@ -3859,8 +3859,8 @@
       <children
           xsi:type="archimate:DiagramModelNote"
           id="id-a7e20b4dcb9643268bd54d5ae43e4a1b"
-          font="1|Lucida Grande|8.0|0|COCOA|1|LucidaGrande"
-          fontColor="#006633"
+          font="1|Lucida Grande|6.0|0|COCOA|1|LucidaGrande"
+          fontColor="#cc0000"
           fillColor="#ffffff"
           content="A"
           textPosition="1"
@@ -4294,7 +4294,7 @@
       <children
           xsi:type="archimate:DiagramModelNote"
           id="id-e25c5bfcc4774c28a9e499e52d2a9c6a"
-          font="1|Lucida Grande|8.0|0|COCOA|1|LucidaGrande"
+          font="1|Lucida Grande|6.0|0|COCOA|1|LucidaGrande"
           fontColor="#cc0000"
           fillColor="#ffffff"
           content="13"
