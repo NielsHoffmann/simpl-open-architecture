@@ -1,0 +1,11 @@
+<archimate:TriggeringRelationship
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    id="id-e60cc50687de470589631d2f7b04d22e">
+  <source
+      xsi:type="archimate:ApplicationProcess"
+      href="ApplicationProcess_id-7fcaff70ebd64e0c826bbb3daeb3ede7.xml#id-7fcaff70ebd64e0c826bbb3daeb3ede7"/>
+  <target
+      xsi:type="archimate:ApplicationProcess"
+      href="ApplicationProcess_id-203551af6ac74f318dbfa0930714c158.xml#id-203551af6ac74f318dbfa0930714c158"/>
+</archimate:TriggeringRelationship>
