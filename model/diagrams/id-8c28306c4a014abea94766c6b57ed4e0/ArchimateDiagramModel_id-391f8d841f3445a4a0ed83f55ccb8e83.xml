@@ -402,9 +402,9 @@
           alpha="0">
         <bounds
             x="24"
-            y="145"
+            y="144"
             width="144"
-            height="192"/>
+            height="180"/>
         <children
             xsi:type="archimate:DiagramModelArchimateObject"
             id="id-19417654144f4ed19d56523048de018d"
@@ -444,15 +444,40 @@
               xsi:type="archimate:ApplicationProcess"
               href="ApplicationProcess_id-8874908283f449c88144c10488664aaf.xml#id-8874908283f449c88144c10488664aaf"/>
         </children>
+        <children
+            xsi:type="archimate:DiagramModelGroup"
+            id="id-fa590d3537774461a7977d912672a047"
+            textAlignment="1"
+            alpha="0"
+            borderType="1">
+          <bounds
+              y="96"
+              width="144"
+              height="85"/>
+          <children
+              xsi:type="archimate:DiagramModelNote"
+              id="id-0473cbaceceb449fa0b5c6d51e253df1"
+              textAlignment="1"
+              alpha="0">
+            <features
+                name="lineAlpha"
+                value="0"/>
+            <bounds
+                x="341"
+                y="24"
+                width="157"
+                height="37"/>
+          </children>
+        </children>
       </children>
       <children
           xsi:type="archimate:DiagramModelArchimateObject"
           id="id-39b5fbe4dabd48c6a50f2203477a9564"
           targetConnections="id-d942cfe5058c41f593a879deedcf36da">
         <bounds
-            x="72"
-            y="348"
-            width="108"
+            x="60"
+            y="336"
+            width="120"
             height="37"/>
         <archimateElement
             xsi:type="archimate:DataObject"
@@ -464,7 +489,7 @@
           targetConnections="id-4c864136454146039bbf887f6b376a97 id-caa514c59fe243578004c5c02bcbc267">
         <bounds
             x="12"
-            y="396"
+            y="384"
             width="116"
             height="37"/>
         <archimateElement
@@ -479,17 +504,17 @@
           alpha="0">
         <bounds
             x="12"
-            y="456"
+            y="432"
             width="156"
-            height="336"/>
+            height="360"/>
         <children
             xsi:type="archimate:DiagramModelArchimateObject"
             id="id-506ce7be21ea4244ae38fa7ee1f810cd">
           <bounds
-              x="23"
-              y="24"
-              width="120"
-              height="37"/>
+              x="12"
+              y="48"
+              width="130"
+              height="25"/>
           <archimateElement
               xsi:type="archimate:ApplicationProcess"
               href="ApplicationProcess_id-7ac92ea5cab347c3a09af7ede3dae84d.xml#id-7ac92ea5cab347c3a09af7ede3dae84d"/>
@@ -512,25 +537,15 @@
               id="id-c55991e460bd477c8a6cd0f9c36a5d36"
               source="id-0edb3fb4f2434f4e88f023230eefcbae"
               target="id-e21790e6971745deaa90cc71c6e6d6e1">
-            <bendpoints
-                startX="61"
-                startY="-6"
-                endX="-156"
-                endY="-12"/>
-            <bendpoints
-                startX="109"
-                startY="-6"
-                endX="-108"
-                endY="-12"/>
             <archimateRelationship
                 xsi:type="archimate:TriggeringRelationship"
                 href="TriggeringRelationship_id-4b1ebc9a9b1d44cb9d2829ad95375569.xml#id-4b1ebc9a9b1d44cb9d2829ad95375569"/>
           </sourceConnections>
           <bounds
-              x="23"
-              y="72"
+              x="12"
+              y="108"
               width="120"
-              height="37"/>
+              height="25"/>
           <archimateElement
               xsi:type="archimate:ApplicationProcess"
               href="ApplicationProcess_id-b73098d9b3cd4751a47476febd5450a9.xml#id-b73098d9b3cd4751a47476febd5450a9"/>
@@ -553,12 +568,64 @@
           </sourceConnections>
           <bounds
               x="12"
-              y="276"
+              y="300"
               width="107"
               height="37"/>
           <archimateElement
               xsi:type="archimate:ApplicationProcess"
               href="ApplicationProcess_id-0147000652694848bba8adc6a8b7df74.xml#id-0147000652694848bba8adc6a8b7df74"/>
+        </children>
+        <children
+            xsi:type="archimate:DiagramModelNote"
+            id="id-5304f7419f0c4f5b8fcf37a63630ecb3"
+            textAlignment="1"
+            alpha="0"
+            content="Validation failed">
+          <features
+              name="lineAlpha"
+              value="0"/>
+          <bounds
+              y="24"
+              width="109"
+              height="25"/>
+        </children>
+        <children
+            xsi:type="archimate:DiagramModelNote"
+            id="id-46301812be094fd88eda92a94ddbb0b8"
+            textAlignment="1"
+            alpha="0"
+            content="Validation success&#xD;&#xA;">
+          <features
+              name="lineAlpha"
+              value="0"/>
+          <bounds
+              y="84"
+              width="109"
+              height="25"/>
+        </children>
+        <children
+            xsi:type="archimate:DiagramModelGroup"
+            id="id-f19ceec4d60d4118b86a6559deafb638"
+            textAlignment="1"
+            alpha="0"
+            borderType="1">
+          <bounds
+              y="84"
+              width="157"
+              height="277"/>
+          <children
+              xsi:type="archimate:DiagramModelNote"
+              id="id-b06b230f6ea84bc5a42e15ed3aa43afe"
+              textAlignment="1"
+              alpha="0">
+            <features
+                name="lineAlpha"
+                value="0"/>
+            <bounds
+                x="336"
+                width="157"
+                height="37"/>
+          </children>
         </children>
       </children>
       <archimateElement
@@ -619,6 +686,11 @@
               id="id-a9c15dc8621e417087a881c9c79ebd8b"
               source="id-e21790e6971745deaa90cc71c6e6d6e1"
               target="id-0edb3fb4f2434f4e88f023230eefcbae">
+            <bendpoints
+                startX="-120"
+                startY="12"
+                endX="108"
+                endY="12"/>
             <archimateRelationship
                 xsi:type="archimate:FlowRelationship"
                 href="FlowRelationship_id-6d1eb83387124cc18c7581aed2fb56b0.xml#id-6d1eb83387124cc18c7581aed2fb56b0"/>
@@ -1019,6 +1091,60 @@
       <archimateElement
           xsi:type="archimate:ApplicationProcess"
           href="ApplicationProcess_id-ae234c15d662476f878f9154549903f9.xml#id-ae234c15d662476f878f9154549903f9"/>
+    </children>
+    <children
+        xsi:type="archimate:DiagramModelNote"
+        id="id-59abb8650c024e09bc08fb15c2485821"
+        textAlignment="1"
+        alpha="0"
+        content="Validation failed">
+      <features
+          name="lineAlpha"
+          value="0"/>
+      <bounds
+          x="42"
+          y="30"
+          width="109"
+          height="25"/>
+    </children>
+    <children
+        xsi:type="archimate:DiagramModelNote"
+        id="id-cdac36203c4f43f5981be7eccf0227d7"
+        textAlignment="1"
+        alpha="0"
+        content="Validation success">
+      <features
+          name="lineAlpha"
+          value="0"/>
+      <bounds
+          x="12"
+          y="240"
+          width="109"
+          height="25"/>
+    </children>
+    <children
+        xsi:type="archimate:DiagramModelGroup"
+        id="id-4f159eda7ce148eeae72129ac8e172bd"
+        textAlignment="1"
+        alpha="0"
+        borderType="1">
+      <bounds
+          y="240"
+          width="877"
+          height="109"/>
+      <children
+          xsi:type="archimate:DiagramModelNote"
+          id="id-d242bdf3b2af46a48f978cc3dc19612e"
+          textAlignment="1"
+          alpha="0">
+        <features
+            name="lineAlpha"
+            value="0"/>
+        <bounds
+            x="336"
+            width="157"
+            height="37"/>
+      </children>
     </children>
   </children>
 </archimate:ArchimateDiagramModel>
