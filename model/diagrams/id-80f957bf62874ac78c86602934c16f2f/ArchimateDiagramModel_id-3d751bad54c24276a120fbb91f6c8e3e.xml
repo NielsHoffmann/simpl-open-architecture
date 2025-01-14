@@ -531,7 +531,7 @@
     <children
         xsi:type="archimate:DiagramModelArchimateObject"
         id="id-65034ca85ae745cbbd1b5cd0f073051e"
-        targetConnections="id-d0de167f7fad459c96fbeadd4114c3ba id-8130bd44f7b540e19314f1f92277d8c4 id-fdfe418bdbfb4b779256d781b0b3088f id-9827e751df66450dafc4891925d8c5b7 id-2d6b6427f1eb4f7280205308e9ba5812 id-7dccc46d6d864f13ade603b8ce71471a">
+        targetConnections="id-d0de167f7fad459c96fbeadd4114c3ba id-8130bd44f7b540e19314f1f92277d8c4 id-fdfe418bdbfb4b779256d781b0b3088f id-9827e751df66450dafc4891925d8c5b7 id-2d6b6427f1eb4f7280205308e9ba5812 id-7dccc46d6d864f13ade603b8ce71471a id-f2053827aa5049339ed6afa1d3d11a5e">
       <sourceConnections
           xsi:type="archimate:DiagramModelArchimateConnection"
           id="id-3f2a7fd0504d4f4ba46beb80210cacdb"
@@ -786,6 +786,14 @@
             id="id-8130bd44f7b540e19314f1f92277d8c4"
             source="id-1bc35f76338947bcb2c3e5ca76267603"
             target="id-65034ca85ae745cbbd1b5cd0f073051e">
+          <features
+              name="labelExpression"
+              value="Create Credentials/Onboard Participant"/>
+          <bendpoints
+              startX="35"
+              startY="-39"
+              endX="-144"
+              endY="321"/>
           <bendpoints
               startX="35"
               startY="-351"
@@ -2697,6 +2705,27 @@
           xsi:type="archimate:Contract"
           href="Contract_id-fdf339d70e3943ae8465da789352d7d3.xml#id-fdf339d70e3943ae8465da789352d7d3"/>
     </children>
+    <children
+        xsi:type="archimate:DiagramModelArchimateObject"
+        id="id-f246d0b5bf4b4f60bd28569078ff3d72">
+      <sourceConnections
+          xsi:type="archimate:DiagramModelArchimateConnection"
+          id="id-f2053827aa5049339ed6afa1d3d11a5e"
+          source="id-f246d0b5bf4b4f60bd28569078ff3d72"
+          target="id-65034ca85ae745cbbd1b5cd0f073051e">
+        <archimateRelationship
+            xsi:type="archimate:AssociationRelationship"
+            href="AssociationRelationship_id-b0831a089f9b4556b3a64d838c974495.xml#id-b0831a089f9b4556b3a64d838c974495"/>
+      </sourceConnections>
+      <bounds
+          x="576"
+          y="12"
+          width="97"
+          height="25"/>
+      <archimateElement
+          xsi:type="archimate:Contract"
+          href="Contract_id-fdf339d70e3943ae8465da789352d7d3.xml#id-fdf339d70e3943ae8465da789352d7d3"/>
+    </children>
     <archimateElement
         xsi:type="archimate:Grouping"
         href="Grouping_id-c28fb298d2934c0aabead8a713a5baf6.xml#id-c28fb298d2934c0aabead8a713a5baf6"/>
@@ -3438,6 +3467,11 @@
           id="id-8157b2e438804e1d84ab7c10ea74bf1b"
           source="id-83e4f14b82d54313b61eb95348434d0d"
           target="id-a64ae67ad97c43febab98a6bab155b37">
+        <bendpoints
+            startX="102"
+            startY="-15"
+            endX="-108"
+            endY="-30"/>
         <archimateRelationship
             xsi:type="archimate:TriggeringRelationship"
             href="TriggeringRelationship_id-2095bcdd3f4d477994f309fbf409fcde.xml#id-2095bcdd3f4d477994f309fbf409fcde"/>
@@ -3645,7 +3679,7 @@
             target="id-492284aec4c44fadb328db5caea60557">
           <features
               name="labelExpression"
-              value="Tier 2 request"/>
+              value="Manage users and roles"/>
           <bendpoints
               startX="12"
               startY="51"
