@@ -493,4 +493,16 @@
         xsi:type="archimate:ApplicationService"
         href="ApplicationService_id-0808dad69f884380b0540b19c42fb001.xml#id-0808dad69f884380b0540b19c42fb001"/>
   </children>
+  <children
+      xsi:type="archimate:DiagramModelArchimateObject"
+      id="id-9d3990a1f0a942acb324989774f34d14">
+    <bounds
+        x="636"
+        y="252"
+        width="120"
+        height="55"/>
+    <archimateElement
+        xsi:type="archimate:Contract"
+        href="Contract_id-c63cd7eceab147d78e0af7e50e9c5644.xml#id-c63cd7eceab147d78e0af7e50e9c5644"/>
+  </children>
 </archimate:ArchimateDiagramModel>
