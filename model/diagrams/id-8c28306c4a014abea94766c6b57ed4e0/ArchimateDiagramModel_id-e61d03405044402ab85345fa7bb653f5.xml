@@ -6941,7 +6941,7 @@
         xsi:type="archimate:DiagramModelArchimateObject"
         id="id-bf0fecf354ca45c0a29d645af8994326"
         targetConnections="id-196f7cecd93a453b98493e593f2f60ad"
-        fillColor="#c0c0c0">
+        fillColor="#ff8080">
       <sourceConnections
           xsi:type="archimate:DiagramModelArchimateConnection"
           id="id-cc2fa9a57d7e4f1485637c112c48cf9e"
