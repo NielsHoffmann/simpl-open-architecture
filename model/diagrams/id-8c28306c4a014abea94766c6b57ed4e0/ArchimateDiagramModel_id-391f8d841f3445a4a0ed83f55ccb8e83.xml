@@ -1478,18 +1478,6 @@
             width="145"
             height="85"/>
         <children
-            xsi:type="archimate:DiagramModelArchimateObject"
-            id="id-369c8b170ae145ccbc8ed1799683a42c">
-          <bounds
-              x="12"
-              y="120"
-              width="120"
-              height="43"/>
-          <archimateElement
-              xsi:type="archimate:ApplicationProcess"
-              href="ApplicationProcess_id-f855e502c0bb4321bedeb0f121ec6364.xml#id-f855e502c0bb4321bedeb0f121ec6364"/>
-        </children>
-        <children
             xsi:type="archimate:DiagramModelGroup"
             id="id-046724d3f45e4a33a540ced449f419d1"
             textAlignment="1"
