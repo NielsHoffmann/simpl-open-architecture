@@ -356,15 +356,6 @@
       </sourceConnections>
       <sourceConnections
           xsi:type="archimate:DiagramModelArchimateConnection"
-          id="id-e65c4355e74849a5aa1e8bf56a6453fd"
-          source="id-69895824ae1b475ba7257537535e38ac"
-          target="id-ca67d96986f045dfb5bd9356b06506c0">
-        <archimateRelationship
-            xsi:type="archimate:AggregationRelationship"
-            href="AggregationRelationship_id-9098657eff92446394236b086cf616ed.xml#id-9098657eff92446394236b086cf616ed"/>
-      </sourceConnections>
-      <sourceConnections
-          xsi:type="archimate:DiagramModelArchimateConnection"
           id="id-c45a999af67d413cada24543eb0adea3"
           source="id-69895824ae1b475ba7257537535e38ac"
           target="id-eeba16c9961a409dad9c32445de674a2">
@@ -398,6 +389,15 @@
         <archimateRelationship
             xsi:type="archimate:CompositionRelationship"
             href="CompositionRelationship_id-8291b15e528d4314ac62188bc7d4b60f.xml#id-8291b15e528d4314ac62188bc7d4b60f"/>
+      </sourceConnections>
+      <sourceConnections
+          xsi:type="archimate:DiagramModelArchimateConnection"
+          id="id-f9511bac717a4f5290984e8e6bedada3"
+          source="id-69895824ae1b475ba7257537535e38ac"
+          target="id-faef3ef78f724aeeac1265dfe351ab98">
+        <archimateRelationship
+            xsi:type="archimate:CompositionRelationship"
+            href="CompositionRelationship_id-a866a8866a614fa8995955bbbbf3f4d9.xml#id-a866a8866a614fa8995955bbbbf3f4d9"/>
       </sourceConnections>
       <bounds
           x="324"
@@ -575,19 +575,6 @@
       </children>
       <children
           xsi:type="archimate:DiagramModelArchimateObject"
-          id="id-ca67d96986f045dfb5bd9356b06506c0"
-          targetConnections="id-e65c4355e74849a5aa1e8bf56a6453fd">
-        <bounds
-            x="276"
-            y="324"
-            width="120"
-            height="55"/>
-        <archimateElement
-            xsi:type="archimate:ApplicationComponent"
-            href="ApplicationComponent_id-dce84f56a5a14a2a971463392675dc17.xml#id-dce84f56a5a14a2a971463392675dc17"/>
-      </children>
-      <children
-          xsi:type="archimate:DiagramModelArchimateObject"
           id="id-eeba16c9961a409dad9c32445de674a2"
           targetConnections="id-c45a999af67d413cada24543eb0adea3">
         <bounds
@@ -637,6 +624,19 @@
         <archimateElement
             xsi:type="archimate:ApplicationComponent"
             href="ApplicationComponent_id-dd6c1c4f9b7945d5b9078a76079ee703.xml#id-dd6c1c4f9b7945d5b9078a76079ee703"/>
+      </children>
+      <children
+          xsi:type="archimate:DiagramModelArchimateObject"
+          id="id-faef3ef78f724aeeac1265dfe351ab98"
+          targetConnections="id-f9511bac717a4f5290984e8e6bedada3">
+        <bounds
+            x="276"
+            y="324"
+            width="120"
+            height="55"/>
+        <archimateElement
+            xsi:type="archimate:ApplicationComponent"
+            href="ApplicationComponent_id-b34e82c1e36b4697b1317a55b9f810bd.xml#id-b34e82c1e36b4697b1317a55b9f810bd"/>
       </children>
       <archimateElement
           xsi:type="archimate:Grouping"
