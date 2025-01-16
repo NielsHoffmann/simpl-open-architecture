@@ -1,0 +1,12 @@
+<archimate:FlowRelationship
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Remove Data"
+    id="id-7c1a5468fd3d4de287fa89efb4edd976">
+  <source
+      xsi:type="archimate:ApplicationProcess"
+      href="ApplicationProcess_id-7bc591553aa34bbcb7f1305726ff0d2e.xml#id-7bc591553aa34bbcb7f1305726ff0d2e"/>
+  <target
+      xsi:type="archimate:ApplicationComponent"
+      href="ApplicationComponent_id-343ff8c6cdb54475b4c3faca75998a69.xml#id-343ff8c6cdb54475b4c3faca75998a69"/>
+</archimate:FlowRelationship>
