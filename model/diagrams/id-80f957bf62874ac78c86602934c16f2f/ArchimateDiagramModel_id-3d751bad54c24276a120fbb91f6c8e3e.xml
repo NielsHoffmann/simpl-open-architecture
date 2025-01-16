@@ -2,7 +2,8 @@
     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
     xmlns:archimate="http://www.archimatetool.com/archimate"
     name="ACV/TCV - Domain 1 - Onboarding &amp; IAA"
-    id="id-3d751bad54c24276a120fbb91f6c8e3e">
+    id="id-3d751bad54c24276a120fbb91f6c8e3e"
+    viewpoint="application_usage">
   <children
       xsi:type="archimate:DiagramModelArchimateObject"
       id="id-1cf31150ff7b49cb808a0701c730152f"
