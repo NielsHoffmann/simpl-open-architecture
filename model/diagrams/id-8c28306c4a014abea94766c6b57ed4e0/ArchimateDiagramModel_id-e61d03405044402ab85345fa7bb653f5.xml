@@ -1990,10 +1990,10 @@
               endX="354"
               endY="-714"/>
           <bendpoints
-              startX="-1056"
+              startX="-1044"
               startY="696"
-              endX="354"
-              endY="6"/>
+              endX="331"
+              endY="7"/>
           <archimateRelationship
               xsi:type="archimate:FlowRelationship"
               href="FlowRelationship_id-55d9e68c37a044d9a8298a0ba4265a74.xml#id-55d9e68c37a044d9a8298a0ba4265a74"/>
@@ -6713,7 +6713,7 @@
           href="CompositionRelationship_id-3c47b724645a47beaf08d06202c8cec3.xml#id-3c47b724645a47beaf08d06202c8cec3"/>
     </sourceConnections>
     <bounds
-        x="-2796"
+        x="-2760"
         y="1200"
         width="504"
         height="403"/>
@@ -6731,9 +6731,9 @@
             name="labelExpression"
             value="Data Download"/>
         <bendpoints
-            startX="384"
+            startX="360"
             startY="7"
-            endX="-1032"
+            endX="-1020"
             endY="840"/>
         <bendpoints
             startX="384"
