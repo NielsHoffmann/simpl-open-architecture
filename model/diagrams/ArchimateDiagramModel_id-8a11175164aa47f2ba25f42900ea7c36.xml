@@ -10349,9 +10349,9 @@
                   href="RealizationRelationship_id-44704f7e174d4cf4940a1f61d1a7d66e.xml#id-44704f7e174d4cf4940a1f61d1a7d66e"/>
             </sourceConnections>
             <bounds
-                x="48"
+                x="60"
                 y="36"
-                width="120"
+                width="108"
                 height="24"/>
             <archimateElement
                 xsi:type="archimate:Artifact"
