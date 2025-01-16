@@ -739,11 +739,6 @@
               endY="-183"/>
           <bendpoints
               startX="120"
-              startY="89"
-              endX="120"
-              endY="-99"/>
-          <bendpoints
-              startX="120"
               startY="149"
               endX="120"
               endY="-39"/>
@@ -1026,10 +1021,10 @@
           href="TriggeringRelationship_id-1d1596a1e1974c5195bf08099e162b43.xml#id-1d1596a1e1974c5195bf08099e162b43"/>
     </sourceConnections>
     <bounds
-        x="180"
-        y="288"
-        width="120"
-        height="55"/>
+        x="156"
+        y="276"
+        width="144"
+        height="67"/>
     <archimateElement
         xsi:type="archimate:BusinessActor"
         href="BusinessActor_id-f4512b8425b345fdaceb8a948bbd6307.xml#id-f4512b8425b345fdaceb8a948bbd6307"/>
@@ -1068,10 +1063,10 @@
       id="id-6647be6ba60a4571b2970a97c814876e"
       targetConnections="id-feebeac3fd194461a6970bf1b05feaa9">
     <bounds
-        x="180"
-        y="516"
-        width="120"
-        height="55"/>
+        x="156"
+        y="504"
+        width="144"
+        height="67"/>
     <archimateElement
         xsi:type="archimate:BusinessActor"
         href="BusinessActor_id-f4512b8425b345fdaceb8a948bbd6307.xml#id-f4512b8425b345fdaceb8a948bbd6307"/>
@@ -1081,10 +1076,10 @@
       id="id-6c946c449c4d48449c4458e1e3891192"
       targetConnections="id-098a33036a1c4bd3a8f085f6cde3fef1">
     <bounds
-        x="180"
-        y="768"
-        width="120"
-        height="55"/>
+        x="156"
+        y="756"
+        width="144"
+        height="67"/>
     <archimateElement
         xsi:type="archimate:BusinessActor"
         href="BusinessActor_id-f4512b8425b345fdaceb8a948bbd6307.xml#id-f4512b8425b345fdaceb8a948bbd6307"/>
