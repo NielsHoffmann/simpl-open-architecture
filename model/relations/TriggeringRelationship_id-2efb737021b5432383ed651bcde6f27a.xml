@@ -1,0 +1,12 @@
+<archimate:TriggeringRelationship
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Add/Remove Script"
+    id="id-2efb737021b5432383ed651bcde6f27a">
+  <source
+      xsi:type="archimate:ApplicationInterface"
+      href="ApplicationInterface_id-27f6df5d9739413e8dc0ebc9ea86f2fd.xml#id-27f6df5d9739413e8dc0ebc9ea86f2fd"/>
+  <target
+      xsi:type="archimate:ApplicationInterface"
+      href="ApplicationInterface_id-c9e8afe44c994d52a5ec036557a8a854.xml#id-c9e8afe44c994d52a5ec036557a8a854"/>
+</archimate:TriggeringRelationship>
