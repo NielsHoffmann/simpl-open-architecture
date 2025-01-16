@@ -1159,9 +1159,9 @@
       </sourceConnections>
       <bounds
           x="216"
-          y="240"
-          width="84"
-          height="31"/>
+          y="241"
+          width="96"
+          height="30"/>
       <archimateElement
           xsi:type="archimate:Contract"
           href="Contract_id-fdf339d70e3943ae8465da789352d7d3.xml#id-fdf339d70e3943ae8465da789352d7d3"/>
@@ -1525,7 +1525,7 @@
       <bounds
           x="60"
           y="492"
-          width="84"
+          width="96"
           height="31"/>
       <archimateElement
           xsi:type="archimate:Contract"
@@ -2521,9 +2521,9 @@
       </sourceConnections>
       <bounds
           x="516"
-          y="480"
-          width="108"
-          height="34"/>
+          y="479"
+          width="120"
+          height="36"/>
       <archimateElement
           xsi:type="archimate:Contract"
           href="Contract_id-fdf339d70e3943ae8465da789352d7d3.xml#id-fdf339d70e3943ae8465da789352d7d3"/>
@@ -3478,10 +3478,10 @@
             href="AssociationRelationship_id-efed7f5af318418b80fa872830366d21.xml#id-efed7f5af318418b80fa872830366d21"/>
       </sourceConnections>
       <bounds
-          x="1032"
+          x="1008"
           y="562"
-          width="96"
-          height="26"/>
+          width="120"
+          height="36"/>
       <archimateElement
           xsi:type="archimate:Contract"
           href="Contract_id-fdf339d70e3943ae8465da789352d7d3.xml#id-fdf339d70e3943ae8465da789352d7d3"/>
@@ -3655,9 +3655,9 @@
             href="AssociationRelationship_id-8f3587de767e49f0a1076aee9020998f.xml#id-8f3587de767e49f0a1076aee9020998f"/>
       </sourceConnections>
       <bounds
-          x="1642"
+          x="1627"
           y="24"
-          width="89"
+          width="120"
           height="24"/>
       <archimateElement
           xsi:type="archimate:Contract"
@@ -6462,8 +6462,8 @@
       </sourceConnections>
       <bounds
           x="780"
-          y="72"
-          width="84"
+          y="74"
+          width="108"
           height="21"/>
       <archimateElement
           xsi:type="archimate:Contract"
