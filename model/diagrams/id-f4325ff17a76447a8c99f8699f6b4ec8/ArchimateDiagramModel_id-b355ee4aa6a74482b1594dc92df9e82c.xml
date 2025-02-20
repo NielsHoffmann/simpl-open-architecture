@@ -81,9 +81,9 @@
         </sourceConnections>
         <bounds
             x="216"
-            y="48"
+            y="24"
             width="120"
-            height="73"/>
+            height="85"/>
         <archimateElement
             xsi:type="archimate:BusinessEvent"
             href="BusinessEvent_id-d710c80268824451ae984dc9f6e8aa9c.xml#id-d710c80268824451ae984dc9f6e8aa9c"/>
@@ -191,7 +191,7 @@
         x="457"
         y="624"
         width="132"
-        height="73"/>
+        height="85"/>
     <archimateElement
         xsi:type="archimate:Outcome"
         href="Outcome_id-867a13fc5bbb4baaadd6ce2096f906da.xml#id-867a13fc5bbb4baaadd6ce2096f906da"/>
