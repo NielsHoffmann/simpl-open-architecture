@@ -19,7 +19,7 @@
     <bounds
         x="-264"
         y="36"
-        width="805"
+        width="793"
         height="793"/>
     <children
         xsi:type="archimate:DiagramModelArchimateObject"
@@ -355,10 +355,10 @@
       id="id-eceed5614f764c86a850aa4ddc76e0c2"
       fillColor="#c0c0c0">
     <bounds
-        x="828"
+        x="780"
         y="36"
-        width="301"
-        height="793"/>
+        width="277"
+        height="805"/>
     <children
         xsi:type="archimate:DiagramModelArchimateObject"
         id="id-7e2f3bb300d44050ba084f6144abc196"
@@ -420,8 +420,8 @@
       <bounds
           x="12"
           y="36"
-          width="277"
-          height="745"/>
+          width="253"
+          height="757"/>
       <children
           xsi:type="archimate:DiagramModelArchimateObject"
           id="id-a20fd8dfc06b4304af814b2fc1482533"
@@ -437,15 +437,15 @@
               endX="1068"
               endY="-27"/>
           <bendpoints
-              startX="-1416"
+              startX="-1152"
               startY="-17"
-              endY="-86"/>
+              endY="-74"/>
           <archimateRelationship
               xsi:type="archimate:FlowRelationship"
               href="FlowRelationship_id-ab92151081a041c697cb16dd96511f7b.xml#id-ab92151081a041c697cb16dd96511f7b"/>
         </sourceConnections>
         <bounds
-            x="60"
+            x="36"
             y="84"
             width="169"
             height="61"/>
@@ -467,7 +467,7 @@
               href="FlowRelationship_id-5138b2c674cf4cd1814d0eb448ae3f8d.xml#id-5138b2c674cf4cd1814d0eb448ae3f8d"/>
         </sourceConnections>
         <bounds
-            x="109"
+            x="85"
             y="302"
             width="120"
             height="55"/>
@@ -489,7 +489,7 @@
               href="FlowRelationship_id-69b0902856d44fab90ba280b6db1788d.xml#id-69b0902856d44fab90ba280b6db1788d"/>
         </sourceConnections>
         <bounds
-            x="96"
+            x="72"
             y="516"
             width="120"
             height="72"/>
@@ -502,7 +502,7 @@
           id="id-7eb63d266b8141c5b83161b73111b31d"
           targetConnections="id-7edadf2e76dd4c41b7ea233638715fec id-93bdaceadc42493bb2ef446b4e35bb1a">
         <bounds
-            x="96"
+            x="72"
             y="648"
             width="120"
             height="79"/>
@@ -524,7 +524,7 @@
               href="FlowRelationship_id-f8e0d9518eb64229b565cba1624dea74.xml#id-f8e0d9518eb64229b565cba1624dea74"/>
         </sourceConnections>
         <bounds
-            x="66"
+            x="42"
             y="432"
             width="180"
             height="48"/>
@@ -558,7 +558,7 @@
       id="id-5de4891f2b1841bd924d20e9daf44e9f"
       targetConnections="id-5e122450996a44579fbfd6635cebc205">
     <bounds
-        x="936"
+        x="864"
         y="924"
         width="120"
         height="55"/>
