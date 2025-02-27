@@ -1,0 +1,12 @@
+<archimate:FlowRelationship
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Rejected"
+    id="id-62e33e129a37417d9d5ca823b435c8c7">
+  <source
+      xsi:type="archimate:Junction"
+      href="Junction_id-e5a57a1f54d84f088900975977ad616b.xml#id-e5a57a1f54d84f088900975977ad616b"/>
+  <target
+      xsi:type="archimate:BusinessProcess"
+      href="BusinessProcess_id-756becaff0434bd1afb47158343f25c0.xml#id-756becaff0434bd1afb47158343f25c0"/>
+</archimate:FlowRelationship>

@@ -1,0 +1,12 @@
+<archimate:FlowRelationship
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Expired"
+    id="id-dc8a80ebc641440fa3ba8f41c88572a9">
+  <source
+      xsi:type="archimate:BusinessProcess"
+      href="BusinessProcess_id-46a83a320e3e46168c79467eb698a080.xml#id-46a83a320e3e46168c79467eb698a080"/>
+  <target
+      xsi:type="archimate:BusinessEvent"
+      href="BusinessEvent_id-7a82582e3a9846fd93c2f99d0b09f8b0.xml#id-7a82582e3a9846fd93c2f99d0b09f8b0"/>
+</archimate:FlowRelationship>
