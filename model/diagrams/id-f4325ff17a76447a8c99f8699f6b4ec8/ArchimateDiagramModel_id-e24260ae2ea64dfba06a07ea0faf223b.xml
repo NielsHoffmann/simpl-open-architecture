@@ -98,20 +98,6 @@
               xsi:type="archimate:FlowRelationship"
               href="FlowRelationship_id-d9eb5428ce6d43a7874d98b09585a74d.xml#id-d9eb5428ce6d43a7874d98b09585a74d"/>
         </sourceConnections>
-        <sourceConnections
-            xsi:type="archimate:DiagramModelArchimateConnection"
-            id="id-5d7d2425f6fc4eb089c6fedd52ce48bd"
-            source="id-941118f4eeee42b397267ca4136f951d"
-            target="id-3368afc2dc7d44eba5fc704cfbf853f3">
-          <bendpoints
-              startX="145"
-              startY="-32"
-              endX="-132"
-              endY="45"/>
-          <archimateRelationship
-              xsi:type="archimate:FlowRelationship"
-              href="FlowRelationship_id-dc8a80ebc641440fa3ba8f41c88572a9.xml#id-dc8a80ebc641440fa3ba8f41c88572a9"/>
-        </sourceConnections>
         <bounds
             x="24"
             y="36"
@@ -155,7 +141,7 @@
       <children
           xsi:type="archimate:DiagramModelArchimateObject"
           id="id-aaf770a00ff34b7982f2cd767fab7119"
-          targetConnections="id-fe35c3e77f7d4216948d5428505c4b4b id-0eb78da42f0341a28c1f46cc2e629c4f id-28fd1db0a1ac4703b3a544303128d28a">
+          targetConnections="id-fe35c3e77f7d4216948d5428505c4b4b id-0eb78da42f0341a28c1f46cc2e629c4f">
         <sourceConnections
             xsi:type="archimate:DiagramModelArchimateConnection"
             id="id-0d5c795e263c41f39bfac9fc009f298d"
@@ -167,34 +153,12 @@
         </sourceConnections>
         <bounds
             x="264"
-            y="133"
+            y="106"
             width="145"
             height="69"/>
         <archimateElement
             xsi:type="archimate:BusinessProcess"
             href="BusinessProcess_id-756becaff0434bd1afb47158343f25c0.xml#id-756becaff0434bd1afb47158343f25c0"/>
-      </children>
-      <children
-          xsi:type="archimate:DiagramModelArchimateObject"
-          id="id-3368afc2dc7d44eba5fc704cfbf853f3"
-          targetConnections="id-5d7d2425f6fc4eb089c6fedd52ce48bd">
-        <sourceConnections
-            xsi:type="archimate:DiagramModelArchimateConnection"
-            id="id-28fd1db0a1ac4703b3a544303128d28a"
-            source="id-3368afc2dc7d44eba5fc704cfbf853f3"
-            target="id-aaf770a00ff34b7982f2cd767fab7119">
-          <archimateRelationship
-              xsi:type="archimate:FlowRelationship"
-              href="FlowRelationship_id-55fbb0fdd45447a8b1919d2d7d56a631.xml#id-55fbb0fdd45447a8b1919d2d7d56a631"/>
-        </sourceConnections>
-        <bounds
-            x="264"
-            y="36"
-            width="120"
-            height="72"/>
-        <archimateElement
-            xsi:type="archimate:BusinessEvent"
-            href="BusinessEvent_id-7a82582e3a9846fd93c2f99d0b09f8b0.xml#id-7a82582e3a9846fd93c2f99d0b09f8b0"/>
       </children>
       <children
           xsi:type="archimate:DiagramModelArchimateObject"
@@ -211,7 +175,7 @@
         </sourceConnections>
         <bounds
             x="264"
-            y="251"
+            y="215"
             width="120"
             height="68"/>
         <archimateElement
@@ -233,7 +197,7 @@
         </sourceConnections>
         <bounds
             x="264"
-            y="341"
+            y="307"
             width="120"
             height="68"/>
         <archimateElement
@@ -305,17 +269,6 @@
         <archimateElement
             xsi:type="archimate:BusinessProcess"
             href="BusinessProcess_id-e6abdb6983094fa592c9e7ef8c624b1c.xml#id-e6abdb6983094fa592c9e7ef8c624b1c"/>
-      </children>
-      <children
-          xsi:type="archimate:DiagramModelNote"
-          id="id-765ba78ae49244ab889aec9cdae9714f"
-          textAlignment="1"
-          content="Configurable Time Frame">
-        <bounds
-            x="360"
-            y="71"
-            width="85"
-            height="37"/>
       </children>
       <children
           xsi:type="archimate:DiagramModelNote"
@@ -525,7 +478,7 @@
       fillColor="#ffbbbb">
     <bounds
         x="264"
-        y="480"
+        y="432"
         width="120"
         height="55"/>
     <archimateElement
