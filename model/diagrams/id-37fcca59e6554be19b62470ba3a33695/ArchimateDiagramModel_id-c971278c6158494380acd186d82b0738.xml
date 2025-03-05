@@ -2,7 +2,8 @@
     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
     xmlns:archimate="http://www.archimatetool.com/archimate"
     name="ACV/TCV - Domain 3 - Management/Operation of Data Space"
-    id="id-c971278c6158494380acd186d82b0738">
+    id="id-c971278c6158494380acd186d82b0738"
+    viewpoint="application_usage">
   <children
       xsi:type="archimate:DiagramModelArchimateObject"
       id="id-d7f67804ed324b34997a2c7165f1091a">
