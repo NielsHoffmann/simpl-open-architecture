@@ -1,6 +1,7 @@
 <archimate:FlowRelationship
     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
     xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Mandate to revoke"
     id="id-98812e84f0a543f4a26fd21227cec70f">
   <source
       xsi:type="archimate:BusinessEvent"

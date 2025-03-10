@@ -1,7 +1,7 @@
 <archimate:ArchimateDiagramModel
     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
     xmlns:archimate="http://www.archimatetool.com/archimate"
-    name="BP12.F - Management and Operations of the Dataspace - Dataspace Goverance Authority revoking credentials"
+    name="BP12.C.A - Management and Operations of the Dataspace - Dataspace Goverance Authority revoking credentials"
     id="id-33c4ef62ef634a43899f8893f42d700f">
   <children
       xsi:type="archimate:DiagramModelArchimateObject"
@@ -27,7 +27,7 @@
     </sourceConnections>
     <bounds
         x="573"
-        y="315"
+        y="336"
         width="509"
         height="361"/>
     <children
@@ -64,7 +64,7 @@
       </sourceConnections>
       <bounds
           x="12"
-          y="132"
+          y="144"
           width="481"
           height="205"/>
       <children
@@ -110,12 +110,17 @@
         xsi:type="archimate:DiagramModelArchimateObject"
         id="id-727831259db74c8c821b965b6cfc819a"
         targetConnections="id-699e44ed10d545e4b380243dd3726762"
-        fillColor="#80ff80">
+        fillColor="#b6ffb5">
       <sourceConnections
           xsi:type="archimate:DiagramModelArchimateConnection"
           id="id-2f17a67254474785a3e6b689e44ce4e2"
           source="id-727831259db74c8c821b965b6cfc819a"
           target="id-b32e2be3ffaa4e0ab0083d8432c25f68">
+        <bendpoints
+            startX="-128"
+            startY="66"
+            endX="-128"
+            endY="-78"/>
         <archimateRelationship
             xsi:type="archimate:FlowRelationship"
             href="FlowRelationship_id-98812e84f0a543f4a26fd21227cec70f.xml#id-98812e84f0a543f4a26fd21227cec70f"/>
@@ -137,10 +142,10 @@
       xsi:type="archimate:DiagramModelArchimateObject"
       id="id-41876feeba764f6397cfe0963f967fb1"
       targetConnections="id-c5f3175fb3b44dc289a6da719eb1d4aa"
-      fillColor="#ff0000">
+      fillColor="#ffbbbb">
     <bounds
         x="743"
-        y="699"
+        y="720"
         width="169"
         height="79"/>
     <archimateElement
