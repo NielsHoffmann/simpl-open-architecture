@@ -105,18 +105,6 @@
           xsi:type="archimate:DiagramModelArchimateObject"
           id="id-aabce51dae924c808a2dc2a4d84adce3"
           targetConnections="id-0dfede43a63741eeb8bcaf969c786769 id-252b0a3f09664a05a6e2ff6580d0f84c">
-        <sourceConnections
-            xsi:type="archimate:DiagramModelArchimateConnection"
-            id="id-b6706d4cc5ec44d690dfc65640da4d72"
-            source="id-aabce51dae924c808a2dc2a4d84adce3"
-            target="id-6f5e80f5b23f448db5b64b6e3749d51a">
-          <features
-              name="labelExpression"
-              value="Show result in UI"/>
-          <archimateRelationship
-              xsi:type="archimate:FlowRelationship"
-              href="FlowRelationship_id-98d4ffb7f15343559cad514d404b16f9.xml#id-98d4ffb7f15343559cad514d404b16f9"/>
-        </sourceConnections>
         <bounds
             x="72"
             y="744"
@@ -692,8 +680,7 @@
   </children>
   <children
       xsi:type="archimate:DiagramModelArchimateObject"
-      id="id-6f5e80f5b23f448db5b64b6e3749d51a"
-      targetConnections="id-b6706d4cc5ec44d690dfc65640da4d72">
+      id="id-6f5e80f5b23f448db5b64b6e3749d51a">
     <bounds
         x="-167"
         y="1248"

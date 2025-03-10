@@ -1,0 +1,11 @@
+<archimate:FlowRelationship
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    id="id-244ad800ca7d4e5ea6305fb0fe51469a">
+  <source
+      xsi:type="archimate:BusinessEvent"
+      href="BusinessEvent_id-58b0a6f209b14de6bab1cb62ccc54aca.xml#id-58b0a6f209b14de6bab1cb62ccc54aca"/>
+  <target
+      xsi:type="archimate:BusinessProcess"
+      href="BusinessProcess_id-4f07a57500624a55a145096d0edf1c4f.xml#id-4f07a57500624a55a145096d0edf1c4f"/>
+</archimate:FlowRelationship>
