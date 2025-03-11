@@ -61,7 +61,8 @@
       <children
           xsi:type="archimate:DiagramModelArchimateObject"
           id="id-277380c9ef174101967d264037f73d7e"
-          targetConnections="id-dfdcfeec5beb4582839aa0bf0f6f3753">
+          targetConnections="id-dfdcfeec5beb4582839aa0bf0f6f3753"
+          fillColor="#b5ffb5">
         <sourceConnections
             xsi:type="archimate:DiagramModelArchimateConnection"
             id="id-0b9a3dc8718e4482830666feb9a3309f"
@@ -257,7 +258,8 @@
   <children
       xsi:type="archimate:DiagramModelArchimateObject"
       id="id-194379f5739741ea889380c440d9e058"
-      targetConnections="id-0171002851964ead9ac63b5c7b212dda">
+      targetConnections="id-0171002851964ead9ac63b5c7b212dda"
+      fillColor="#ffbbbb">
     <bounds
         x="516"
         y="648"
