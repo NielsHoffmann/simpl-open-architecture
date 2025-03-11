@@ -4,8 +4,8 @@
     name="Mandate to revoke"
     id="id-98812e84f0a543f4a26fd21227cec70f">
   <source
-      xsi:type="archimate:BusinessEvent"
-      href="BusinessEvent_id-25ec70eb8c954d4cbbd8a97fc74362be.xml#id-25ec70eb8c954d4cbbd8a97fc74362be"/>
+      xsi:type="archimate:Junction"
+      href="Junction_id-71e490f96e9240c2b7076b1dba66e886.xml#id-71e490f96e9240c2b7076b1dba66e886"/>
   <target
       xsi:type="archimate:BusinessProcess"
       href="BusinessProcess_id-fdd733ef80544a18a2f5b95be25e8563.xml#id-fdd733ef80544a18a2f5b95be25e8563"/>
