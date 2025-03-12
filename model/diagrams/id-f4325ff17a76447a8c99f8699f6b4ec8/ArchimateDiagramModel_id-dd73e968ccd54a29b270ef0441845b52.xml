@@ -338,19 +338,6 @@
   </children>
   <children
       xsi:type="archimate:DiagramModelArchimateObject"
-      id="id-f74c9c9916c34fa6b518f9dc95cf3aba"
-      fillColor="#ffbbbb">
-    <bounds
-        x="264"
-        y="432"
-        width="120"
-        height="55"/>
-    <archimateElement
-        xsi:type="archimate:Outcome"
-        href="Outcome_id-c191cdbf1e814f55b1566e99d3438fe0.xml#id-c191cdbf1e814f55b1566e99d3438fe0"/>
-  </children>
-  <children
-      xsi:type="archimate:DiagramModelArchimateObject"
       id="id-c15827260898486c92bab7a726b9c9f2"
       targetConnections="id-dca533c87c7b460ca6010bbbbdd3fee4"
       fillColor="#ffbbbb">
