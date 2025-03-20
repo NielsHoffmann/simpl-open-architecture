@@ -146,7 +146,7 @@
           xsi:type="archimate:DiagramModelArchimateObject"
           id="id-434d8b930c77435891c9ae705374f590"
           targetConnections="id-97c95cef91f14df6ac513066bb4e6bae id-da7cb5bd97374b99b7423101172b7e4d"
-          fillColor="#ffffff">
+          fillColor="#ffffb5">
         <sourceConnections
             xsi:type="archimate:DiagramModelArchimateConnection"
             id="id-d7be691aadd947dfbe87368f4f46f80c"
@@ -174,7 +174,7 @@
           xsi:type="archimate:DiagramModelArchimateObject"
           id="id-c0574a65282d45d883a457d66bc41d2a"
           targetConnections="id-77e1cb5a45fc407ea671edb2433b3fcb id-0236f89f4d5a46229d06f1a17ee2cfa5"
-          fillColor="#ffffff">
+          fillColor="#ffffb5">
         <sourceConnections
             xsi:type="archimate:DiagramModelArchimateConnection"
             id="id-1439e8f355534b3b91564d3f3cc2b1df"
@@ -197,7 +197,7 @@
           xsi:type="archimate:DiagramModelArchimateObject"
           id="id-0fcce4f974314b6c8ae629a6da91a3a4"
           targetConnections="id-b96c0a038d094f5dbe878d1fc02c3acc id-add6e4ba4f8743309f267fda5866a6ef"
-          fillColor="#ffffff">
+          fillColor="#ffffb5">
         <sourceConnections
             xsi:type="archimate:DiagramModelArchimateConnection"
             id="id-ba69a599c0e94afea784ddb73f88d73e"
