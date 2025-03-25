@@ -1,7 +1,7 @@
 <archimate:FlowRelationship
     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
     xmlns:archimate="http://www.archimatetool.com/archimate"
-    name="Mandate to renew"
+    name="Mandate to renew credentials"
     id="id-09673be0c265408ca9fa543e8949f050">
   <source
       xsi:type="archimate:Junction"
