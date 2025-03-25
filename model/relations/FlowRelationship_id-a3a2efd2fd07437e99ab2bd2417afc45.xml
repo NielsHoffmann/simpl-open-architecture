@@ -1,0 +1,12 @@
+<archimate:FlowRelationship
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Mandate to offboard participant"
+    id="id-a3a2efd2fd07437e99ab2bd2417afc45">
+  <source
+      xsi:type="archimate:Junction"
+      href="Junction_id-71e490f96e9240c2b7076b1dba66e886.xml#id-71e490f96e9240c2b7076b1dba66e886"/>
+  <target
+      xsi:type="archimate:BusinessProcess"
+      href="BusinessProcess_id-98037338adf94f909a2b513957501a50.xml#id-98037338adf94f909a2b513957501a50"/>
+</archimate:FlowRelationship>
