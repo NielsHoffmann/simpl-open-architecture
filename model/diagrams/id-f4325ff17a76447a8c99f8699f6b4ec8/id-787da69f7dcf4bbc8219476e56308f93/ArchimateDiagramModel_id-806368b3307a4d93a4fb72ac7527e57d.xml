@@ -152,10 +152,10 @@
             href="FlowRelationship_id-3e40c530389b4178b65ff24631138c6a.xml#id-3e40c530389b4178b65ff24631138c6a"/>
       </sourceConnections>
       <bounds
-          x="156"
+          x="132"
           y="36"
-          width="120"
-          height="55"/>
+          width="169"
+          height="61"/>
       <archimateElement
           xsi:type="archimate:BusinessEvent"
           href="BusinessEvent_id-47708f4877174331b8679e4ff6033467.xml#id-47708f4877174331b8679e4ff6033467"/>
@@ -172,8 +172,8 @@
     <bounds
         x="384"
         y="480"
-        width="120"
-        height="55"/>
+        width="145"
+        height="73"/>
     <archimateElement
         xsi:type="archimate:Outcome"
         href="Outcome_id-3dc1007c2531432faeafa92ba18215c3.xml#id-3dc1007c2531432faeafa92ba18215c3"/>

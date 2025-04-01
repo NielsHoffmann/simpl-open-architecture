@@ -1,6 +1,7 @@
 <archimate:FlowRelationship
     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
     xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Catalogue Configuration"
     id="id-2c7eb2434f8b473b94426b2b85930f11">
   <source
       xsi:type="archimate:Junction"

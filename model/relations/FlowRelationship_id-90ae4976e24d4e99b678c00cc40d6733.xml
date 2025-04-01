@@ -1,6 +1,7 @@
 <archimate:FlowRelationship
     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
     xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="ID/Trust Configuration"
     id="id-90ae4976e24d4e99b678c00cc40d6733">
   <source
       xsi:type="archimate:Junction"
