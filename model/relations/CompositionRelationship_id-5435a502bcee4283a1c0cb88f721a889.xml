@@ -1,6 +1,7 @@
 <archimate:CompositionRelationship
     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
     xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Part Of"
     id="id-5435a502bcee4283a1c0cb88f721a889">
   <source
       xsi:type="archimate:BusinessProcess"
