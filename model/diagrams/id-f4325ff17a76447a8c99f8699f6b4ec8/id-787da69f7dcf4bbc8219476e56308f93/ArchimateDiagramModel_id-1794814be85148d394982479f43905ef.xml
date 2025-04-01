@@ -159,7 +159,8 @@
     <children
         xsi:type="archimate:DiagramModelArchimateObject"
         id="id-ba92d70319f342a08c82650489d60f6b"
-        targetConnections="id-d522bd7845e641e2b306349253259967">
+        targetConnections="id-d522bd7845e641e2b306349253259967"
+        fillColor="#b6ffb5">
       <sourceConnections
           xsi:type="archimate:DiagramModelArchimateConnection"
           id="id-66308d9ded0d4f99a9bba9d4677bcd8e"
@@ -170,9 +171,9 @@
             href="FlowRelationship_id-b1d61ad47b6243809407d07df39de86b.xml#id-b1d61ad47b6243809407d07df39de86b"/>
       </sourceConnections>
       <bounds
-          x="193"
+          x="192"
           y="36"
-          width="120"
+          width="144"
           height="55"/>
       <archimateElement
           xsi:type="archimate:BusinessEvent"
@@ -232,10 +233,10 @@
             href="CompositionRelationship_id-5435a502bcee4283a1c0cb88f721a889.xml#id-5435a502bcee4283a1c0cb88f721a889"/>
       </sourceConnections>
       <bounds
-          x="36"
-          y="36"
-          width="120"
-          height="55"/>
+          x="24"
+          y="42"
+          width="157"
+          height="61"/>
       <archimateElement
           xsi:type="archimate:BusinessProcess"
           href="BusinessProcess_id-4dbcd94066b64edeb5a02d292ba4b041.xml#id-4dbcd94066b64edeb5a02d292ba4b041"/>
@@ -243,12 +244,13 @@
     <children
         xsi:type="archimate:DiagramModelArchimateObject"
         id="id-9d955380c17f4d1282a2e248c8f4b43b"
-        targetConnections="id-ba8c4687e555491593aa5dbeb9d44090 id-66fedfd0228c4fd1a88ca8b4540c99f6">
+        targetConnections="id-ba8c4687e555491593aa5dbeb9d44090 id-66fedfd0228c4fd1a88ca8b4540c99f6"
+        fillColor="#ffbbbb">
       <bounds
           x="324"
           y="36"
-          width="120"
-          height="55"/>
+          width="145"
+          height="73"/>
       <archimateElement
           xsi:type="archimate:Outcome"
           href="Outcome_id-3dc1007c2531432faeafa92ba18215c3.xml#id-3dc1007c2531432faeafa92ba18215c3"/>
