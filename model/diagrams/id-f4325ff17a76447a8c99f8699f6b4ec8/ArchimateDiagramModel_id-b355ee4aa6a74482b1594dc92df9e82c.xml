@@ -6,7 +6,7 @@
   <children
       xsi:type="archimate:DiagramModelArchimateObject"
       id="id-6b64a33f299441f2b2e23331231c1663"
-      fillColor="#c0c0c0">
+      fillColor="#f9f9f9">
     <sourceConnections
         xsi:type="archimate:DiagramModelArchimateConnection"
         id="id-76dad6f6881746f497405743c060206c"
@@ -24,7 +24,8 @@
     <children
         xsi:type="archimate:DiagramModelArchimateObject"
         id="id-6313ca5942154774a296e2442ed8c865"
-        targetConnections="id-76dad6f6881746f497405743c060206c id-88903976a5a34596a7cfaed64f6e0ad9">
+        targetConnections="id-76dad6f6881746f497405743c060206c id-88903976a5a34596a7cfaed64f6e0ad9"
+        fillColor="#ffffff">
       <sourceConnections
           xsi:type="archimate:DiagramModelArchimateConnection"
           id="id-178c892ed8e64656a8a86f929e107be5"
@@ -52,7 +53,7 @@
           xsi:type="archimate:DiagramModelArchimateObject"
           id="id-d4d87a2254a042f7b9be393478f91a1a"
           targetConnections="id-178c892ed8e64656a8a86f929e107be5 id-43aa71e0d7224f108b19ef9e853eca0f"
-          fillColor="#ffffff">
+          fillColor="#ffffb5">
         <sourceConnections
             xsi:type="archimate:DiagramModelArchimateConnection"
             id="id-95eb35b10196478f921297f351fe2ec4"

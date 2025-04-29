@@ -1,0 +1,12 @@
+<archimate:FlowRelationship
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Mandate to suspend"
+    id="id-55f2eb600dcc4ea3ae28e35029faad3a">
+  <source
+      xsi:type="archimate:Junction"
+      href="Junction_id-71e490f96e9240c2b7076b1dba66e886.xml#id-71e490f96e9240c2b7076b1dba66e886"/>
+  <target
+      xsi:type="archimate:BusinessProcess"
+      href="BusinessProcess_id-c0e89b1e7d824ed9bc7bf1594b241927.xml#id-c0e89b1e7d824ed9bc7bf1594b241927"/>
+</archimate:FlowRelationship>

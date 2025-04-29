@@ -1,0 +1,12 @@
+<archimate:FlowRelationship
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Mandate to re-activate"
+    id="id-d57d7ff605dc4e708166657ca467d82c">
+  <source
+      xsi:type="archimate:Junction"
+      href="Junction_id-71e490f96e9240c2b7076b1dba66e886.xml#id-71e490f96e9240c2b7076b1dba66e886"/>
+  <target
+      xsi:type="archimate:BusinessProcess"
+      href="BusinessProcess_id-cae03e63063f4ed5a85e631f1058ca51.xml#id-cae03e63063f4ed5a85e631f1058ca51"/>
+</archimate:FlowRelationship>
