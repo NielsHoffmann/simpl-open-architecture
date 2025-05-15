@@ -9,9 +9,9 @@
       targetConnections="id-71463f6fffd7431abc791a8987a8f29c"
       fillColor="#ffbbbb">
     <bounds
-        x="-108"
+        x="-120"
         y="552"
-        width="120"
+        width="145"
         height="55"/>
     <archimateElement
         xsi:type="archimate:Outcome"
