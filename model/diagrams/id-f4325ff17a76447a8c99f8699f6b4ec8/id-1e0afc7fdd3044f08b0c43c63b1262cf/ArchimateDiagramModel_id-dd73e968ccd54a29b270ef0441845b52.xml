@@ -257,9 +257,9 @@
       targetConnections="id-dca533c87c7b460ca6010bbbbdd3fee4"
       fillColor="#ffbbbb">
     <bounds
-        x="-521"
+        x="-540"
         y="552"
-        width="120"
+        width="168"
         height="55"/>
     <archimateElement
         xsi:type="archimate:Outcome"
