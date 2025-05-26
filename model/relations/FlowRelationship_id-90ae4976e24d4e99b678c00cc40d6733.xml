@@ -1,0 +1,12 @@
+<archimate:FlowRelationship
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="ID/Trust Configuration"
+    id="id-90ae4976e24d4e99b678c00cc40d6733">
+  <source
+      xsi:type="archimate:Junction"
+      href="Junction_id-8f5e24b17acf4fdf85c78abe44756cef.xml#id-8f5e24b17acf4fdf85c78abe44756cef"/>
+  <target
+      xsi:type="archimate:BusinessProcess"
+      href="BusinessProcess_id-b2c2bbd42e1643d383fe7a93509e0698.xml#id-b2c2bbd42e1643d383fe7a93509e0698"/>
+</archimate:FlowRelationship>
