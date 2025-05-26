@@ -119,7 +119,7 @@
     <children
         xsi:type="archimate:DiagramModelArchimateObject"
         id="id-bcdf213115cf4676913f01944cdee1eb"
-        targetConnections="id-01e0791d833e454db43d2294c19224dd id-196edc39b3af4199a590416fffc2284c"
+        targetConnections="id-196edc39b3af4199a590416fffc2284c id-01e0791d833e454db43d2294c19224dd"
         fillColor="#ffffff">
       <bounds
           x="288"
