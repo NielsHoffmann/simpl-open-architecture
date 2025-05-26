@@ -493,7 +493,7 @@
         xsi:type="archimate:DiagramModelArchimateObject"
         id="id-d0f14384c5e4487d9ea7c8268fe6a0f6"
         targetConnections="id-5da2b97726d14aa68680edd2dfce08b4 id-73781cf5d16b40e4989f0098c3b245c2"
-        fillColor="#ffffff">
+        fillColor="#f9f9f9">
       <bounds
           x="336"
           y="24"
