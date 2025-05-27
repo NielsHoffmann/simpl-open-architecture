@@ -1,0 +1,12 @@
+<archimate:FlowRelationship
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Syntax not valid"
+    id="id-afe23a8daff44bff82788f9890fece7b">
+  <source
+      xsi:type="archimate:Junction"
+      href="Junction_id-2ff98599e7404dcbba93979727a609ec.xml#id-2ff98599e7404dcbba93979727a609ec"/>
+  <target
+      xsi:type="archimate:Junction"
+      href="Junction_id-ac3ce6ef94eb4145a31d273d6a2f04b9.xml#id-ac3ce6ef94eb4145a31d273d6a2f04b9"/>
+</archimate:FlowRelationship>

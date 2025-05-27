@@ -1,0 +1,12 @@
+<archimate:FlowRelationship
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Quality rules valid"
+    id="id-0147fb2342214a9093ed0d9bb7336834">
+  <source
+      xsi:type="archimate:Junction"
+      href="Junction_id-873963d5c80f472882197bb9f99bb280.xml#id-873963d5c80f472882197bb9f99bb280"/>
+  <target
+      xsi:type="archimate:Junction"
+      href="Junction_id-34c7fae0b2a24288a216c02ad325b666.xml#id-34c7fae0b2a24288a216c02ad325b666"/>
+</archimate:FlowRelationship>
