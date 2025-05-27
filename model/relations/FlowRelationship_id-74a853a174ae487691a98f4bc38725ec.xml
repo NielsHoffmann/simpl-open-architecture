@@ -1,0 +1,12 @@
+<archimate:FlowRelationship
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Scenario 2: Shared Application"
+    id="id-74a853a174ae487691a98f4bc38725ec">
+  <source
+      xsi:type="archimate:Junction"
+      href="Junction_id-c77994472b2e46f6826952d57afde964.xml#id-c77994472b2e46f6826952d57afde964"/>
+  <target
+      xsi:type="archimate:BusinessProcess"
+      href="BusinessProcess_id-610f912c4dc3419eaba5114b6cb39161.xml#id-610f912c4dc3419eaba5114b6cb39161"/>
+</archimate:FlowRelationship>
