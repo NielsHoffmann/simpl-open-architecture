@@ -186,9 +186,9 @@
         </sourceConnections>
         <bounds
             x="340"
-            y="96"
-            width="120"
-            height="55"/>
+            y="93"
+            width="153"
+            height="67"/>
         <archimateElement
             xsi:type="archimate:BusinessProcess"
             href="BusinessProcess_id-d2f385aae38647ad9b610a42490f2623.xml#id-d2f385aae38647ad9b610a42490f2623"/>
@@ -207,10 +207,10 @@
               href="FlowRelationship_id-e21dc714424743e090c87a2af7679a45.xml#id-e21dc714424743e090c87a2af7679a45"/>
         </sourceConnections>
         <bounds
-            x="180"
-            y="96"
-            width="120"
-            height="55"/>
+            x="156"
+            y="84"
+            width="144"
+            height="85"/>
         <archimateElement
             xsi:type="archimate:BusinessProcess"
             href="BusinessProcess_id-e9601a8b128d4827bc594e8fe1b5b1bd.xml#id-e9601a8b128d4827bc594e8fe1b5b1bd"/>
@@ -355,8 +355,8 @@
         <bounds
             x="372"
             y="684"
-            width="120"
-            height="55"/>
+            width="133"
+            height="70"/>
         <archimateElement
             xsi:type="archimate:BusinessProcess"
             href="BusinessProcess_id-726b5376a44d48dc8d371075310460e5.xml#id-726b5376a44d48dc8d371075310460e5"/>
@@ -462,9 +462,9 @@
         </sourceConnections>
         <bounds
             x="221"
-            y="684"
-            width="120"
-            height="55"/>
+            y="682"
+            width="133"
+            height="70"/>
         <archimateElement
             xsi:type="archimate:BusinessProcess"
             href="BusinessProcess_id-ea170f6b76f946c1b2b2e192856d7fa5.xml#id-ea170f6b76f946c1b2b2e192856d7fa5"/>
@@ -488,10 +488,10 @@
               href="FlowRelationship_id-9f7c57f7f1b14052ba567c66b3451e7e.xml#id-9f7c57f7f1b14052ba567c66b3451e7e"/>
         </sourceConnections>
         <bounds
-            x="73"
-            y="684"
-            width="120"
-            height="55"/>
+            x="48"
+            y="685"
+            width="133"
+            height="84"/>
         <archimateElement
             xsi:type="archimate:BusinessProcess"
             href="BusinessProcess_id-13f7d647f4494f8b88c825a6d6c1e1dd.xml#id-13f7d647f4494f8b88c825a6d6c1e1dd"/>
