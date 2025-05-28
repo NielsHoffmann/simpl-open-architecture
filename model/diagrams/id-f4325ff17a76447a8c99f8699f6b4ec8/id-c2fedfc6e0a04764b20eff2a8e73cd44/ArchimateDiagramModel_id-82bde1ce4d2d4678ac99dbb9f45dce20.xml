@@ -1,7 +1,7 @@
 <archimate:ArchimateDiagramModel
     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
     xmlns:archimate="http://www.archimatetool.com/archimate"
-    name="BP09B. Consumer receives data processing service over a dataset via an Application"
+    name="BP09B. Detailed Level - Consumer receives data processing service over a dataset via an Application"
     id="id-82bde1ce4d2d4678ac99dbb9f45dce20">
   <children
       xsi:type="archimate:DiagramModelArchimateObject"
@@ -355,15 +355,6 @@
           xsi:type="archimate:DiagramModelArchimateObject"
           id="id-82efffd777074a9ebba37166604b74b3"
           targetConnections="id-1ad3b0a177bc4964a4b8a0a6f6f44c8e id-ba462850dda14266a8d030ee8a08bee8">
-        <sourceConnections
-            xsi:type="archimate:DiagramModelArchimateConnection"
-            id="id-96799149a7844b7e951f11b292bbc846"
-            source="id-82efffd777074a9ebba37166604b74b3"
-            target="id-1e351fd8d3d5480497acf75721925429">
-          <archimateRelationship
-              xsi:type="archimate:RealizationRelationship"
-              href="RealizationRelationship_id-c64cd70a4ca447fbba502d4a3532fe42.xml#id-c64cd70a4ca447fbba502d4a3532fe42"/>
-        </sourceConnections>
         <bounds
             x="373"
             y="456"
@@ -431,6 +422,24 @@
             xsi:type="archimate:CompositionRelationship"
             href="CompositionRelationship_id-cd65401925e343a1afd16295121655f3.xml#id-cd65401925e343a1afd16295121655f3"/>
       </sourceConnections>
+      <sourceConnections
+          xsi:type="archimate:DiagramModelArchimateConnection"
+          id="id-7daec0b890ad44d88ad883883d715e6a"
+          source="id-9d0fc99c2eac410088748818a98ed240"
+          target="id-aaa2d7715e334134b157be60c1c8149f">
+        <archimateRelationship
+            xsi:type="archimate:RealizationRelationship"
+            href="RealizationRelationship_id-ed60820a78e341eab7ddd1ac8fbb4ed8.xml#id-ed60820a78e341eab7ddd1ac8fbb4ed8"/>
+      </sourceConnections>
+      <sourceConnections
+          xsi:type="archimate:DiagramModelArchimateConnection"
+          id="id-96799149a7844b7e951f11b292bbc846"
+          source="id-9d0fc99c2eac410088748818a98ed240"
+          target="id-1e351fd8d3d5480497acf75721925429">
+        <archimateRelationship
+            xsi:type="archimate:RealizationRelationship"
+            href="RealizationRelationship_id-c64cd70a4ca447fbba502d4a3532fe42.xml#id-c64cd70a4ca447fbba502d4a3532fe42"/>
+      </sourceConnections>
       <bounds
           x="36"
           y="108"
@@ -462,15 +471,6 @@
           xsi:type="archimate:DiagramModelArchimateObject"
           id="id-dbeecb25fe6e44ffae920db17c8b529c"
           targetConnections="id-d2611ce64d13476085d64b0865bb0905 id-6beb7691f528466d8476f94ce6b5b611 id-667c6e8342774f7bb34786bd09d34192">
-        <sourceConnections
-            xsi:type="archimate:DiagramModelArchimateConnection"
-            id="id-7daec0b890ad44d88ad883883d715e6a"
-            source="id-dbeecb25fe6e44ffae920db17c8b529c"
-            target="id-aaa2d7715e334134b157be60c1c8149f">
-          <archimateRelationship
-              xsi:type="archimate:RealizationRelationship"
-              href="RealizationRelationship_id-ed60820a78e341eab7ddd1ac8fbb4ed8.xml#id-ed60820a78e341eab7ddd1ac8fbb4ed8"/>
-        </sourceConnections>
         <bounds
             x="216"
             y="708"
