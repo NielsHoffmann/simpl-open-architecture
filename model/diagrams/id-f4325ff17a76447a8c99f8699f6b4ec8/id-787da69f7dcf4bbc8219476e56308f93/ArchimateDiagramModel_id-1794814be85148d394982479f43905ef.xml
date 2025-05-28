@@ -1,7 +1,7 @@
 <archimate:ArchimateDiagramModel
     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
     xmlns:archimate="http://www.archimatetool.com/archimate"
-    name="BP02B.01. Setup of ID/Trust in the Dataspace Governance Authority"
+    name="BP02B.01. Setup of ID and Trust in the Dataspace Governance Authority"
     id="id-1794814be85148d394982479f43905ef">
   <children
       xsi:type="archimate:DiagramModelArchimateObject"
