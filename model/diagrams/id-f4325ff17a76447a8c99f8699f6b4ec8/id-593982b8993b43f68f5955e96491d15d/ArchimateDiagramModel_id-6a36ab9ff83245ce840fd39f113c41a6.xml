@@ -10,7 +10,7 @@
     <bounds
         y="96"
         width="517"
-        height="301"/>
+        height="325"/>
     <children
         xsi:type="archimate:DiagramModelArchimateObject"
         id="id-e7587253cdcb4af5b79800191afa970b"
@@ -41,7 +41,7 @@
           x="12"
           y="108"
           width="493"
-          height="181"/>
+          height="205"/>
       <children
           xsi:type="archimate:DiagramModelArchimateObject"
           id="id-d3f643480ac742ccb48dda5a890bbfa4"
@@ -99,7 +99,7 @@
             x="24"
             y="96"
             width="132"
-            height="73"/>
+            height="85"/>
         <archimateElement
             xsi:type="archimate:BusinessProcess"
             href="BusinessProcess_id-3d2f3d4eefae41629df2735653e8c821.xml#id-3d2f3d4eefae41629df2735653e8c821"/>
@@ -112,7 +112,7 @@
             x="180"
             y="96"
             width="136"
-            height="73"/>
+            height="85"/>
         <archimateElement
             xsi:type="archimate:BusinessProcess"
             href="BusinessProcess_id-4c2b4aa59dee49faac57f198d1e1fb8d.xml#id-4c2b4aa59dee49faac57f198d1e1fb8d"/>
@@ -125,7 +125,7 @@
             x="336"
             y="96"
             width="132"
-            height="73"/>
+            height="85"/>
         <archimateElement
             xsi:type="archimate:BusinessProcess"
             href="BusinessProcess_id-2bab0208ac884a65bdcd2acb8790cc79.xml#id-2bab0208ac884a65bdcd2acb8790cc79"/>
@@ -146,7 +146,7 @@
         x="528"
         y="96"
         width="349"
-        height="301"/>
+        height="325"/>
     <children
         xsi:type="archimate:DiagramModelArchimateObject"
         id="id-1a97171c6c0f43f9b22e5f4339af1c38"
@@ -173,7 +173,7 @@
           x="12"
           y="108"
           width="325"
-          height="181"/>
+          height="205"/>
       <children
           xsi:type="archimate:DiagramModelArchimateObject"
           id="id-f6f9e4e6489a488e803cf247e6e566fb">
@@ -181,7 +181,7 @@
             x="24"
             y="96"
             width="132"
-            height="73"/>
+            height="85"/>
         <archimateElement
             xsi:type="archimate:BusinessProcess"
             href="BusinessProcess_id-190c717390d0410d8724702117b85bde.xml#id-190c717390d0410d8724702117b85bde"/>
@@ -193,7 +193,7 @@
             x="168"
             y="96"
             width="132"
-            height="73"/>
+            height="85"/>
         <archimateElement
             xsi:type="archimate:BusinessProcess"
             href="BusinessProcess_id-7562940289d04979b5f8658c738b9267.xml#id-7562940289d04979b5f8658c738b9267"/>
@@ -213,7 +213,7 @@
       fillColor="#ffbbbb">
     <bounds
         x="564"
-        y="408"
+        y="444"
         width="133"
         height="73"/>
     <archimateElement
@@ -227,7 +227,7 @@
       fillColor="#ffbbbb">
     <bounds
         x="708"
-        y="408"
+        y="444"
         width="133"
         height="73"/>
     <archimateElement
