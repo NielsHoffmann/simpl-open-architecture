@@ -1,7 +1,7 @@
 <archimate:TriggeringRelationship
     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
     xmlns:archimate="http://www.archimatetool.com/archimate"
-    name="[ASYNC] Notifies credential and IDAS change"
+    name="[ASYNC] Notifies identity attribute change"
     id="id-8249f6d0ad7c472680a730602d20d306">
   <source
       xsi:type="archimate:ApplicationComponent"
