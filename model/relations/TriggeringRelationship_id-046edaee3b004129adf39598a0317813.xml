@@ -1,0 +1,12 @@
+<archimate:TriggeringRelationship
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="fetches participant id by credential id"
+    id="id-046edaee3b004129adf39598a0317813">
+  <source
+      xsi:type="archimate:ApplicationComponent"
+      href="ApplicationComponent_id-4053160b8045460d9de3219b5beca7ed.xml#id-4053160b8045460d9de3219b5beca7ed"/>
+  <target
+      xsi:type="archimate:ApplicationComponent"
+      href="ApplicationComponent_id-d1aa1eccee2646cf8f0179e6a42f312e.xml#id-d1aa1eccee2646cf8f0179e6a42f312e"/>
+</archimate:TriggeringRelationship>
