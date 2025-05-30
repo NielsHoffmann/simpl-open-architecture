@@ -7,6 +7,6 @@
       xsi:type="archimate:Junction"
       href="Junction_id-145f89b393994718848d7281a4117a93.xml#id-145f89b393994718848d7281a4117a93"/>
   <target
-      xsi:type="archimate:BusinessEvent"
-      href="BusinessEvent_id-12d38bda582e4569a61521efa3e76a8f.xml#id-12d38bda582e4569a61521efa3e76a8f"/>
+      xsi:type="archimate:BusinessProcess"
+      href="BusinessProcess_id-b74f9228f57849c9867418184a8943f8.xml#id-b74f9228f57849c9867418184a8943f8"/>
 </archimate:FlowRelationship>
