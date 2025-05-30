@@ -1,7 +1,7 @@
 <archimate:ArchimateDiagramModel
     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
     xmlns:archimate="http://www.archimatetool.com/archimate"
-    name="BP02B.02. Setup of ID/Trust in the Dataspace Governance Authority"
+    name="BP02B.01. Setup of ID and Trust in the Dataspace Governance Authority"
     id="id-1794814be85148d394982479f43905ef">
   <children
       xsi:type="archimate:DiagramModelArchimateObject"
@@ -33,7 +33,7 @@
     <children
         xsi:type="archimate:DiagramModelArchimateObject"
         id="id-9f4516535b41423caabb562d620e7321"
-        targetConnections="id-6e492ef9ba944742baf3b246087406a4 id-c6183e2657ec4e988ec327ec55ec2e29"
+        targetConnections="id-c6183e2657ec4e988ec327ec55ec2e29 id-6e492ef9ba944742baf3b246087406a4"
         fillColor="#ffffff"
         imagePosition="1">
       <sourceConnections
@@ -257,7 +257,7 @@
         xsi:type="archimate:DiagramModelArchimateObject"
         id="id-9d955380c17f4d1282a2e248c8f4b43b"
         targetConnections="id-ba8c4687e555491593aa5dbeb9d44090 id-66fedfd0228c4fd1a88ca8b4540c99f6"
-        fillColor="#f9f9f9">
+        fillColor="#ffffff">
       <bounds
           x="324"
           y="36"
