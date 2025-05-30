@@ -111,17 +111,38 @@
           target="id-e67fb92f226141559b5ca6141a09e390">
         <bendpoints
             startX="-48"
-            startY="-63"
+            startY="-75"
             endX="540"
-            endY="-63"/>
+            endY="-75"/>
         <bendpoints
             startX="-540"
-            startY="-63"
+            startY="-75"
             endX="48"
-            endY="-63"/>
+            endY="-75"/>
         <archimateRelationship
             xsi:type="archimate:TriggeringRelationship"
             href="TriggeringRelationship_id-8249f6d0ad7c472680a730602d20d306.xml#id-8249f6d0ad7c472680a730602d20d306"/>
+      </sourceConnections>
+      <sourceConnections
+          xsi:type="archimate:DiagramModelArchimateConnection"
+          id="id-1342f44b8ec84ddfafcb815845792df3"
+          lineColor="#0000ff"
+          textAlignment="1"
+          source="id-a52d74dc2b8e46b7ad48ba18166f4c9a"
+          target="id-e67fb92f226141559b5ca6141a09e390">
+        <bendpoints
+            startX="-60"
+            startY="-51"
+            endX="528"
+            endY="-51"/>
+        <bendpoints
+            startX="-528"
+            startY="-51"
+            endX="60"
+            endY="-51"/>
+        <archimateRelationship
+            xsi:type="archimate:TriggeringRelationship"
+            href="TriggeringRelationship_id-74abaf33bbb74f66bb5b5327edb3e7d3.xml#id-74abaf33bbb74f66bb5b5327edb3e7d3"/>
       </sourceConnections>
       <bounds
           x="864"
@@ -275,7 +296,7 @@
     <children
         xsi:type="archimate:DiagramModelArchimateObject"
         id="id-e67fb92f226141559b5ca6141a09e390"
-        targetConnections="id-6f2e332799ec4befaec2f337dbb1c3a2 id-dad067b4ff7f483ca563b0bb82ae1af5 id-db7682deac664dd5b64325f492d596b1 id-fe6848a1b9424dea98997ad46ff270d9 id-b2b7e7f7cef84888829b25c7824672a0">
+        targetConnections="id-6f2e332799ec4befaec2f337dbb1c3a2 id-dad067b4ff7f483ca563b0bb82ae1af5 id-db7682deac664dd5b64325f492d596b1 id-fe6848a1b9424dea98997ad46ff270d9 id-b2b7e7f7cef84888829b25c7824672a0 id-1342f44b8ec84ddfafcb815845792df3">
       <sourceConnections
           xsi:type="archimate:DiagramModelArchimateConnection"
           id="id-674de594c378472d8db47ca63899f817"
