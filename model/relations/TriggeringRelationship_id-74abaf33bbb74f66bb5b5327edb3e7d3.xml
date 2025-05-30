@@ -1,0 +1,12 @@
+<archimate:TriggeringRelationship
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="[ASYNC] Notifies credential changed"
+    id="id-74abaf33bbb74f66bb5b5327edb3e7d3">
+  <source
+      xsi:type="archimate:ApplicationComponent"
+      href="ApplicationComponent_id-a0dc616475fc41259743e4ad867cb2cb.xml#id-a0dc616475fc41259743e4ad867cb2cb"/>
+  <target
+      xsi:type="archimate:ApplicationComponent"
+      href="ApplicationComponent_id-19b080a79eb3413a907f96f7ee6fdd9c.xml#id-19b080a79eb3413a907f96f7ee6fdd9c"/>
+</archimate:TriggeringRelationship>

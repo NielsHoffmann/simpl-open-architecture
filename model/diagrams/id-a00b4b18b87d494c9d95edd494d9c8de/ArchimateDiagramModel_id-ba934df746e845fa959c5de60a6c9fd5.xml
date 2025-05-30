@@ -1,0 +1,42 @@
+<archimate:ArchimateDiagramModel
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="New ArchiMate View"
+    id="id-ba934df746e845fa959c5de60a6c9fd5">
+  <children
+      xsi:type="archimate:DiagramModelArchimateObject"
+      id="id-fbbdaea02ac2446bb3e9a747b6b558a5">
+    <bounds
+        x="252"
+        y="288"
+        width="120"
+        height="55"/>
+    <archimateElement
+        xsi:type="archimate:BusinessActor"
+        href="BusinessActor_id-b8bdb12b5f154a6dabebbe0c1df23d44.xml#id-b8bdb12b5f154a6dabebbe0c1df23d44"/>
+  </children>
+  <children
+      xsi:type="archimate:DiagramModelArchimateObject"
+      id="id-658f681c15424a1e8159b23febc64ef2">
+    <bounds
+        x="600"
+        y="234"
+        width="120"
+        height="55"/>
+    <archimateElement
+        xsi:type="archimate:BusinessObject"
+        href="BusinessObject_id-ddf7e95bc1df4a1793c3df2440d2d0dd.xml#id-ddf7e95bc1df4a1793c3df2440d2d0dd"/>
+  </children>
+  <children
+      xsi:type="archimate:DiagramModelArchimateObject"
+      id="id-a1645ccf53454e5fa7c1cc6e5baaa135">
+    <bounds
+        x="719"
+        y="444"
+        width="120"
+        height="55"/>
+    <archimateElement
+        xsi:type="archimate:BusinessProcess"
+        href="BusinessProcess_id-abb2c3fcd0824ec7a2b5519bba63be11.xml#id-abb2c3fcd0824ec7a2b5519bba63be11"/>
+  </children>
+</archimate:ArchimateDiagramModel>
