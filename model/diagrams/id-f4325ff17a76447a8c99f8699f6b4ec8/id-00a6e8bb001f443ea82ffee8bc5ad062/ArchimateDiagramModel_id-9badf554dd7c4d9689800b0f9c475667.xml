@@ -1,7 +1,7 @@
 <archimate:ArchimateDiagramModel
     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
     xmlns:archimate="http://www.archimatetool.com/archimate"
-    name="BP12C. Management and Operations of the Datapace"
+    name="BP12C. Credentials actions by the Governance Authority"
     id="id-9badf554dd7c4d9689800b0f9c475667">
   <children
       xsi:type="archimate:DiagramModelArchimateObject"
@@ -120,7 +120,7 @@
         xsi:type="archimate:DiagramModelArchimateObject"
         id="id-bcdf213115cf4676913f01944cdee1eb"
         targetConnections="id-196edc39b3af4199a590416fffc2284c id-01e0791d833e454db43d2294c19224dd"
-        fillColor="#f9f9f9">
+        fillColor="#ffffff">
       <bounds
           x="288"
           y="192"
@@ -134,7 +134,7 @@
         xsi:type="archimate:DiagramModelArchimateObject"
         id="id-2de5f6769f1c4998a6116828201dcfc2"
         targetConnections="id-ca80a97ae56f4d54902f489af4109435 id-73929514085d4cce9f369a1ceb80e7b9"
-        fillColor="#f9f9f9">
+        fillColor="#ffffff">
       <bounds
           x="288"
           y="120"
@@ -170,7 +170,7 @@
         xsi:type="archimate:DiagramModelArchimateObject"
         id="id-a4f41fcc63d34444b7a641c6a2dde3da"
         targetConnections="id-10f65e853130495793fa9db3b3a2fa6b id-8f1a924fffb8487d935432a0633ac7b0"
-        fillColor="#f9f9f9">
+        fillColor="#ffffff">
       <bounds
           x="288"
           y="36"
