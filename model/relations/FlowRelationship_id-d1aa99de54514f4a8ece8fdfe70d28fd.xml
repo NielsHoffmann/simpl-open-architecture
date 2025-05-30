@@ -1,0 +1,12 @@
+<archimate:FlowRelationship
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Error occoured"
+    id="id-d1aa99de54514f4a8ece8fdfe70d28fd">
+  <source
+      xsi:type="archimate:Junction"
+      href="Junction_id-5d310d4f4f904071a11327f80493a8b9.xml#id-5d310d4f4f904071a11327f80493a8b9"/>
+  <target
+      xsi:type="archimate:BusinessProcess"
+      href="BusinessProcess_id-dda12bf48b594ada9fb61b911498399c.xml#id-dda12bf48b594ada9fb61b911498399c"/>
+</archimate:FlowRelationship>

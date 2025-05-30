@@ -72,7 +72,7 @@
           id="id-a51d3f1532574bcd9b1b536e9ce68a00"
           targetConnections="id-50e840fd24fe40caa9a2a5ddf80fdfea id-60f19e459d2b498f8d61545650c9b515">
         <bounds
-            x="48"
+            x="36"
             y="132"
             width="181"
             height="67"/>
@@ -94,10 +94,10 @@
               href="FlowRelationship_id-28a940de7c4049afbb863086903c879a.xml#id-28a940de7c4049afbb863086903c879a"/>
         </sourceConnections>
         <bounds
-            x="79"
+            x="36"
             y="48"
-            width="120"
-            height="55"/>
+            width="181"
+            height="67"/>
         <archimateElement
             xsi:type="archimate:BusinessProcess"
             href="BusinessProcess_id-a4d8df9fdf8247fe982ae5dee0040524.xml#id-a4d8df9fdf8247fe982ae5dee0040524"/>
@@ -128,8 +128,8 @@
       <bounds
           x="54"
           y="24"
-          width="169"
-          height="61"/>
+          width="181"
+          height="67"/>
       <archimateElement
           xsi:type="archimate:BusinessEvent"
           href="BusinessEvent_id-817af6928ad64db8a7ba6f827c2afe79.xml#id-817af6928ad64db8a7ba6f827c2afe79"/>
@@ -196,8 +196,8 @@
         <bounds
             x="24"
             y="48"
-            width="193"
-            height="55"/>
+            width="181"
+            height="67"/>
         <archimateElement
             xsi:type="archimate:BusinessProcess"
             href="BusinessProcess_id-462515931466474882595085325de02b.xml#id-462515931466474882595085325de02b"/>
@@ -219,7 +219,7 @@
         x="146"
         y="672"
         width="181"
-        height="55"/>
+        height="67"/>
     <archimateElement
         xsi:type="archimate:Outcome"
         href="Outcome_id-52848b2fac594288af71c5b3ffa433ea.xml#id-52848b2fac594288af71c5b3ffa433ea"/>
