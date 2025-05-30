@@ -1,7 +1,7 @@
 <archimate:FlowRelationship
     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
     xmlns:archimate="http://www.archimatetool.com/archimate"
-    name="Revoke"
+    name="revoke"
     id="id-f44070e29f4c430cb04158aa6273b6fd">
   <source
       xsi:type="archimate:Junction"
