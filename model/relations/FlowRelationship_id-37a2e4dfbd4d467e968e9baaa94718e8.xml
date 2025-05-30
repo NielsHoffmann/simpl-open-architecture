@@ -3,9 +3,9 @@
     xmlns:archimate="http://www.archimatetool.com/archimate"
     id="id-37a2e4dfbd4d467e968e9baaa94718e8">
   <source
-      xsi:type="archimate:BusinessEvent"
-      href="BusinessEvent_id-12d38bda582e4569a61521efa3e76a8f.xml#id-12d38bda582e4569a61521efa3e76a8f"/>
-  <target
       xsi:type="archimate:BusinessProcess"
-      href="BusinessProcess_id-9c62301890494703b5fe0dc560319d3c.xml#id-9c62301890494703b5fe0dc560319d3c"/>
+      href="BusinessProcess_id-b74f9228f57849c9867418184a8943f8.xml#id-b74f9228f57849c9867418184a8943f8"/>
+  <target
+      xsi:type="archimate:Junction"
+      href="Junction_id-cfcfb7dfb7444fbf97f379caae66f135.xml#id-cfcfb7dfb7444fbf97f379caae66f135"/>
 </archimate:FlowRelationship>
