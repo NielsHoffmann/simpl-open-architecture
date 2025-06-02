@@ -82,7 +82,7 @@
       <bounds
           x="12"
           y="108"
-          width="157"
+          width="169"
           height="55"/>
       <archimateElement
           xsi:type="archimate:BusinessProcess"
@@ -104,7 +104,7 @@
       <bounds
           x="12"
           y="180"
-          width="157"
+          width="169"
           height="55"/>
       <archimateElement
           xsi:type="archimate:BusinessProcess"
@@ -192,7 +192,7 @@
       <bounds
           x="12"
           y="36"
-          width="157"
+          width="169"
           height="55"/>
       <archimateElement
           xsi:type="archimate:BusinessProcess"

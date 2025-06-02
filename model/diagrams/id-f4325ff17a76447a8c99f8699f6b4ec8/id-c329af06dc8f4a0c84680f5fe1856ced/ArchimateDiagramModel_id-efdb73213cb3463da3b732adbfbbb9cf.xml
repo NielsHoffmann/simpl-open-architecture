@@ -144,9 +144,9 @@
           id="id-b0712c9711a44ff9a37dc722553e8a1d"
           targetConnections="id-cc0d9c2bb79b413ab2f62e8d022316ed">
         <bounds
-            x="132"
+            x="108"
             y="60"
-            width="120"
+            width="144"
             height="55"/>
         <archimateElement
             xsi:type="archimate:BusinessProcess"
