@@ -35,8 +35,17 @@
         id="id-e7da1c46a98a4695b2af8df18e69cd03"
         targetConnections="id-245afbd7101349fba7a7548764c0bb86"
         fillColor="#bbffbb">
+      <sourceConnections
+          xsi:type="archimate:DiagramModelArchimateConnection"
+          id="id-0c3282edf0cd472d866bb0d0135a4923"
+          source="id-e7da1c46a98a4695b2af8df18e69cd03"
+          target="id-69175acf9cc04c7896c3133ffb486e52">
+        <archimateRelationship
+            xsi:type="archimate:FlowRelationship"
+            href="FlowRelationship_id-1fbb503d83d24f11a4aca86888da666c.xml#id-1fbb503d83d24f11a4aca86888da666c"/>
+      </sourceConnections>
       <bounds
-          x="180"
+          x="192"
           y="48"
           width="120"
           height="55"/>
@@ -75,7 +84,7 @@
       <children
           xsi:type="archimate:DiagramModelArchimateObject"
           id="id-69175acf9cc04c7896c3133ffb486e52"
-          targetConnections="id-22406734d7eb4003a5712c3ef819fa56">
+          targetConnections="id-22406734d7eb4003a5712c3ef819fa56 id-0c3282edf0cd472d866bb0d0135a4923">
         <bounds
             x="132"
             y="60"
