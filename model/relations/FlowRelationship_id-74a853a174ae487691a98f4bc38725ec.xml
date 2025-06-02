@@ -1,7 +1,7 @@
 <archimate:FlowRelationship
     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
     xmlns:archimate="http://www.archimatetool.com/archimate"
-    name="Scenario 2: Shared Application"
+    name="Scenario 2: Shared application"
     id="id-74a853a174ae487691a98f4bc38725ec">
   <source
       xsi:type="archimate:Junction"
