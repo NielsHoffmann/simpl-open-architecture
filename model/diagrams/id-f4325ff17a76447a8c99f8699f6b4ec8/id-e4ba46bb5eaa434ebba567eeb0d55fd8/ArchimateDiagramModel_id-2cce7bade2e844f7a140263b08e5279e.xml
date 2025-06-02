@@ -1,7 +1,7 @@
 <archimate:ArchimateDiagramModel
     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
     xmlns:archimate="http://www.archimatetool.com/archimate"
-    name="BP06. Detailed Level - Consumers search resources on dataspace's Catalogues"
+    name="BP06 Detailed Level - Consumers search resources on dataspace's Catalogues"
     id="id-2cce7bade2e844f7a140263b08e5279e">
   <children
       xsi:type="archimate:DiagramModelArchimateObject"
@@ -398,6 +398,17 @@
       <archimateElement
           xsi:type="archimate:Outcome"
           href="Outcome_id-a13bc3fc130a4afc93f9b35d4d3e4932.xml#id-a13bc3fc130a4afc93f9b35d4d3e4932"/>
+    </children>
+    <children
+        xsi:type="archimate:DiagramModelNote"
+        id="id-c301bf505891418697a5737078d4131a"
+        textAlignment="1"
+        content="Still under development">
+      <bounds
+          x="192"
+          y="81"
+          width="193"
+          height="25"/>
     </children>
     <archimateElement
         xsi:type="archimate:Requirement"
