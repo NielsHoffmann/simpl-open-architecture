@@ -38,8 +38,8 @@
       <bounds
           x="144"
           y="36"
-          width="181"
-          height="49"/>
+          width="158"
+          height="55"/>
       <archimateElement
           xsi:type="archimate:BusinessEvent"
           href="BusinessEvent_id-55e2fe49f09c454ba1ac4b82a50f3995.xml#id-55e2fe49f09c454ba1ac4b82a50f3995"/>
@@ -155,7 +155,7 @@
         <bounds
             x="216"
             y="75"
-            width="144"
+            width="158"
             height="55"/>
         <archimateElement
             xsi:type="archimate:BusinessProcess"
@@ -207,9 +207,9 @@
           id="id-9546a05fdf90445fb87441f58ef8984f"
           targetConnections="id-59374f56b6a54c22833bbf8910acd6b7 id-bec0cf39dd3142cb8bf63574ff21b329">
         <bounds
-            x="70"
+            x="24"
             y="257"
-            width="120"
+            width="158"
             height="55"/>
         <archimateElement
             xsi:type="archimate:BusinessProcess"
@@ -220,9 +220,9 @@
           id="id-abd1d1dbe4044aa2806e64f77952719d"
           targetConnections="id-a805a3f0205f42d3b251a00e2a36dbe2 id-36538ed15cc84e53a639726407937655">
         <bounds
-            x="228"
+            x="216"
             y="257"
-            width="120"
+            width="158"
             height="55"/>
         <archimateElement
             xsi:type="archimate:BusinessProcess"
