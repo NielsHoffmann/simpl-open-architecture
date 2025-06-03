@@ -1,0 +1,12 @@
+<archimate:TriggeringRelationship
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Fetches dataspace identity attributes from"
+    id="id-83adae9741f8473fa60bb7c4b7f1df9f">
+  <source
+      xsi:type="archimate:ApplicationComponent"
+      href="ApplicationComponent_id-a0dc616475fc41259743e4ad867cb2cb.xml#id-a0dc616475fc41259743e4ad867cb2cb"/>
+  <target
+      xsi:type="archimate:ApplicationComponent"
+      href="ApplicationComponent_id-4053160b8045460d9de3219b5beca7ed.xml#id-4053160b8045460d9de3219b5beca7ed"/>
+</archimate:TriggeringRelationship>
