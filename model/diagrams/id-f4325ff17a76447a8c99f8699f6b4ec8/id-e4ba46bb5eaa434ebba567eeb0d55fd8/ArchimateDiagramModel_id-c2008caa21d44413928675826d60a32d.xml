@@ -1,7 +1,7 @@
 <archimate:ArchimateDiagramModel
     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
     xmlns:archimate="http://www.archimatetool.com/archimate"
-    name="BP06. High Level - Consumers search resources on dataspace's Catalogues"
+    name="BP06 High Level - Consumers search resources on dataspace's Catalogues"
     id="id-c2008caa21d44413928675826d60a32d">
   <children
       xsi:type="archimate:DiagramModelArchimateObject"

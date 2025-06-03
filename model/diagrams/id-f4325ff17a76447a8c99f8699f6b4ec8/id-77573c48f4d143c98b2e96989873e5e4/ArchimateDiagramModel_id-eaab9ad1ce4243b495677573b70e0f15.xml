@@ -1,7 +1,7 @@
 <archimate:ArchimateDiagramModel
     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
     xmlns:archimate="http://www.archimatetool.com/archimate"
-    name="BP05A-ContractClauses-Management-Overview"
+    name="BP05A High Level -  Providers manage their Contract Clauses"
     id="id-eaab9ad1ce4243b495677573b70e0f15">
   <children
       xsi:type="archimate:DiagramModelArchimateObject"
@@ -29,7 +29,7 @@
         x="96"
         y="96"
         width="661"
-        height="457"/>
+        height="421"/>
     <children
         xsi:type="archimate:DiagramModelArchimateObject"
         id="id-751116b74e53464fa5780a2a7b74ab4b"
@@ -45,10 +45,10 @@
             href="FlowRelationship_id-89611739463e4b03bd387e80e36b415b.xml#id-89611739463e4b03bd387e80e36b415b"/>
       </sourceConnections>
       <bounds
-          x="277"
+          x="252"
           y="72"
-          width="120"
-          height="55"/>
+          width="157"
+          height="61"/>
       <archimateElement
           xsi:type="archimate:BusinessEvent"
           href="BusinessEvent_id-021f6f70f1454ac7aa10915900893071.xml#id-021f6f70f1454ac7aa10915900893071"/>
@@ -85,11 +85,29 @@
             xsi:type="archimate:CompositionRelationship"
             href="CompositionRelationship_id-c8c881891cd84e76816accb265b17eb4.xml#id-c8c881891cd84e76816accb265b17eb4"/>
       </sourceConnections>
+      <sourceConnections
+          xsi:type="archimate:DiagramModelArchimateConnection"
+          id="id-86cd3a6e78044226951f17c115beba0f"
+          source="id-69490aa891ae4bc9a7cd6c8e3d4a2b89"
+          target="id-55b1f47b10b6428a86e456baeb772050">
+        <archimateRelationship
+            xsi:type="archimate:RealizationRelationship"
+            href="RealizationRelationship_id-3e0f8c1a702e472a92acd5c895ff6aa9.xml#id-3e0f8c1a702e472a92acd5c895ff6aa9"/>
+      </sourceConnections>
+      <sourceConnections
+          xsi:type="archimate:DiagramModelArchimateConnection"
+          id="id-47875dde403449cb8d9602164dc6d9bc"
+          source="id-69490aa891ae4bc9a7cd6c8e3d4a2b89"
+          target="id-4197e02b4ec04d75bde01cf1d508436f">
+        <archimateRelationship
+            xsi:type="archimate:RealizationRelationship"
+            href="RealizationRelationship_id-4354a0e439614cf58eb831b58ca65bcf.xml#id-4354a0e439614cf58eb831b58ca65bcf"/>
+      </sourceConnections>
       <bounds
           x="24"
           y="144"
           width="625"
-          height="289"/>
+          height="253"/>
       <children
           xsi:type="archimate:DiagramModelArchimateObject"
           id="id-954ff8001ae04949a46541d70758c0e8"
@@ -186,5 +204,33 @@
     <archimateElement
         xsi:type="archimate:BusinessRole"
         href="BusinessRole_id-9ca6275ea7a34ce29646bfbfe72d8f5c.xml#id-9ca6275ea7a34ce29646bfbfe72d8f5c"/>
+  </children>
+  <children
+      xsi:type="archimate:DiagramModelArchimateObject"
+      id="id-4197e02b4ec04d75bde01cf1d508436f"
+      targetConnections="id-47875dde403449cb8d9602164dc6d9bc"
+      fillColor="#ffbbbb">
+    <bounds
+        x="252"
+        y="540"
+        width="169"
+        height="97"/>
+    <archimateElement
+        xsi:type="archimate:Outcome"
+        href="Outcome_id-e611c7aa29d54f878a5fd40e785eb86c.xml#id-e611c7aa29d54f878a5fd40e785eb86c"/>
+  </children>
+  <children
+      xsi:type="archimate:DiagramModelArchimateObject"
+      id="id-55b1f47b10b6428a86e456baeb772050"
+      targetConnections="id-86cd3a6e78044226951f17c115beba0f"
+      fillColor="#ffbbbb">
+    <bounds
+        x="540"
+        y="540"
+        width="157"
+        height="97"/>
+    <archimateElement
+        xsi:type="archimate:Outcome"
+        href="Outcome_id-f977f4bcfbd846e6ada6df1be1100875.xml#id-f977f4bcfbd846e6ada6df1be1100875"/>
   </children>
 </archimate:ArchimateDiagramModel>

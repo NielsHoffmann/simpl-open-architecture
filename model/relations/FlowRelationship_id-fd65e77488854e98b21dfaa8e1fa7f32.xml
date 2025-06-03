@@ -1,7 +1,7 @@
 <archimate:FlowRelationship
     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
     xmlns:archimate="http://www.archimatetool.com/archimate"
-    name="Scenario 1: Dedicated Application"
+    name="Scenario 1: Dedicated application"
     id="id-fd65e77488854e98b21dfaa8e1fa7f32">
   <source
       xsi:type="archimate:Junction"
