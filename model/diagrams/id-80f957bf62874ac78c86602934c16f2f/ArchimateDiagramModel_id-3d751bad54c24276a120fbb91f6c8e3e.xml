@@ -796,6 +796,7 @@
         <sourceConnections
             xsi:type="archimate:DiagramModelArchimateConnection"
             id="id-3240104dda534cf5a65ec58ca74e22ae"
+            textPosition="2"
             source="id-1bc35f76338947bcb2c3e5ca76267603"
             target="id-3b6336c658544ca5be3c91cb72ff8cbd">
           <bendpoints
