@@ -304,10 +304,10 @@
       targetConnections="id-578aabb7c3b14c739e6546708a2d0a83"
       fillColor="#ffbbbb">
     <bounds
-        x="504"
+        x="480"
         y="1380"
-        width="145"
-        height="73"/>
+        width="193"
+        height="61"/>
     <archimateElement
         xsi:type="archimate:Outcome"
         href="Outcome_id-d733f017c61a426b8a765a35db553ba4.xml#id-d733f017c61a426b8a765a35db553ba4"/>

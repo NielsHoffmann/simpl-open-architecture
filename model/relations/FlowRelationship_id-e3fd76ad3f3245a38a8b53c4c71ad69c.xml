@@ -1,0 +1,12 @@
+<archimate:FlowRelationship
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Existing contract"
+    id="id-e3fd76ad3f3245a38a8b53c4c71ad69c">
+  <source
+      xsi:type="archimate:Junction"
+      href="Junction_id-d0885a51224a4fbcafe780643f2608e4.xml#id-d0885a51224a4fbcafe780643f2608e4"/>
+  <target
+      xsi:type="archimate:Junction"
+      href="Junction_id-cf958ea7dd5a4fd1b3d37b23b60bac60.xml#id-cf958ea7dd5a4fd1b3d37b23b60bac60"/>
+</archimate:FlowRelationship>

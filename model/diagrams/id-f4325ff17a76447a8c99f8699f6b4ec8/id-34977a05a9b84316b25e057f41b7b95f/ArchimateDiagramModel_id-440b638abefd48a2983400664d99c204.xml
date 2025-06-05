@@ -195,7 +195,7 @@
         <bounds
             x="48"
             y="252"
-            width="150"
+            width="169"
             height="73"/>
         <archimateElement
             xsi:type="archimate:BusinessProcess"
@@ -550,9 +550,9 @@
     </sourceConnections>
     <bounds
         x="36"
-        y="-96"
+        y="-132"
         width="721"
-        height="169"/>
+        height="205"/>
     <children
         xsi:type="archimate:DiagramModelArchimateObject"
         id="id-309628fb62b34dfc8e353447bddf4f93"
@@ -569,8 +569,8 @@
       <bounds
           x="24"
           y="108"
-          width="181"
-          height="49"/>
+          width="205"
+          height="73"/>
       <archimateElement
           xsi:type="archimate:BusinessProcess"
           href="BusinessProcess_id-f1fa0762ce5d4e17baf449b7cf586d44.xml#id-f1fa0762ce5d4e17baf449b7cf586d44"/>
@@ -581,8 +581,8 @@
         targetConnections="id-ba5b353672ab46018303a6375e58e2f1 id-b446fe6678a248b8be68a33881ac2a06"
         fillColor="#ffffff">
       <bounds
-          x="300"
-          y="107"
+          x="312"
+          y="119"
           width="253"
           height="52"/>
       <archimateElement
@@ -595,8 +595,8 @@
         targetConnections="id-4ae2aadb815c4e4281d16b0705bb2e9f id-686f2ae09b384d89a1ad48d890a52fc2"
         fillColor="#ffffff">
       <bounds
-          x="300"
-          y="48"
+          x="312"
+          y="37"
           width="253"
           height="49"/>
       <archimateElement
@@ -618,9 +618,9 @@
       </sourceConnections>
       <bounds
           x="24"
-          y="48"
-          width="181"
-          height="50"/>
+          y="24"
+          width="205"
+          height="73"/>
       <archimateElement
           xsi:type="archimate:BusinessProcess"
           href="BusinessProcess_id-f20000cb075b40fa9a96ac82eef36c8a.xml#id-f20000cb075b40fa9a96ac82eef36c8a"/>
@@ -631,8 +631,8 @@
         textAlignment="1"
         content="Still under development">
       <bounds
-          x="180"
-          y="24"
+          x="192"
+          y="72"
           width="145"
           height="25"/>
     </children>
