@@ -1,0 +1,12 @@
+<archimate:TriggeringRelationship
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="sends participant tier1 public key to"
+    id="id-8fe4a8e6b40446e0b68db61ceedc72a7">
+  <source
+      xsi:type="archimate:ApplicationComponent"
+      href="ApplicationComponent_id-19b080a79eb3413a907f96f7ee6fdd9c.xml#id-19b080a79eb3413a907f96f7ee6fdd9c"/>
+  <target
+      xsi:type="archimate:ApplicationComponent"
+      href="ApplicationComponent_id-d1aa1eccee2646cf8f0179e6a42f312e.xml#id-d1aa1eccee2646cf8f0179e6a42f312e"/>
+</archimate:TriggeringRelationship>

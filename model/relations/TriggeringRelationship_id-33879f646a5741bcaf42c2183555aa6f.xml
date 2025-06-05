@@ -1,0 +1,12 @@
+<archimate:TriggeringRelationship
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="requests ephemeral proof to"
+    id="id-33879f646a5741bcaf42c2183555aa6f">
+  <source
+      xsi:type="archimate:ApplicationComponent"
+      href="ApplicationComponent_id-a0dc616475fc41259743e4ad867cb2cb.xml#id-a0dc616475fc41259743e4ad867cb2cb"/>
+  <target
+      xsi:type="archimate:ApplicationComponent"
+      href="ApplicationComponent_id-d1aa1eccee2646cf8f0179e6a42f312e.xml#id-d1aa1eccee2646cf8f0179e6a42f312e"/>
+</archimate:TriggeringRelationship>
