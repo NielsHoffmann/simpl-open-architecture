@@ -1,7 +1,7 @@
 <archimate:FlowRelationship
     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
     xmlns:archimate="http://www.archimatetool.com/archimate"
-    name="new"
+    name="New"
     id="id-e67cb7a908b84b669b7f10cb9ee1dbf1">
   <source
       xsi:type="archimate:Junction"

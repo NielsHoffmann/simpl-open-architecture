@@ -1,7 +1,7 @@
 <archimate:FlowRelationship
     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
     xmlns:archimate="http://www.archimatetool.com/archimate"
-    name="select next type"
+    name="Select next type"
     id="id-aa8f643d8f2848e5be7c501aa30b6ada">
   <source
       xsi:type="archimate:Junction"

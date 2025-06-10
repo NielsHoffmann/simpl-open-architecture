@@ -1,7 +1,7 @@
 <archimate:FlowRelationship
     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
     xmlns:archimate="http://www.archimatetool.com/archimate"
-    name="Do not comply"
+    name="Does not comply"
     id="id-c69be66bb706411384d7ba590b17032e">
   <source
       xsi:type="archimate:Junction"
