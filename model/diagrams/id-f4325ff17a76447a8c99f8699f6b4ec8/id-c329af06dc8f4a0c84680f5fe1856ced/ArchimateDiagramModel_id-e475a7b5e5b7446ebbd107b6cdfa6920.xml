@@ -725,9 +725,9 @@
             target="id-16d41e5fbc334275bbc7310343df6be3">
           <bendpoints
               startX="-48"
-              startY="58"
-              endX="372"
-              endY="-386"/>
+              startY="57"
+              endX="420"
+              endY="-387"/>
           <bendpoints
               startX="-384"
               startY="58"
@@ -818,7 +818,7 @@
       targetConnections="id-371b5718537449828b24f7c4e20df591"
       fillColor="#ffbbbb">
     <bounds
-        x="444"
+        x="432"
         y="1272"
         width="169"
         height="55"/>
