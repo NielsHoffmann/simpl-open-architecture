@@ -235,7 +235,7 @@
       <bounds
           x="24"
           y="108"
-          width="253"
+          width="265"
           height="469"/>
       <children
           xsi:type="archimate:DiagramModelArchimateObject"
@@ -252,7 +252,7 @@
               href="FlowRelationship_id-37990a879cfc4b3da47ace3d3baedb50.xml#id-37990a879cfc4b3da47ace3d3baedb50"/>
         </sourceConnections>
         <bounds
-            x="24"
+            x="30"
             y="96"
             width="205"
             height="49"/>
@@ -275,7 +275,7 @@
               href="RealizationRelationship_id-ed60820a78e341eab7ddd1ac8fbb4ed8.xml#id-ed60820a78e341eab7ddd1ac8fbb4ed8"/>
         </sourceConnections>
         <bounds
-            x="24"
+            x="30"
             y="396"
             width="205"
             height="61"/>
