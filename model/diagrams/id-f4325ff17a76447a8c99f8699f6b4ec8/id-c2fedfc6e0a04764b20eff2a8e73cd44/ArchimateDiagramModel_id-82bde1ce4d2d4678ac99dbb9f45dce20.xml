@@ -170,6 +170,7 @@
   <children
       xsi:type="archimate:DiagramModelArchimateObject"
       id="id-e7065dbd2d5b4049bf4dada5e5f86dd9"
+      targetConnections="id-0d673f4aae494f2999040717b065a61c"
       fillColor="#f9f9f9">
     <sourceConnections
         xsi:type="archimate:DiagramModelArchimateConnection"
@@ -419,6 +420,25 @@
       <archimateRelationship
           xsi:type="archimate:RealizationRelationship"
           href="RealizationRelationship_id-3495b47bdfcc4eab8966a43564cb1028.xml#id-3495b47bdfcc4eab8966a43564cb1028"/>
+    </sourceConnections>
+    <sourceConnections
+        xsi:type="archimate:DiagramModelArchimateConnection"
+        id="id-0d673f4aae494f2999040717b065a61c"
+        source="id-304fd24ba0ed4741830b10c173de60b8"
+        target="id-e7065dbd2d5b4049bf4dada5e5f86dd9">
+      <bendpoints
+          startX="-486"
+          startY="-3"
+          endX="-180"
+          endY="-468"/>
+      <bendpoints
+          startX="-486"
+          startY="405"
+          endX="-180"
+          endY="-60"/>
+      <archimateRelationship
+          xsi:type="archimate:AssociationRelationship"
+          href="AssociationRelationship_id-2642ffe3353f47448f0d430cfa5e2c35.xml#id-2642ffe3353f47448f0d430cfa5e2c35"/>
     </sourceConnections>
     <bounds
         x="408"
