@@ -1,7 +1,7 @@
 <archimate:ArchimateDiagramModel
     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
     xmlns:archimate="http://www.archimatetool.com/archimate"
-    name="BP09B. Detailed Level - Consumer receives data processing service over a dataset via an Application"
+    name="BP09B Detailed Level - Consumer receives data processing service over a dataset via an Application"
     id="id-82bde1ce4d2d4678ac99dbb9f45dce20">
   <children
       xsi:type="archimate:DiagramModelArchimateObject"
