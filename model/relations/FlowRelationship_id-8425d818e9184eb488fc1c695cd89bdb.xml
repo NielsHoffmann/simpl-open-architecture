@@ -1,6 +1,7 @@
 <archimate:FlowRelationship
     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
     xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Complies"
     id="id-8425d818e9184eb488fc1c695cd89bdb">
   <source
       xsi:type="archimate:BusinessProcess"
