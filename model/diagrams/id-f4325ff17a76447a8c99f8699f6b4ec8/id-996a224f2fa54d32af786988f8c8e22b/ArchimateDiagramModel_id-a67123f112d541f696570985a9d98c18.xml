@@ -6,7 +6,6 @@
   <children
       xsi:type="archimate:DiagramModelArchimateObject"
       id="id-dcf26d8e2c0d44d284d0dd83c4212c4d"
-      targetConnections="id-1d8493d06f6d483ab52cc0fc8dc213a1"
       fillColor="#f9f9f9">
     <sourceConnections
         xsi:type="archimate:DiagramModelArchimateConnection"
@@ -34,7 +33,7 @@
     <children
         xsi:type="archimate:DiagramModelArchimateObject"
         id="id-53154cd2c761441b9d141d4b40d2ad4f"
-        targetConnections="id-56b3db4a91f14c848e4282814d2dee92"
+        targetConnections="id-56b3db4a91f14c848e4282814d2dee92 id-e65b51df28ea47b7933eb620c88dad5e"
         fillColor="#ffffff">
       <sourceConnections
           xsi:type="archimate:DiagramModelArchimateConnection"
@@ -285,22 +284,27 @@
     </sourceConnections>
     <sourceConnections
         xsi:type="archimate:DiagramModelArchimateConnection"
-        id="id-1d8493d06f6d483ab52cc0fc8dc213a1"
+        id="id-e65b51df28ea47b7933eb620c88dad5e"
         source="id-a6ad2db14b3d45f29d002649b6238fb0"
-        target="id-dcf26d8e2c0d44d284d0dd83c4212c4d">
+        target="id-53154cd2c761441b9d141d4b40d2ad4f">
       <bendpoints
-          startX="-360"
-          startY="-5"
-          endX="-204"
-          endY="-449"/>
+          startX="-336"
+          startY="55"
+          endX="-180"
+          endY="-420"/>
       <bendpoints
-          startX="-360"
-          startY="391"
-          endX="-204"
-          endY="-53"/>
+          startX="-336"
+          startY="295"
+          endX="-180"
+          endY="-180"/>
+      <bendpoints
+          startX="-336"
+          startY="403"
+          endX="-180"
+          endY="-72"/>
       <archimateRelationship
           xsi:type="archimate:AssociationRelationship"
-          href="AssociationRelationship_id-39aa5141e556447ba07c0e412eabb53b.xml#id-39aa5141e556447ba07c0e412eabb53b"/>
+          href="AssociationRelationship_id-9fb39596a0d94f2b9643dc7e554d0087.xml#id-9fb39596a0d94f2b9643dc7e554d0087"/>
     </sourceConnections>
     <bounds
         x="264"
