@@ -6,7 +6,6 @@
   <children
       xsi:type="archimate:DiagramModelArchimateObject"
       id="id-b2031194eb3242f5af77c8b0716a0916"
-      targetConnections="id-87318ea14a7c4df6821ecbf674735698"
       fillColor="#f9f9f9">
     <sourceConnections
         xsi:type="archimate:DiagramModelArchimateConnection"
@@ -34,7 +33,7 @@
     <children
         xsi:type="archimate:DiagramModelArchimateObject"
         id="id-9c37e47992104069a1022faa9d81f337"
-        targetConnections="id-a14cf89449de4f38904bb9b1c2b098b7"
+        targetConnections="id-a14cf89449de4f38904bb9b1c2b098b7 id-8c71f8d6fe6e40a08ac1f32df595f997"
         fillColor="#ffffff">
       <sourceConnections
           xsi:type="archimate:DiagramModelArchimateConnection"
@@ -322,22 +321,21 @@
     </sourceConnections>
     <sourceConnections
         xsi:type="archimate:DiagramModelArchimateConnection"
-        id="id-87318ea14a7c4df6821ecbf674735698"
+        id="id-8c71f8d6fe6e40a08ac1f32df595f997"
         source="id-35e3ec69e17d4a5eab655f3e523001fc"
-        target="id-b2031194eb3242f5af77c8b0716a0916">
+        target="id-9c37e47992104069a1022faa9d81f337">
       <bendpoints
           startX="-336"
-          startY="18"
           endX="-186"
-          endY="-348"/>
+          endY="-396"/>
       <bendpoints
           startX="-336"
           startY="336"
-          endX="-189"
-          endY="-19"/>
+          endX="-186"
+          endY="-60"/>
       <archimateRelationship
           xsi:type="archimate:AssociationRelationship"
-          href="AssociationRelationship_id-428cf536636445e083d2b42828409bee.xml#id-428cf536636445e083d2b42828409bee"/>
+          href="AssociationRelationship_id-55baea40fd3848bbbdd223af5d7187be.xml#id-55baea40fd3848bbbdd223af5d7187be"/>
     </sourceConnections>
     <bounds
         x="324"
