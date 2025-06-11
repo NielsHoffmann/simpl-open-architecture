@@ -34,7 +34,8 @@
         xsi:type="archimate:DiagramModelArchimateObject"
         id="id-dbba03449be64be6a5b42ec0b4a9f33e"
         targetConnections="id-e2b33b7b28564adba594490419e9231c"
-        fillColor="#bbffbb">
+        fillColor="#bbffbb"
+        textPosition="1">
       <sourceConnections
           xsi:type="archimate:DiagramModelArchimateConnection"
           id="id-323a0dc16f154cb5bd39df1f2e34608e"
@@ -120,7 +121,8 @@
       <children
           xsi:type="archimate:DiagramModelArchimateObject"
           id="id-2d843a472a624d758cdf0eab46d76b54"
-          targetConnections="id-74dd0114875e452e8a016f98697d7c96 id-a49b8a516d0342a9a57afcde1bd3ef60">
+          targetConnections="id-74dd0114875e452e8a016f98697d7c96 id-a49b8a516d0342a9a57afcde1bd3ef60"
+          textPosition="1">
         <sourceConnections
             xsi:type="archimate:DiagramModelArchimateConnection"
             id="id-73242a24b6c54946be622446954114a9"
@@ -159,7 +161,8 @@
       <children
           xsi:type="archimate:DiagramModelArchimateObject"
           id="id-3e838706fefc4fcf9732fe284ad09d09"
-          targetConnections="id-691ea6280b7c4911bb2310dde7051671 id-8b22a28134d34bbea550a6b8825cd186">
+          targetConnections="id-691ea6280b7c4911bb2310dde7051671 id-8b22a28134d34bbea550a6b8825cd186"
+          textPosition="1">
         <sourceConnections
             xsi:type="archimate:DiagramModelArchimateConnection"
             id="id-8480363aaadc450986f506532aa9f988"
@@ -227,7 +230,8 @@
       <children
           xsi:type="archimate:DiagramModelArchimateObject"
           id="id-9546a05fdf90445fb87441f58ef8984f"
-          targetConnections="id-59374f56b6a54c22833bbf8910acd6b7 id-bec0cf39dd3142cb8bf63574ff21b329">
+          targetConnections="id-59374f56b6a54c22833bbf8910acd6b7 id-bec0cf39dd3142cb8bf63574ff21b329"
+          textPosition="1">
         <bounds
             x="24"
             y="245"
@@ -240,7 +244,8 @@
       <children
           xsi:type="archimate:DiagramModelArchimateObject"
           id="id-abd1d1dbe4044aa2806e64f77952719d"
-          targetConnections="id-a805a3f0205f42d3b251a00e2a36dbe2 id-36538ed15cc84e53a639726407937655">
+          targetConnections="id-a805a3f0205f42d3b251a00e2a36dbe2 id-36538ed15cc84e53a639726407937655"
+          textPosition="1">
         <bounds
             x="216"
             y="245"
@@ -328,7 +333,8 @@
       xsi:type="archimate:DiagramModelArchimateObject"
       id="id-8cf476c7d0b84573974124676b2f3056"
       targetConnections="id-b4c3c1ee94b7494da7795f9b8baefe12"
-      fillColor="#ffbbbb">
+      fillColor="#ffbbbb"
+      textPosition="1">
     <bounds
         x="358"
         y="696"
@@ -342,7 +348,8 @@
       xsi:type="archimate:DiagramModelArchimateObject"
       id="id-d19386c06a824ab5b0e73a51eb5aeb18"
       targetConnections="id-39b247ba95b042ca9f0ed040bac70cb1"
-      fillColor="#ffbbbb">
+      fillColor="#ffbbbb"
+      textPosition="1">
     <bounds
         x="552"
         y="696"
