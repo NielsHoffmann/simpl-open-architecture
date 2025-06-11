@@ -57,7 +57,7 @@
     <children
         xsi:type="archimate:DiagramModelArchimateObject"
         id="id-46763f612f10478aba76c41c6cc37be1"
-        targetConnections="id-29fa741e713744aabd4323ae6121ae5f"
+        targetConnections="id-29fa741e713744aabd4323ae6121ae5f id-e01e02e411774b7fb270c79d9fe960f6"
         fillColor="#ffffff">
       <sourceConnections
           xsi:type="archimate:DiagramModelArchimateConnection"
@@ -563,6 +563,30 @@
       <archimateRelationship
           xsi:type="archimate:RealizationRelationship"
           href="RealizationRelationship_id-c305e5e4dbd7410da2731b99a235a5fd.xml#id-c305e5e4dbd7410da2731b99a235a5fd"/>
+    </sourceConnections>
+    <sourceConnections
+        xsi:type="archimate:DiagramModelArchimateConnection"
+        id="id-e01e02e411774b7fb270c79d9fe960f6"
+        source="id-5a06208b298549a6afdf4cec5bce7485"
+        target="id-46763f612f10478aba76c41c6cc37be1">
+      <bendpoints
+          startX="-377"
+          startY="16"
+          endX="-377"
+          endY="-564"/>
+      <bendpoints
+          startX="-377"
+          startY="160"
+          endX="-377"
+          endY="-420"/>
+      <bendpoints
+          startX="-377"
+          startY="388"
+          endX="-377"
+          endY="-192"/>
+      <archimateRelationship
+          xsi:type="archimate:AssociationRelationship"
+          href="AssociationRelationship_id-230844c85b8447f1a22b2a8cdcf4c384.xml#id-230844c85b8447f1a22b2a8cdcf4c384"/>
     </sourceConnections>
     <bounds
         x="60"
