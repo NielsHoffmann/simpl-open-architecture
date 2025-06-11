@@ -241,7 +241,8 @@
       <children
           xsi:type="archimate:DiagramModelArchimateObject"
           id="id-6e20d6953f2240a5b9bbf45ae8ce69ee"
-          targetConnections="id-ecac8ee280424656b8043141f3d8a927 id-98c025a6b1b7418eaac05d7200b5dbec">
+          targetConnections="id-ecac8ee280424656b8043141f3d8a927 id-98c025a6b1b7418eaac05d7200b5dbec"
+          textPosition="1">
         <bounds
             x="108"
             y="264"
