@@ -282,9 +282,9 @@
       textPosition="1">
     <bounds
         x="374"
-        y="504"
+        y="492"
         width="181"
-        height="49"/>
+        height="61"/>
     <archimateElement
         xsi:type="archimate:Outcome"
         href="Outcome_id-52848b2fac594288af71c5b3ffa433ea.xml#id-52848b2fac594288af71c5b3ffa433ea"/>
