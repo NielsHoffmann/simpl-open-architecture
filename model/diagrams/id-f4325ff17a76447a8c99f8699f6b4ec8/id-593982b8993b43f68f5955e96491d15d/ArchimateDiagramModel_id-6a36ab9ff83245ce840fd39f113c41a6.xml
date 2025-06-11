@@ -14,7 +14,8 @@
     <children
         xsi:type="archimate:DiagramModelArchimateObject"
         id="id-e7587253cdcb4af5b79800191afa970b"
-        fillColor="#bbffbb">
+        fillColor="#bbffbb"
+        textPosition="1">
       <sourceConnections
           xsi:type="archimate:DiagramModelArchimateConnection"
           id="id-8cdd73aad5064330b15d0ebef0ef0ab5"
@@ -95,7 +96,8 @@
       <children
           xsi:type="archimate:DiagramModelArchimateObject"
           id="id-253355c228b64a33afb9cc1fdf67d27b"
-          targetConnections="id-d2290c97bf424d47917be18bd254b3ec">
+          targetConnections="id-d2290c97bf424d47917be18bd254b3ec"
+          textPosition="1">
         <sourceConnections
             xsi:type="archimate:DiagramModelArchimateConnection"
             id="id-c032ba7c542e465a8379bb39a45e364c"
@@ -122,7 +124,8 @@
       <children
           xsi:type="archimate:DiagramModelArchimateObject"
           id="id-1407de1ccde54dd4a002f5de11818fab"
-          targetConnections="id-031998ff61e24bbfb4cb663571b36257">
+          targetConnections="id-031998ff61e24bbfb4cb663571b36257"
+          textPosition="1">
         <sourceConnections
             xsi:type="archimate:DiagramModelArchimateConnection"
             id="id-579b326b5c334b1188434469329fec87"
@@ -149,7 +152,8 @@
       <children
           xsi:type="archimate:DiagramModelArchimateObject"
           id="id-38c95f3bea614b8aa4083f082e6ea415"
-          targetConnections="id-72230e710e754cfd859f582dbbb67ca9">
+          targetConnections="id-72230e710e754cfd859f582dbbb67ca9"
+          textPosition="1">
         <sourceConnections
             xsi:type="archimate:DiagramModelArchimateConnection"
             id="id-ce10a64feb5d4ba69417544d497a7f13"
@@ -242,7 +246,8 @@
       <children
           xsi:type="archimate:DiagramModelArchimateObject"
           id="id-f6f9e4e6489a488e803cf247e6e566fb"
-          targetConnections="id-41f4ca03c27a43a5abbcb16a5908f1ac">
+          targetConnections="id-41f4ca03c27a43a5abbcb16a5908f1ac"
+          textPosition="1">
         <bounds
             x="24"
             y="192"
@@ -255,7 +260,8 @@
       <children
           xsi:type="archimate:DiagramModelArchimateObject"
           id="id-2fc9d06dbaad4bf09468e96a7580dc9b"
-          targetConnections="id-ce10a64feb5d4ba69417544d497a7f13">
+          targetConnections="id-ce10a64feb5d4ba69417544d497a7f13"
+          textPosition="1">
         <bounds
             x="168"
             y="192"
@@ -277,7 +283,8 @@
       xsi:type="archimate:DiagramModelArchimateObject"
       id="id-4d86ad6a57504e7486713b162749d9d6"
       targetConnections="id-712177a87c284e4ca81b8cddedd49513"
-      fillColor="#ffbbbb">
+      fillColor="#ffbbbb"
+      textPosition="1">
     <bounds
         x="564"
         y="528"
@@ -291,7 +298,8 @@
       xsi:type="archimate:DiagramModelArchimateObject"
       id="id-f3d3c73bec404135a20cf0ccfef713c7"
       targetConnections="id-19528f0e73db433d92ce5994f416a824"
-      fillColor="#ffbbbb">
+      fillColor="#ffbbbb"
+      textPosition="1">
     <bounds
         x="708"
         y="528"
