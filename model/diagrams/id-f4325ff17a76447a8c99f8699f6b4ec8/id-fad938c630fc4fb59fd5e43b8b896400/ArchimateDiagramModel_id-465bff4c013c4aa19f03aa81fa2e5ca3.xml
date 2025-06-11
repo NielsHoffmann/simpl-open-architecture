@@ -58,15 +58,15 @@
         source="id-01100cd163614862a5f24598d584d208"
         target="id-ce2fdffa980d43c1a45f3747a8e706ae">
       <bendpoints
-          startX="-817"
-          startY="-50"
-          endX="-400"
-          endY="-576"/>
+          startX="-517"
+          startY="22"
+          endX="-248"
+          endY="-416"/>
       <bendpoints
-          startX="-817"
-          startY="346"
-          endX="-400"
-          endY="-180"/>
+          startX="-517"
+          startY="310"
+          endX="-248"
+          endY="-128"/>
       <archimateRelationship
           xsi:type="archimate:AssociationRelationship"
           href="AssociationRelationship_id-4aacab0876724d7ebbee6790e516aca0.xml#id-4aacab0876724d7ebbee6790e516aca0"/>
