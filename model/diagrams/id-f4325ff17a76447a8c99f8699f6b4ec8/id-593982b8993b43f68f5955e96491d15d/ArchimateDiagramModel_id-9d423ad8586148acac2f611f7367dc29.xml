@@ -653,7 +653,7 @@
             href="RealizationRelationship_id-c29cec6bc95b4b1a830e5b05c51c8b0e.xml#id-c29cec6bc95b4b1a830e5b05c51c8b0e"/>
       </sourceConnections>
       <bounds
-          x="24"
+          x="84"
           y="18"
           width="229"
           height="73"/>
@@ -668,7 +668,7 @@
         fillColor="#ffffff"
         textPosition="1">
       <bounds
-          x="516"
+          x="576"
           y="36"
           width="373"
           height="55"/>
@@ -691,7 +691,7 @@
             href="RealizationRelationship_id-46dcec1a50d543e7a0c1a9306cabb9d9.xml#id-46dcec1a50d543e7a0c1a9306cabb9d9"/>
       </sourceConnections>
       <bounds
-          x="24"
+          x="84"
           y="183"
           width="229"
           height="73"/>
@@ -706,7 +706,7 @@
         fillColor="#ffffff"
         textPosition="1">
       <bounds
-          x="516"
+          x="576"
           y="192"
           width="373"
           height="55"/>
@@ -721,7 +721,7 @@
         fillColor="#ffffff"
         textPosition="1">
       <bounds
-          x="516"
+          x="576"
           y="120"
           width="373"
           height="55"/>
@@ -744,7 +744,7 @@
             href="RealizationRelationship_id-9e987b9e6f5b4926857f2d2832164720.xml#id-9e987b9e6f5b4926857f2d2832164720"/>
       </sourceConnections>
       <bounds
-          x="24"
+          x="84"
           y="102"
           width="229"
           height="73"/>
@@ -757,7 +757,7 @@
         id="id-81b96ab9e4034335b8a3b333a95a98aa"
         content="Still under development">
       <bounds
-          x="240"
+          x="300"
           y="72"
           width="301"
           height="25"/>
