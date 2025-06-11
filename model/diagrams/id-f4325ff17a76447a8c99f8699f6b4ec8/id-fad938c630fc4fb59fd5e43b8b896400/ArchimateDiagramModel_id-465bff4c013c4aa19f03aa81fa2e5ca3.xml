@@ -54,22 +54,27 @@
     </sourceConnections>
     <sourceConnections
         xsi:type="archimate:DiagramModelArchimateConnection"
-        id="id-8d44721434fb430eb21175b4be14c78b"
+        id="id-4f291861e38842c29fef099977819b77"
         source="id-01100cd163614862a5f24598d584d208"
-        target="id-ce2fdffa980d43c1a45f3747a8e706ae">
+        target="id-b840533e8ed64e178f8860004936e1ce">
       <bendpoints
-          startX="-517"
-          startY="22"
-          endX="-248"
-          endY="-416"/>
+          startX="-493"
+          startY="34"
+          endX="-225"
+          endY="-437"/>
       <bendpoints
-          startX="-517"
-          startY="310"
-          endX="-248"
-          endY="-128"/>
+          startX="-493"
+          startY="190"
+          endX="-225"
+          endY="-281"/>
+      <bendpoints
+          startX="-493"
+          startY="322"
+          endX="-225"
+          endY="-149"/>
       <archimateRelationship
           xsi:type="archimate:AssociationRelationship"
-          href="AssociationRelationship_id-4aacab0876724d7ebbee6790e516aca0.xml#id-4aacab0876724d7ebbee6790e516aca0"/>
+          href="AssociationRelationship_id-b0b2a6213096464a81cf5eb175f45c1a.xml#id-b0b2a6213096464a81cf5eb175f45c1a"/>
     </sourceConnections>
     <bounds
         x="100"
@@ -284,7 +289,6 @@
   <children
       xsi:type="archimate:DiagramModelArchimateObject"
       id="id-ce2fdffa980d43c1a45f3747a8e706ae"
-      targetConnections="id-8d44721434fb430eb21175b4be14c78b"
       fillColor="#f9f9f9">
     <sourceConnections
         xsi:type="archimate:DiagramModelArchimateConnection"
@@ -336,7 +340,7 @@
     <children
         xsi:type="archimate:DiagramModelArchimateObject"
         id="id-b840533e8ed64e178f8860004936e1ce"
-        targetConnections="id-71106e5c70f044c09e7ba353a0e86677"
+        targetConnections="id-71106e5c70f044c09e7ba353a0e86677 id-4f291861e38842c29fef099977819b77"
         fillColor="#ffffff">
       <sourceConnections
           xsi:type="archimate:DiagramModelArchimateConnection"
