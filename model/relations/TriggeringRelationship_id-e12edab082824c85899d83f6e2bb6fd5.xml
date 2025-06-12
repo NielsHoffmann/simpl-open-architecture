@@ -1,0 +1,12 @@
+<archimate:TriggeringRelationship
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="creates applicant account"
+    id="id-e12edab082824c85899d83f6e2bb6fd5">
+  <source
+      xsi:type="archimate:ApplicationFunction"
+      href="ApplicationFunction_id-eb9af02a19034651aba92dee23d8712a.xml#id-eb9af02a19034651aba92dee23d8712a"/>
+  <target
+      xsi:type="archimate:ApplicationFunction"
+      href="ApplicationFunction_id-af51fddd1b4c43da80118f39efbb84cb.xml#id-af51fddd1b4c43da80118f39efbb84cb"/>
+</archimate:TriggeringRelationship>

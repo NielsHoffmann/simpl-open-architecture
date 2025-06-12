@@ -348,8 +348,8 @@
             href="ApplicationProcess_id-089c1ebe652c4d6fb500e8773e4c546e.xml#id-089c1ebe652c4d6fb500e8773e4c546e"/>
       </children>
       <archimateElement
-          xsi:type="archimate:ApplicationInterface"
-          href="ApplicationInterface_id-4d715a8844f84d2a975e81cc525e75f2.xml#id-4d715a8844f84d2a975e81cc525e75f2"/>
+          xsi:type="archimate:ApplicationComponent"
+          href="ApplicationComponent_id-64bdfcc0cff64ecd8f04bab4734f03f1.xml#id-64bdfcc0cff64ecd8f04bab4734f03f1"/>
     </children>
     <children
         xsi:type="archimate:DiagramModelArchimateObject"
@@ -642,8 +642,8 @@
             href="ApplicationProcess_id-5b1d6f9fa8834ddab673bc084500feb3.xml#id-5b1d6f9fa8834ddab673bc084500feb3"/>
       </children>
       <archimateElement
-          xsi:type="archimate:ApplicationInterface"
-          href="ApplicationInterface_id-4d715a8844f84d2a975e81cc525e75f2.xml#id-4d715a8844f84d2a975e81cc525e75f2"/>
+          xsi:type="archimate:ApplicationComponent"
+          href="ApplicationComponent_id-64bdfcc0cff64ecd8f04bab4734f03f1.xml#id-64bdfcc0cff64ecd8f04bab4734f03f1"/>
     </children>
     <children
         xsi:type="archimate:DiagramModelArchimateObject"
@@ -802,8 +802,8 @@
             href="ApplicationProcess_id-4879494b3431410bb2b9f7950234df41.xml#id-4879494b3431410bb2b9f7950234df41"/>
       </children>
       <archimateElement
-          xsi:type="archimate:ApplicationInterface"
-          href="ApplicationInterface_id-4d715a8844f84d2a975e81cc525e75f2.xml#id-4d715a8844f84d2a975e81cc525e75f2"/>
+          xsi:type="archimate:ApplicationComponent"
+          href="ApplicationComponent_id-64bdfcc0cff64ecd8f04bab4734f03f1.xml#id-64bdfcc0cff64ecd8f04bab4734f03f1"/>
     </children>
     <children
         xsi:type="archimate:DiagramModelArchimateObject"
@@ -1401,8 +1401,8 @@
             href="ApplicationProcess_id-4879494b3431410bb2b9f7950234df41.xml#id-4879494b3431410bb2b9f7950234df41"/>
       </children>
       <archimateElement
-          xsi:type="archimate:ApplicationInterface"
-          href="ApplicationInterface_id-4d715a8844f84d2a975e81cc525e75f2.xml#id-4d715a8844f84d2a975e81cc525e75f2"/>
+          xsi:type="archimate:ApplicationComponent"
+          href="ApplicationComponent_id-64bdfcc0cff64ecd8f04bab4734f03f1.xml#id-64bdfcc0cff64ecd8f04bab4734f03f1"/>
     </children>
     <children
         xsi:type="archimate:DiagramModelArchimateObject"
@@ -1525,8 +1525,8 @@
             href="ApplicationProcess_id-e63738d9893e4c8cb48949b63d1f7390.xml#id-e63738d9893e4c8cb48949b63d1f7390"/>
       </children>
       <archimateElement
-          xsi:type="archimate:ApplicationInterface"
-          href="ApplicationInterface_id-4d715a8844f84d2a975e81cc525e75f2.xml#id-4d715a8844f84d2a975e81cc525e75f2"/>
+          xsi:type="archimate:ApplicationComponent"
+          href="ApplicationComponent_id-64bdfcc0cff64ecd8f04bab4734f03f1.xml#id-64bdfcc0cff64ecd8f04bab4734f03f1"/>
     </children>
     <children
         xsi:type="archimate:DiagramModelArchimateObject"
@@ -1649,8 +1649,8 @@
             href="ApplicationProcess_id-d23d77a260cf4d80ab7903e431059d82.xml#id-d23d77a260cf4d80ab7903e431059d82"/>
       </children>
       <archimateElement
-          xsi:type="archimate:ApplicationInterface"
-          href="ApplicationInterface_id-4d715a8844f84d2a975e81cc525e75f2.xml#id-4d715a8844f84d2a975e81cc525e75f2"/>
+          xsi:type="archimate:ApplicationComponent"
+          href="ApplicationComponent_id-64bdfcc0cff64ecd8f04bab4734f03f1.xml#id-64bdfcc0cff64ecd8f04bab4734f03f1"/>
     </children>
     <children
         xsi:type="archimate:DiagramModelArchimateObject"
@@ -2122,8 +2122,8 @@
             href="Junction_id-7aee59d3162448918c2dd3c79fe06263.xml#id-7aee59d3162448918c2dd3c79fe06263"/>
       </children>
       <archimateElement
-          xsi:type="archimate:ApplicationInterface"
-          href="ApplicationInterface_id-4d715a8844f84d2a975e81cc525e75f2.xml#id-4d715a8844f84d2a975e81cc525e75f2"/>
+          xsi:type="archimate:ApplicationComponent"
+          href="ApplicationComponent_id-64bdfcc0cff64ecd8f04bab4734f03f1.xml#id-64bdfcc0cff64ecd8f04bab4734f03f1"/>
     </children>
     <children
         xsi:type="archimate:DiagramModelGroup"

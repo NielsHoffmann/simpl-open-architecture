@@ -188,7 +188,7 @@
     <children
         xsi:type="archimate:DiagramModelArchimateObject"
         id="id-e573655570d748c39ad43330a19c4e30"
-        targetConnections="id-80eeb79f72004e3aa29a6fa6490b5d63 id-1e751e838e6648b39e43dabf975ad0fc id-7d57ff05e31b4607a319cb8bfbb6fc47 id-9c62edbb81944143aab8d7c1d3d6cc36 id-293333e4909a4a34be494d1277f7abef">
+        targetConnections="id-80eeb79f72004e3aa29a6fa6490b5d63 id-7d57ff05e31b4607a319cb8bfbb6fc47 id-9c62edbb81944143aab8d7c1d3d6cc36 id-293333e4909a4a34be494d1277f7abef id-1e751e838e6648b39e43dabf975ad0fc">
       <sourceConnections
           xsi:type="archimate:DiagramModelArchimateConnection"
           id="id-247c5f4ac64f42bab7098ea15cb72bc7"
@@ -256,15 +256,6 @@
       </sourceConnections>
       <sourceConnections
           xsi:type="archimate:DiagramModelArchimateConnection"
-          id="id-1e751e838e6648b39e43dabf975ad0fc"
-          source="id-6ffc932c5c184efaada6d4604d8a593a"
-          target="id-e573655570d748c39ad43330a19c4e30">
-        <archimateRelationship
-            xsi:type="archimate:TriggeringRelationship"
-            href="TriggeringRelationship_id-b5252572372446bc95fc8965917c3fc0.xml#id-b5252572372446bc95fc8965917c3fc0"/>
-      </sourceConnections>
-      <sourceConnections
-          xsi:type="archimate:DiagramModelArchimateConnection"
           id="id-fe6848a1b9424dea98997ad46ff270d9"
           lineColor="#0000ff"
           textPosition="0"
@@ -283,6 +274,15 @@
         <archimateRelationship
             xsi:type="archimate:TriggeringRelationship"
             href="TriggeringRelationship_id-1b80fc41cee44620863ec3cec7ba7a9f.xml#id-1b80fc41cee44620863ec3cec7ba7a9f"/>
+      </sourceConnections>
+      <sourceConnections
+          xsi:type="archimate:DiagramModelArchimateConnection"
+          id="id-1e751e838e6648b39e43dabf975ad0fc"
+          source="id-6ffc932c5c184efaada6d4604d8a593a"
+          target="id-e573655570d748c39ad43330a19c4e30">
+        <archimateRelationship
+            xsi:type="archimate:TriggeringRelationship"
+            href="TriggeringRelationship_id-b5252572372446bc95fc8965917c3fc0.xml#id-b5252572372446bc95fc8965917c3fc0"/>
       </sourceConnections>
       <bounds
           x="276"
