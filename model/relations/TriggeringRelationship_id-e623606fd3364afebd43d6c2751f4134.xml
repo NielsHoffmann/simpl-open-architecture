@@ -7,6 +7,6 @@
       xsi:type="archimate:ApplicationComponent"
       href="ApplicationComponent_id-1f602505630a4a908deee970947d304d.xml#id-1f602505630a4a908deee970947d304d"/>
   <target
-      xsi:type="archimate:ApplicationComponent"
-      href="ApplicationComponent_id-bdd125a817bd4eada991aabd3841c2df.xml#id-bdd125a817bd4eada991aabd3841c2df"/>
+      xsi:type="archimate:ApplicationInterface"
+      href="ApplicationInterface_id-4261e2fbd9a44f659744ad3bb2d756b0.xml#id-4261e2fbd9a44f659744ad3bb2d756b0"/>
 </archimate:TriggeringRelationship>
