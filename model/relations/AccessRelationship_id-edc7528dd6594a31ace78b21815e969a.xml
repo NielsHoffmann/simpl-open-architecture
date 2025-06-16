@@ -1,0 +1,12 @@
+<archimate:AccessRelationship
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="update tier 1 public key"
+    id="id-edc7528dd6594a31ace78b21815e969a">
+  <source
+      xsi:type="archimate:ApplicationFunction"
+      href="ApplicationFunction_id-2558d2eff106408a9a93d551803b9d58.xml#id-2558d2eff106408a9a93d551803b9d58"/>
+  <target
+      xsi:type="archimate:DataObject"
+      href="DataObject_id-d140e24e39b2432aa66498a690d6960f.xml#id-d140e24e39b2432aa66498a690d6960f"/>
+</archimate:AccessRelationship>

@@ -1,6 +1,7 @@
 <archimate:AccessRelationship
     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
     xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="creates"
     id="id-a59b5a150f564956a92f3513b310d68a">
   <source
       xsi:type="archimate:ApplicationFunction"

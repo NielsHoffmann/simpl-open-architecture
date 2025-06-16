@@ -1,0 +1,12 @@
+<archimate:AccessRelationship
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="update participant id"
+    id="id-6f5f63fd329943d6a82d3be49a0d2d2c">
+  <source
+      xsi:type="archimate:ApplicationFunction"
+      href="ApplicationFunction_id-e0b8063b5a024601b3316d48097ed286.xml#id-e0b8063b5a024601b3316d48097ed286"/>
+  <target
+      xsi:type="archimate:DataObject"
+      href="DataObject_id-af30907c13e4459c844458836f00b124.xml#id-af30907c13e4459c844458836f00b124"/>
+</archimate:AccessRelationship>
