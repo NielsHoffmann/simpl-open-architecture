@@ -1,6 +1,7 @@
 <archimate:TriggeringRelationship
     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
     xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="validates document content"
     id="id-e623606fd3364afebd43d6c2751f4134">
   <source
       xsi:type="archimate:ApplicationComponent"

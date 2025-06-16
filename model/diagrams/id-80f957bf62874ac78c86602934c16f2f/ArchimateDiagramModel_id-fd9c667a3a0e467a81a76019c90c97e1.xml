@@ -518,8 +518,8 @@
             endX="300"
             endY="12"/>
         <archimateRelationship
-            xsi:type="archimate:TriggeringRelationship"
-            href="TriggeringRelationship_id-6b1077189e024bcd9c0db70916ffdb77.xml#id-6b1077189e024bcd9c0db70916ffdb77"/>
+            xsi:type="archimate:FlowRelationship"
+            href="FlowRelationship_id-c7ed874fa1c1482fbfc3945eb1220e2a.xml#id-c7ed874fa1c1482fbfc3945eb1220e2a"/>
       </sourceConnections>
       <bounds
           x="12"
@@ -571,8 +571,8 @@
             endX="300"
             endY="12"/>
         <archimateRelationship
-            xsi:type="archimate:TriggeringRelationship"
-            href="TriggeringRelationship_id-6b1077189e024bcd9c0db70916ffdb77.xml#id-6b1077189e024bcd9c0db70916ffdb77"/>
+            xsi:type="archimate:FlowRelationship"
+            href="FlowRelationship_id-c7ed874fa1c1482fbfc3945eb1220e2a.xml#id-c7ed874fa1c1482fbfc3945eb1220e2a"/>
       </sourceConnections>
       <bounds
           x="12"

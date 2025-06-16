@@ -1,0 +1,12 @@
+<archimate:FlowRelationship
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Connection OK - Verification Passed"
+    id="id-a7ac817f36e54d99abc538b011caefdb">
+  <source
+      xsi:type="archimate:Junction"
+      href="Junction_id-ce9bb2918a18455182959d80d929967f.xml#id-ce9bb2918a18455182959d80d929967f"/>
+  <target
+      xsi:type="archimate:ApplicationEvent"
+      href="ApplicationEvent_id-cb283c3cc22a49c0b31b90c1d01fe913.xml#id-cb283c3cc22a49c0b31b90c1d01fe913"/>
+</archimate:FlowRelationship>
