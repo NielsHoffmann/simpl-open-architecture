@@ -138,7 +138,6 @@
   <children
       xsi:type="archimate:DiagramModelArchimateObject"
       id="id-e7065dbd2d5b4049bf4dada5e5f86dd9"
-      targetConnections="id-0d673f4aae494f2999040717b065a61c"
       fillColor="#f9f9f9">
     <sourceConnections
         xsi:type="archimate:DiagramModelArchimateConnection"
@@ -180,7 +179,7 @@
     <children
         xsi:type="archimate:DiagramModelArchimateObject"
         id="id-9d0fc99c2eac410088748818a98ed240"
-        targetConnections="id-e9bf3cf8b3144dc2bbc7fa514099d3b1"
+        targetConnections="id-e9bf3cf8b3144dc2bbc7fa514099d3b1 id-1353c312f2ae443888253f972086b4b0"
         fillColor="#ffffff">
       <sourceConnections
           xsi:type="archimate:DiagramModelArchimateConnection"
@@ -391,22 +390,27 @@
     </sourceConnections>
     <sourceConnections
         xsi:type="archimate:DiagramModelArchimateConnection"
-        id="id-0d673f4aae494f2999040717b065a61c"
+        id="id-1353c312f2ae443888253f972086b4b0"
         source="id-304fd24ba0ed4741830b10c173de60b8"
-        target="id-e7065dbd2d5b4049bf4dada5e5f86dd9">
+        target="id-9d0fc99c2eac410088748818a98ed240">
       <bendpoints
-          startX="-486"
-          startY="-3"
-          endX="-180"
-          endY="-468"/>
+          startX="-498"
+          startY="57"
+          endX="-186"
+          endY="-414"/>
       <bendpoints
-          startX="-486"
-          startY="405"
-          endX="-180"
-          endY="-60"/>
+          startX="-498"
+          startY="201"
+          endX="-186"
+          endY="-270"/>
+      <bendpoints
+          startX="-498"
+          startY="393"
+          endX="-186"
+          endY="-78"/>
       <archimateRelationship
           xsi:type="archimate:AssociationRelationship"
-          href="AssociationRelationship_id-2642ffe3353f47448f0d430cfa5e2c35.xml#id-2642ffe3353f47448f0d430cfa5e2c35"/>
+          href="AssociationRelationship_id-966b640f2b3e40d48cabd37a44b82565.xml#id-966b640f2b3e40d48cabd37a44b82565"/>
     </sourceConnections>
     <bounds
         x="408"
