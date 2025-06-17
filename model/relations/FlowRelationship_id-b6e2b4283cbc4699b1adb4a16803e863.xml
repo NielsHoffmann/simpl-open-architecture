@@ -1,0 +1,12 @@
+<archimate:FlowRelationship
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Connection KO - Verification Not Passed"
+    id="id-b6e2b4283cbc4699b1adb4a16803e863">
+  <source
+      xsi:type="archimate:Junction"
+      href="Junction_id-ce9bb2918a18455182959d80d929967f.xml#id-ce9bb2918a18455182959d80d929967f"/>
+  <target
+      xsi:type="archimate:ApplicationProcess"
+      href="ApplicationProcess_id-330a62feb92342b5b2bef1b781450383.xml#id-330a62feb92342b5b2bef1b781450383"/>
+</archimate:FlowRelationship>

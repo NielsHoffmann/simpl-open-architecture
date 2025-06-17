@@ -1,0 +1,12 @@
+<archimate:FlowRelationship
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="No contract"
+    id="id-94d585b1f41242e78a1187c7cd1070a4">
+  <source
+      xsi:type="archimate:Junction"
+      href="Junction_id-ba37c93158984623b128d1423178cdcf.xml#id-ba37c93158984623b128d1423178cdcf"/>
+  <target
+      xsi:type="archimate:BusinessProcess"
+      href="BusinessProcess_id-6d9ddf6eed8f4acb8eb61fbab2c2e829.xml#id-6d9ddf6eed8f4acb8eb61fbab2c2e829"/>
+</archimate:FlowRelationship>

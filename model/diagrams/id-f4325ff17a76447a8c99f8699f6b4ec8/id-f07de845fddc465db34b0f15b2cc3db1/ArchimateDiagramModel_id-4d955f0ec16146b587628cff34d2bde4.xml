@@ -7,10 +7,11 @@
       xsi:type="archimate:DiagramModelArchimateObject"
       id="id-3bbb8f8e58254c898ca0f1dcf3b22e68"
       targetConnections="id-10b843d70ab94aff986e9f960159307c"
-      fillColor="#ffbbbb">
+      fillColor="#ffbbbb"
+      textPosition="1">
     <bounds
         x="-132"
-        y="348"
+        y="324"
         width="145"
         height="55"/>
     <archimateElement
@@ -43,7 +44,7 @@
         x="-180"
         y="-12"
         width="241"
-        height="337"/>
+        height="313"/>
     <children
         xsi:type="archimate:DiagramModelArchimateObject"
         id="id-5c3ee7f74fe1444d8936a50dd7414d10"
@@ -71,14 +72,15 @@
           x="12"
           y="108"
           width="217"
-          height="217"/>
+          height="193"/>
       <children
           xsi:type="archimate:DiagramModelArchimateObject"
           id="id-0861c996e6064a5aacf94e0d70f7605e"
-          targetConnections="id-2de37a126ba841528cc617c6bcb3a50e id-1efd248262b2403bb20f5fcebc551d2c">
+          targetConnections="id-2de37a126ba841528cc617c6bcb3a50e id-1efd248262b2403bb20f5fcebc551d2c"
+          textPosition="1">
         <bounds
             x="24"
-            y="144"
+            y="120"
             width="157"
             height="55"/>
         <archimateElement
@@ -89,7 +91,8 @@
           xsi:type="archimate:DiagramModelArchimateObject"
           id="id-9482884fde6b47d78c52cc298428a563"
           targetConnections="id-e354d235792d450a9376a756d7261345"
-          fillColor="#ffffb5">
+          fillColor="#ffffb5"
+          textPosition="1">
         <sourceConnections
             xsi:type="archimate:DiagramModelArchimateConnection"
             id="id-1efd248262b2403bb20f5fcebc551d2c"
@@ -116,7 +119,8 @@
         xsi:type="archimate:DiagramModelArchimateObject"
         id="id-98dee733dbc448099b8c79bd9bf32a07"
         targetConnections="id-5f9bdbb2e4ae44f381692257f7115080"
-        fillColor="#b5ffb5">
+        fillColor="#b5ffb5"
+        textPosition="1">
       <sourceConnections
           xsi:type="archimate:DiagramModelArchimateConnection"
           id="id-e354d235792d450a9376a756d7261345"

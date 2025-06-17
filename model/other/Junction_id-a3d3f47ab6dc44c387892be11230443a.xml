@@ -1,4 +1,5 @@
 <archimate:Junction
     xmlns:archimate="http://www.archimatetool.com/archimate"
     name="Junction"
-    id="id-a3d3f47ab6dc44c387892be11230443a"/>
+    id="id-a3d3f47ab6dc44c387892be11230443a"
+    type="or"/>

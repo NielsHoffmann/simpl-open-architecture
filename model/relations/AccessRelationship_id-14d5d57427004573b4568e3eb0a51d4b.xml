@@ -1,7 +1,8 @@
 <archimate:AccessRelationship
     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
     xmlns:archimate="http://www.archimatetool.com/archimate"
-    id="id-14d5d57427004573b4568e3eb0a51d4b">
+    id="id-14d5d57427004573b4568e3eb0a51d4b"
+    accessType="1">
   <source
       xsi:type="archimate:ApplicationService"
       href="ApplicationService_id-b2daf63e2f7b476eaae8235cf85265ae.xml#id-b2daf63e2f7b476eaae8235cf85265ae"/>

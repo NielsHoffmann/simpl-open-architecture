@@ -1,6 +1,7 @@
 <archimate:RealizationRelationship
     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
     xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Terms and conditions not accepted"
     id="id-b7bf273d396a4351bd776e0508db918e">
   <source
       xsi:type="archimate:BusinessProcess"

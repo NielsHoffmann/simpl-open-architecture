@@ -1,0 +1,12 @@
+<archimate:TriggeringRelationship
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Create Onboarding Request"
+    id="id-94fdd3d7f07c49fd86e88eca47d9e9b4">
+  <source
+      xsi:type="archimate:BusinessActor"
+      href="BusinessActor_id-58148e9b9ba842c99d25bc110d4dafc7.xml#id-58148e9b9ba842c99d25bc110d4dafc7"/>
+  <target
+      xsi:type="archimate:ApplicationFunction"
+      href="ApplicationFunction_id-5b1aadaaf48c44e2885ba6a7fc80e727.xml#id-5b1aadaaf48c44e2885ba6a7fc80e727"/>
+</archimate:TriggeringRelationship>
