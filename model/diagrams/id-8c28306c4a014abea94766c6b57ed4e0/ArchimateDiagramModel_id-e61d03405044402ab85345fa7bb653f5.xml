@@ -6693,9 +6693,9 @@
       textAlignment="1"
       content="Legend:">
     <bounds
-        x="1428"
+        x="1404"
         y="1500"
-        width="181"
+        width="205"
         height="103"/>
   </children>
   <children
@@ -6703,12 +6703,12 @@
       id="id-194fdaeed19f4ab2bd1087dce8675875"
       textAlignment="1"
       fillColor="#ff7d78"
-      content="Not part of MVP"
+      content="Not part of current release"
       borderType="1">
     <bounds
-        x="1440"
+        x="1416"
         y="1530"
-        width="157"
+        width="181"
         height="25"/>
   </children>
   <children
@@ -6719,9 +6719,9 @@
       content="Not part of Simpl-Open"
       borderType="1">
     <bounds
-        x="1440"
+        x="1416"
         y="1566"
-        width="157"
+        width="181"
         height="25"/>
   </children>
   <children
