@@ -4568,9 +4568,9 @@
       textAlignment="1"
       content="Legend:">
     <bounds
-        x="1020"
+        x="996"
         y="2400"
-        width="181"
+        width="205"
         height="103"/>
   </children>
   <children
@@ -4581,9 +4581,9 @@
       content="Not part of current release"
       borderType="1">
     <bounds
-        x="1032"
+        x="1008"
         y="2430"
-        width="157"
+        width="181"
         height="25"/>
   </children>
   <children
@@ -4594,9 +4594,9 @@
       content="Not part of Simpl-Open"
       borderType="1">
     <bounds
-        x="1032"
+        x="1008"
         y="2466"
-        width="157"
+        width="181"
         height="25"/>
   </children>
   <children
