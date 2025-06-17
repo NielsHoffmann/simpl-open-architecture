@@ -4502,9 +4502,9 @@
       textAlignment="1"
       content="Legend:">
     <bounds
-        x="1020"
+        x="996"
         y="2304"
-        width="181"
+        width="205"
         height="103"/>
   </children>
   <children
@@ -4512,12 +4512,12 @@
       id="id-339c411f09a84cf2a985024c89d1cb01"
       textAlignment="1"
       fillColor="#ff7d78"
-      content="Not part of MVP"
+      content="Not part of current release"
       borderType="1">
     <bounds
-        x="1032"
+        x="1008"
         y="2334"
-        width="157"
+        width="181"
         height="25"/>
   </children>
   <children
@@ -4528,9 +4528,9 @@
       content="Not part of Simpl-Open"
       borderType="1">
     <bounds
-        x="1032"
+        x="1008"
         y="2370"
-        width="157"
+        width="181"
         height="25"/>
   </children>
   <children
