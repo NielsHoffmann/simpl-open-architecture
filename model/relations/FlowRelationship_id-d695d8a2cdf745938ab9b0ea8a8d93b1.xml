@@ -1,6 +1,7 @@
 <archimate:FlowRelationship
     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
     xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="request review"
     id="id-d695d8a2cdf745938ab9b0ea8a8d93b1">
   <source
       xsi:type="archimate:Junction"
