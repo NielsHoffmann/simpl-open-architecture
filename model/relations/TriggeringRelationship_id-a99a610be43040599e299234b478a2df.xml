@@ -1,0 +1,12 @@
+<archimate:TriggeringRelationship
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Add-Remove Script/Configuration/Decommission"
+    id="id-a99a610be43040599e299234b478a2df">
+  <source
+      xsi:type="archimate:ApplicationInterface"
+      href="ApplicationInterface_id-bda0942ff380456f9c3052ea94b9cb9f.xml#id-bda0942ff380456f9c3052ea94b9cb9f"/>
+  <target
+      xsi:type="archimate:ApplicationInterface"
+      href="ApplicationInterface_id-a6d14fa40e814de19028d53defa4edce.xml#id-a6d14fa40e814de19028d53defa4edce"/>
+</archimate:TriggeringRelationship>

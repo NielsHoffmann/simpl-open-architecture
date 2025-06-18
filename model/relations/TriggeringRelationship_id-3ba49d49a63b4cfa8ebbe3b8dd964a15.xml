@@ -1,0 +1,12 @@
+<archimate:TriggeringRelationship
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Send Data"
+    id="id-3ba49d49a63b4cfa8ebbe3b8dd964a15">
+  <source
+      xsi:type="archimate:ApplicationProcess"
+      href="ApplicationProcess_id-1237a0d2be54421e96bf1295983752ea.xml#id-1237a0d2be54421e96bf1295983752ea"/>
+  <target
+      xsi:type="archimate:ApplicationProcess"
+      href="ApplicationProcess_id-2aad17226bfc48be8116eb30c0fd1a00.xml#id-2aad17226bfc48be8116eb30c0fd1a00"/>
+</archimate:TriggeringRelationship>
