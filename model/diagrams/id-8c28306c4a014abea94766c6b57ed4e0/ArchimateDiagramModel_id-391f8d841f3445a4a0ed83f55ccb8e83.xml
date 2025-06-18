@@ -27,9 +27,9 @@
     </sourceConnections>
     <bounds
         x="576"
-        y="48"
+        y="-156"
         width="516"
-        height="2077"/>
+        height="2281"/>
     <children
         xsi:type="archimate:DiagramModelArchimateObject"
         id="id-dad6cc7326b1477a933e2a32b3f78d80"
@@ -52,8 +52,8 @@
             href="ServingRelationship_id-83854db8592e4383af086b19e6f43a4e.xml#id-83854db8592e4383af086b19e6f43a4e"/>
       </sourceConnections>
       <bounds
-          x="58"
-          y="102"
+          x="84"
+          y="84"
           width="120"
           height="55"/>
       <archimateElement
@@ -102,7 +102,7 @@
       </sourceConnections>
       <bounds
           x="60"
-          y="864"
+          y="1068"
           width="216"
           height="960"/>
       <children
@@ -360,7 +360,7 @@
           x="48"
           y="60"
           width="192"
-          height="1765"/>
+          height="1993"/>
       <children
           xsi:type="archimate:DiagramModelArchimateObject"
           id="id-5a602c51b4194b98b771784c2c0bddbc"
@@ -956,9 +956,9 @@
       fillColor="#f7ffff"
       alpha="0">
     <bounds
-        x="-36"
+        x="-132"
         y="1512"
-        width="877"
+        width="973"
         height="349"/>
     <children
         xsi:type="archimate:DiagramModelNote"
@@ -969,7 +969,7 @@
           name="lineAlpha"
           value="0"/>
       <bounds
-          x="336"
+          x="432"
           y="24"
           width="157"
           height="37"/>
@@ -996,7 +996,7 @@
             href="TriggeringRelationship_id-54162b1a258f4485803c7d0cb7c0cab0.xml#id-54162b1a258f4485803c7d0cb7c0cab0"/>
       </sourceConnections>
       <bounds
-          x="732"
+          x="828"
           y="252"
           width="120"
           height="31"/>
@@ -1009,7 +1009,7 @@
         id="id-d358ec12d65d4c698cbe33909409057b"
         targetConnections="id-29f25caf709e4aab9bc3c65603a3cafd">
       <bounds
-          x="714"
+          x="810"
           y="300"
           width="156"
           height="36"/>
@@ -1031,8 +1031,8 @@
             href="TriggeringRelationship_id-67af19a67cd24697b905e2ac4158f8d3.xml#id-67af19a67cd24697b905e2ac4158f8d3"/>
       </sourceConnections>
       <bounds
-          x="37"
-          y="62"
+          x="36"
+          y="60"
           width="120"
           height="55"/>
       <archimateElement
@@ -1058,7 +1058,7 @@
             href="TriggeringRelationship_id-c8068a32f90f4bfbb39ce0d2c108f44a.xml#id-c8068a32f90f4bfbb39ce0d2c108f44a"/>
       </sourceConnections>
       <bounds
-          x="37"
+          x="36"
           y="156"
           width="120"
           height="55"/>
@@ -1089,7 +1089,7 @@
             href="FlowRelationship_id-ba57e6244fed419ba944fda10dbb992f.xml#id-ba57e6244fed419ba944fda10dbb992f"/>
       </sourceConnections>
       <bounds
-          x="252"
+          x="348"
           y="138"
           width="168"
           height="91"/>
@@ -1115,7 +1115,7 @@
         id="id-4350d11fa42546a5a59cc8a95e05278e"
         targetConnections="id-62fa2c418ec7470ca99104446810df15">
       <bounds
-          x="37"
+          x="36"
           y="264"
           width="120"
           height="55"/>
@@ -1139,7 +1139,7 @@
             href="FlowRelationship_id-64ef3879712c48bbbb2be27b09998a6c.xml#id-64ef3879712c48bbbb2be27b09998a6c"/>
       </sourceConnections>
       <bounds
-          x="720"
+          x="816"
           y="60"
           width="120"
           height="55"/>
@@ -1157,7 +1157,7 @@
           name="lineAlpha"
           value="0"/>
       <bounds
-          x="42"
+          x="138"
           y="30"
           width="109"
           height="25"/>
@@ -1172,7 +1172,7 @@
           name="lineAlpha"
           value="0"/>
       <bounds
-          x="12"
+          x="108"
           y="240"
           width="109"
           height="25"/>
@@ -1184,8 +1184,8 @@
         alpha="0"
         borderType="1">
       <bounds
-          y="240"
-          width="877"
+          y="237"
+          width="973"
           height="109"/>
       <children
           xsi:type="archimate:DiagramModelNote"
@@ -1196,7 +1196,7 @@
             name="lineAlpha"
             value="0"/>
         <bounds
-            x="336"
+            x="432"
             width="157"
             height="37"/>
       </children>
