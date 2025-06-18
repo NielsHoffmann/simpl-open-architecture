@@ -197,6 +197,30 @@
               xsi:type="archimate:AccessRelationship"
               href="AccessRelationship_id-ae67b9822c57470881dc9957e80ec699.xml#id-ae67b9822c57470881dc9957e80ec699"/>
         </sourceConnections>
+        <sourceConnections
+            xsi:type="archimate:DiagramModelArchimateConnection"
+            id="id-c224408d24cc4d51a67a49996d7638d1"
+            source="id-1278bb730092492190650f0c9db9f708"
+            target="id-5b9218eb1542499ea50f3c035811a9d1">
+          <features
+              name="labelExpression"
+              value="Data Exchange"/>
+          <archimateRelationship
+              xsi:type="archimate:AssociationRelationship"
+              href="AssociationRelationship_id-c786415b64914cefb6297b5e2606e920.xml#id-c786415b64914cefb6297b5e2606e920"/>
+        </sourceConnections>
+        <sourceConnections
+            xsi:type="archimate:DiagramModelArchimateConnection"
+            id="id-ec21e747493248cb9d12df278c3c17f2"
+            source="id-1278bb730092492190650f0c9db9f708"
+            target="id-5b9218eb1542499ea50f3c035811a9d1">
+          <features
+              name="labelExpression"
+              value="Data Exchange"/>
+          <archimateRelationship
+              xsi:type="archimate:AssociationRelationship"
+              href="AssociationRelationship_id-b4b4db44b0e74a0cadd89c95dda90b9a.xml#id-b4b4db44b0e74a0cadd89c95dda90b9a"/>
+        </sourceConnections>
         <bounds
             x="216"
             y="324"
@@ -249,18 +273,6 @@
           <archimateRelationship
               xsi:type="archimate:AccessRelationship"
               href="AccessRelationship_id-69a96f0d08b149be8e4702588d99f66d.xml#id-69a96f0d08b149be8e4702588d99f66d"/>
-        </sourceConnections>
-        <sourceConnections
-            xsi:type="archimate:DiagramModelArchimateConnection"
-            id="id-c224408d24cc4d51a67a49996d7638d1"
-            source="id-19cf3f3d28af43e59369c912a1c01296"
-            target="id-12b2110be2294b418128413098422c38">
-          <features
-              name="labelExpression"
-              value="Data Exchange"/>
-          <archimateRelationship
-              xsi:type="archimate:AssociationRelationship"
-              href="AssociationRelationship_id-c786415b64914cefb6297b5e2606e920.xml#id-c786415b64914cefb6297b5e2606e920"/>
         </sourceConnections>
         <sourceConnections
             xsi:type="archimate:DiagramModelArchimateConnection"
@@ -401,7 +413,7 @@
         <children
             xsi:type="archimate:DiagramModelArchimateObject"
             id="id-12b2110be2294b418128413098422c38"
-            targetConnections="id-76c92f57b46d42328411ebac451704a3 id-c224408d24cc4d51a67a49996d7638d1">
+            targetConnections="id-76c92f57b46d42328411ebac451704a3">
           <sourceConnections
               xsi:type="archimate:DiagramModelArchimateConnection"
               id="id-393de7b8b0cb4e538f6b789ace3d9c8a"
@@ -612,18 +624,6 @@
         </sourceConnections>
         <sourceConnections
             xsi:type="archimate:DiagramModelArchimateConnection"
-            id="id-ec21e747493248cb9d12df278c3c17f2"
-            source="id-ece7d10ca1db459aa67c5ab67efaf487"
-            target="id-5b9218eb1542499ea50f3c035811a9d1">
-          <features
-              name="labelExpression"
-              value="Data Exchange"/>
-          <archimateRelationship
-              xsi:type="archimate:AssociationRelationship"
-              href="AssociationRelationship_id-b4b4db44b0e74a0cadd89c95dda90b9a.xml#id-b4b4db44b0e74a0cadd89c95dda90b9a"/>
-        </sourceConnections>
-        <sourceConnections
-            xsi:type="archimate:DiagramModelArchimateConnection"
             id="id-4c0a1dd98a0749fca0d5be74e962a0d3"
             lineColor="#ff7d78"
             source="id-ece7d10ca1db459aa67c5ab67efaf487"
@@ -673,7 +673,7 @@
       <children
           xsi:type="archimate:DiagramModelArchimateObject"
           id="id-5b9218eb1542499ea50f3c035811a9d1"
-          targetConnections="id-5ee46c34803c426fa47f65eb568a6a93 id-ec21e747493248cb9d12df278c3c17f2">
+          targetConnections="id-5ee46c34803c426fa47f65eb568a6a93 id-c224408d24cc4d51a67a49996d7638d1 id-ec21e747493248cb9d12df278c3c17f2">
         <sourceConnections
             xsi:type="archimate:DiagramModelArchimateConnection"
             id="id-521e472ff8d54936ae9c2877e99ad09f"
