@@ -1,7 +1,7 @@
 <archimate:ArchimateDiagramModel
     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
     xmlns:archimate="http://www.archimatetool.com/archimate"
-    name="ACV - Dynamic - BP 05A - Update SD status"
+    name="ACV Dynamic - BP 05A - Update SD status"
     id="id-8e9a6c0acf124402aa5f9497b0bdbcdf">
   <children
       xsi:type="archimate:DiagramModelArchimateObject"
@@ -17,10 +17,10 @@
           href="CompositionRelationship_id-bff3ac0d1bba45808cbc4b68f01461e4.xml#id-bff3ac0d1bba45808cbc4b68f01461e4"/>
     </sourceConnections>
     <bounds
-        x="170"
-        y="3432"
-        width="398"
-        height="385"/>
+        x="12"
+        y="12"
+        width="241"
+        height="301"/>
     <children
         xsi:type="archimate:DiagramModelArchimateObject"
         id="id-2906c6d0a865465093027efe1e5b67cd"
@@ -44,10 +44,10 @@
             href="AssignmentRelationship_id-b341d4e3595b41df815fa40336bd6235.xml#id-b341d4e3595b41df815fa40336bd6235"/>
       </sourceConnections>
       <bounds
-          x="108"
-          y="48"
+          x="24"
+          y="24"
           width="193"
-          height="301"/>
+          height="265"/>
       <children
           xsi:type="archimate:DiagramModelArchimateObject"
           id="id-1a89455c063e48ec8c3ec0595b1d895d"
@@ -79,7 +79,7 @@
           targetConnections="id-5730c83f5b824a4f854e1918f4597ff8 id-d0ec924a51db4f939901471d49b3a12e">
         <bounds
             x="36"
-            y="228"
+            y="192"
             width="120"
             height="55"/>
         <archimateElement
@@ -108,10 +108,10 @@
           href="CompositionRelationship_id-e0cdb5cfe0c84c7782ddf4a1f7c21f74.xml#id-e0cdb5cfe0c84c7782ddf4a1f7c21f74"/>
     </sourceConnections>
     <bounds
-        x="591"
-        y="3432"
-        width="400"
-        height="385"/>
+        x="288"
+        y="12"
+        width="265"
+        height="301"/>
     <children
         xsi:type="archimate:DiagramModelArchimateObject"
         id="id-4c15d09f0a3547c389a317ac3a7210da"
@@ -144,10 +144,10 @@
             href="AssignmentRelationship_id-b7120604c9e24ea1a9c806fc99485ae8.xml#id-b7120604c9e24ea1a9c806fc99485ae8"/>
       </sourceConnections>
       <bounds
-          x="108"
-          y="48"
+          x="24"
+          y="24"
           width="217"
-          height="313"/>
+          height="265"/>
       <children
           xsi:type="archimate:DiagramModelArchimateObject"
           id="id-79b2af91a3a74c568be6d0dd7fdeb35a"
@@ -163,7 +163,7 @@
         </sourceConnections>
         <bounds
             x="48"
-            y="60"
+            y="48"
             width="120"
             height="55"/>
         <archimateElement
@@ -185,7 +185,7 @@
         </sourceConnections>
         <bounds
             x="48"
-            y="144"
+            y="120"
             width="120"
             height="55"/>
         <archimateElement
@@ -210,7 +210,7 @@
         </sourceConnections>
         <bounds
             x="48"
-            y="228"
+            y="192"
             width="120"
             height="55"/>
         <archimateElement
