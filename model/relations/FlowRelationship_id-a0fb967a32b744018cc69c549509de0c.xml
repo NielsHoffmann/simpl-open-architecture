@@ -1,0 +1,12 @@
+<archimate:FlowRelationship
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Upload File"
+    id="id-a0fb967a32b744018cc69c549509de0c">
+  <source
+      xsi:type="archimate:ApplicationProcess"
+      href="ApplicationProcess_id-6384af8300304fdf96a8f68a18957d38.xml#id-6384af8300304fdf96a8f68a18957d38"/>
+  <target
+      xsi:type="archimate:ApplicationComponent"
+      href="ApplicationComponent_id-1f362b18eaec4b3c96238af5e7a5a49d.xml#id-1f362b18eaec4b3c96238af5e7a5a49d"/>
+</archimate:FlowRelationship>

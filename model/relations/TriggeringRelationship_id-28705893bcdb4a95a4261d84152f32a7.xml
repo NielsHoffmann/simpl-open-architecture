@@ -1,0 +1,12 @@
+<archimate:TriggeringRelationship
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Trigger Decommissioning"
+    id="id-28705893bcdb4a95a4261d84152f32a7">
+  <source
+      xsi:type="archimate:ApplicationComponent"
+      href="ApplicationComponent_id-fe6a01246a99457d881ff4b30aa55fe5.xml#id-fe6a01246a99457d881ff4b30aa55fe5"/>
+  <target
+      xsi:type="archimate:ApplicationInterface"
+      href="ApplicationInterface_id-a6d14fa40e814de19028d53defa4edce.xml#id-a6d14fa40e814de19028d53defa4edce"/>
+</archimate:TriggeringRelationship>
