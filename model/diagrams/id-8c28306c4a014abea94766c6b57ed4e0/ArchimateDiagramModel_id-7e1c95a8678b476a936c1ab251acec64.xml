@@ -1369,9 +1369,9 @@
       alpha="0"
       borderType="1">
     <bounds
-        x="420"
+        x="156"
         y="840"
-        width="1057"
+        width="1321"
         height="121"/>
     <children
         xsi:type="archimate:DiagramModelNote"
@@ -1383,7 +1383,7 @@
           name="lineAlpha"
           value="0"/>
       <bounds
-          x="744"
+          x="1008"
           y="828"
           width="157"
           height="37"/>
@@ -1398,7 +1398,7 @@
           name="lineAlpha"
           value="0"/>
       <bounds
-          x="792"
+          x="1056"
           width="193"
           height="25"/>
     </children>
@@ -1412,7 +1412,7 @@
           name="lineAlpha"
           value="0"/>
       <bounds
-          x="144"
+          x="408"
           width="193"
           height="25"/>
     </children>
