@@ -3,8 +3,8 @@
     xmlns:archimate="http://www.archimatetool.com/archimate"
     id="id-c6c8f5940a9246bf801fd660dccafd35">
   <source
-      xsi:type="archimate:ApplicationInterface"
-      href="ApplicationInterface_id-b56bd62c9cc6408e815f6c5f2e09a780.xml#id-b56bd62c9cc6408e815f6c5f2e09a780"/>
+      xsi:type="archimate:ApplicationComponent"
+      href="ApplicationComponent_id-974c0a3ce421437187c2ea9225b7feb1.xml#id-974c0a3ce421437187c2ea9225b7feb1"/>
   <target
       xsi:type="archimate:ApplicationInterface"
       href="ApplicationInterface_id-4ad61e96db3d4e7e95b8a8d38fd8e689.xml#id-4ad61e96db3d4e7e95b8a8d38fd8e689"/>
