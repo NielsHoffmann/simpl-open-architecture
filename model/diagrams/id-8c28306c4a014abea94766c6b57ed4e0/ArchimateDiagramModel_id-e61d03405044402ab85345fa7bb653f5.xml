@@ -1959,7 +1959,7 @@
         <children
             xsi:type="archimate:DiagramModelArchimateObject"
             id="id-ea898f162e5b4499a056d500d8daa562"
-            targetConnections="id-7bcb9215a8004d00aa4b590fa72b3b80 id-f48e4d282d1c46a3b2b05dc162d8cb63 id-b9d4740a7c9e47698cc721b7cfe0005d">
+            targetConnections="id-7bcb9215a8004d00aa4b590fa72b3b80 id-f48e4d282d1c46a3b2b05dc162d8cb63">
           <bounds
               x="228"
               y="25"
@@ -4129,15 +4129,6 @@
         <archimateRelationship
             xsi:type="archimate:CompositionRelationship"
             href="CompositionRelationship_id-53d00551ab04477086b9317da2e56abd.xml#id-53d00551ab04477086b9317da2e56abd"/>
-      </sourceConnections>
-      <sourceConnections
-          xsi:type="archimate:DiagramModelArchimateConnection"
-          id="id-b9d4740a7c9e47698cc721b7cfe0005d"
-          source="id-75ccc66852b040c5840abf40502b2bb8"
-          target="id-ea898f162e5b4499a056d500d8daa562">
-        <archimateRelationship
-            xsi:type="archimate:FlowRelationship"
-            href="FlowRelationship_id-0ab81478ad6347378c0e0f5fd0aa184a.xml#id-0ab81478ad6347378c0e0f5fd0aa184a"/>
       </sourceConnections>
       <bounds
           x="889"
