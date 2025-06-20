@@ -1,0 +1,12 @@
+<archimate:FlowRelationship
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Send Data"
+    id="id-49368ac549a24b1181701180f824ae33">
+  <source
+      xsi:type="archimate:ApplicationProcess"
+      href="ApplicationProcess_id-1237a0d2be54421e96bf1295983752ea.xml#id-1237a0d2be54421e96bf1295983752ea"/>
+  <target
+      xsi:type="archimate:ApplicationComponent"
+      href="ApplicationComponent_id-eb4b0a7a8f44499fabdc64fab73d18e7.xml#id-eb4b0a7a8f44499fabdc64fab73d18e7"/>
+</archimate:FlowRelationship>

@@ -1,0 +1,12 @@
+<archimate:RealizationRelationship
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Existing usage contract"
+    id="id-19ad6fd83b954582a8bf3b4981c9aac5">
+  <source
+      xsi:type="archimate:BusinessProcess"
+      href="BusinessProcess_id-10ca6aee1ef34d5e824cc811cab8d187.xml#id-10ca6aee1ef34d5e824cc811cab8d187"/>
+  <target
+      xsi:type="archimate:Outcome"
+      href="Outcome_id-93dcd8fbf9ab4f19af1df9c27efd5549.xml#id-93dcd8fbf9ab4f19af1df9c27efd5549"/>
+</archimate:RealizationRelationship>

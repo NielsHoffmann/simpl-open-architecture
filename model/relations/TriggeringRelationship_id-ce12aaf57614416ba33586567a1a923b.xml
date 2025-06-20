@@ -1,0 +1,12 @@
+<archimate:TriggeringRelationship
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Trigger Script"
+    id="id-ce12aaf57614416ba33586567a1a923b">
+  <source
+      xsi:type="archimate:ApplicationComponent"
+      href="ApplicationComponent_id-d50a0e094d5e4c35b246028fc2f05efc.xml#id-d50a0e094d5e4c35b246028fc2f05efc"/>
+  <target
+      xsi:type="archimate:ApplicationInterface"
+      href="ApplicationInterface_id-a6d14fa40e814de19028d53defa4edce.xml#id-a6d14fa40e814de19028d53defa4edce"/>
+</archimate:TriggeringRelationship>

@@ -1,0 +1,12 @@
+<archimate:TriggeringRelationship
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="applies to join the data space"
+    id="id-1b5541a0200e433496256c4d94e19091">
+  <source
+      xsi:type="archimate:BusinessActor"
+      href="BusinessActor_id-58148e9b9ba842c99d25bc110d4dafc7.xml#id-58148e9b9ba842c99d25bc110d4dafc7"/>
+  <target
+      xsi:type="archimate:ApplicationInterface"
+      href="ApplicationInterface_id-f8d60586b23f4040be0b51731d38e93a.xml#id-f8d60586b23f4040be0b51731d38e93a"/>
+</archimate:TriggeringRelationship>

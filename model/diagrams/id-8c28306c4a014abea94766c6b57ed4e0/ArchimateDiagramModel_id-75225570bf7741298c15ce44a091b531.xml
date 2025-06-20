@@ -7,9 +7,6 @@
       xsi:type="archimate:DiagramModelArchimateObject"
       id="id-c45c9f366c51497ba9758f8bf11fb3b9"
       textAlignment="1">
-    <features
-        name="labelExpression"
-        value="Notify VC issue"/>
     <sourceConnections
         xsi:type="archimate:DiagramModelArchimateConnection"
         id="id-7f312e7e0d884db2838b2d187fd765f5"

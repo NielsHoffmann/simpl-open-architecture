@@ -1,0 +1,12 @@
+<archimate:TriggeringRelationship
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="initialize tier 2 session"
+    id="id-27c3bf3fcf9f4220844e39d76d48ac41">
+  <source
+      xsi:type="archimate:ApplicationService"
+      href="ApplicationService_id-cdc60dd2f6f0425fa6a9b7b60f99eca0.xml#id-cdc60dd2f6f0425fa6a9b7b60f99eca0"/>
+  <target
+      xsi:type="archimate:ApplicationInterface"
+      href="ApplicationInterface_id-b28a1a071d6e4369a338151577a2d4f5.xml#id-b28a1a071d6e4369a338151577a2d4f5"/>
+</archimate:TriggeringRelationship>

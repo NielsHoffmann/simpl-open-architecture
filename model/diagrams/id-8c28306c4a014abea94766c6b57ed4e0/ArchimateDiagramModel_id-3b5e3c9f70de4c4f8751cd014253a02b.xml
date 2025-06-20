@@ -1,7 +1,7 @@
 <archimate:ArchimateDiagramModel
     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
     xmlns:archimate="http://www.archimatetool.com/archimate"
-    name="Retrieve status"
+    name="ACV Dynamic - BP 05A - Retrieve status"
     id="id-3b5e3c9f70de4c4f8751cd014253a02b">
   <children
       xsi:type="archimate:DiagramModelArchimateObject"
@@ -17,10 +17,10 @@
           href="CompositionRelationship_id-bff3ac0d1bba45808cbc4b68f01461e4.xml#id-bff3ac0d1bba45808cbc4b68f01461e4"/>
     </sourceConnections>
     <bounds
-        x="193"
-        y="2428"
-        width="409"
-        height="565"/>
+        x="12"
+        y="12"
+        width="253"
+        height="313"/>
     <children
         xsi:type="archimate:DiagramModelArchimateObject"
         id="id-804d8c9c04ca4fe8b27b4543183f9fb9"
@@ -44,10 +44,10 @@
             href="AssignmentRelationship_id-39acd70bcb9e4505ae361f4e1eb3f644.xml#id-39acd70bcb9e4505ae361f4e1eb3f644"/>
       </sourceConnections>
       <bounds
-          x="36"
-          y="72"
-          width="229"
-          height="421"/>
+          x="24"
+          y="24"
+          width="205"
+          height="277"/>
       <children
           xsi:type="archimate:DiagramModelArchimateObject"
           id="id-38561e0858674d0aa65d444b93b810bd"
@@ -60,18 +60,13 @@
           <features
               name="labelExpression"
               value="SD ID&#xD;&#xA;requested metada"/>
-          <bendpoints
-              startX="204"
-              startY="-3"
-              endX="-264"
-              endY="-15"/>
           <archimateRelationship
               xsi:type="archimate:TriggeringRelationship"
               href="TriggeringRelationship_id-05adbf691aec41a0be4015d34439d567.xml#id-05adbf691aec41a0be4015d34439d567"/>
         </sourceConnections>
         <bounds
             x="48"
-            y="60"
+            y="36"
             width="120"
             height="55"/>
         <archimateElement
@@ -84,7 +79,7 @@
           targetConnections="id-cfde9efaed7a45369286601ef02efbf9 id-64cd8f25c5d6409a88563b5b12a8b233">
         <bounds
             x="48"
-            y="336"
+            y="204"
             width="120"
             height="55"/>
         <archimateElement
@@ -113,10 +108,10 @@
           href="CompositionRelationship_id-e0cdb5cfe0c84c7782ddf4a1f7c21f74.xml#id-e0cdb5cfe0c84c7782ddf4a1f7c21f74"/>
     </sourceConnections>
     <bounds
-        x="649"
-        y="2428"
-        width="516"
-        height="565"/>
+        x="300"
+        y="12"
+        width="265"
+        height="313"/>
     <children
         xsi:type="archimate:DiagramModelArchimateObject"
         id="id-bdd3d6aeccc342dc93da1c651c69febb"
@@ -149,10 +144,10 @@
             href="AccessRelationship_id-ee0ce031fc554841b8e7e91387627893.xml#id-ee0ce031fc554841b8e7e91387627893"/>
       </sourceConnections>
       <bounds
-          x="48"
-          y="72"
+          x="24"
+          y="24"
           width="217"
-          height="421"/>
+          height="277"/>
       <children
           xsi:type="archimate:DiagramModelArchimateObject"
           id="id-ac38f85af8d34649b30b4e4c0eb9fd0b"
@@ -168,7 +163,7 @@
         </sourceConnections>
         <bounds
             x="48"
-            y="192"
+            y="120"
             width="120"
             height="55"/>
         <archimateElement
@@ -190,7 +185,7 @@
         </sourceConnections>
         <bounds
             x="48"
-            y="72"
+            y="36"
             width="120"
             height="55"/>
         <archimateElement
@@ -215,7 +210,7 @@
         </sourceConnections>
         <bounds
             x="48"
-            y="324"
+            y="204"
             width="120"
             height="55"/>
         <archimateElement

@@ -1,0 +1,12 @@
+<archimate:FlowRelationship
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Mandate to renew credentials"
+    id="id-09673be0c265408ca9fa543e8949f050">
+  <source
+      xsi:type="archimate:Junction"
+      href="Junction_id-71e490f96e9240c2b7076b1dba66e886.xml#id-71e490f96e9240c2b7076b1dba66e886"/>
+  <target
+      xsi:type="archimate:BusinessProcess"
+      href="BusinessProcess_id-8000843dedbe462cb0e22e0366627314.xml#id-8000843dedbe462cb0e22e0366627314"/>
+</archimate:FlowRelationship>

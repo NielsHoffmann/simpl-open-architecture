@@ -1,0 +1,12 @@
+<archimate:TriggeringRelationship
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Receive Data"
+    id="id-121167caa1e546d081a92db804de4962">
+  <source
+      xsi:type="archimate:ApplicationComponent"
+      href="ApplicationComponent_id-f32387e741be487c914f4a2fb0deed58.xml#id-f32387e741be487c914f4a2fb0deed58"/>
+  <target
+      xsi:type="archimate:ApplicationProcess"
+      href="ApplicationProcess_id-6384af8300304fdf96a8f68a18957d38.xml#id-6384af8300304fdf96a8f68a18957d38"/>
+</archimate:TriggeringRelationship>

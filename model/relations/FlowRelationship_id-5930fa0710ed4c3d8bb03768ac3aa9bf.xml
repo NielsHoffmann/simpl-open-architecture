@@ -1,0 +1,12 @@
+<archimate:FlowRelationship
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Revoke"
+    id="id-5930fa0710ed4c3d8bb03768ac3aa9bf">
+  <source
+      xsi:type="archimate:Junction"
+      href="Junction_id-90120b55a2aa4b5cb964eba49769f28b.xml#id-90120b55a2aa4b5cb964eba49769f28b"/>
+  <target
+      xsi:type="archimate:BusinessProcess"
+      href="BusinessProcess_id-2bab0208ac884a65bdcd2acb8790cc79.xml#id-2bab0208ac884a65bdcd2acb8790cc79"/>
+</archimate:FlowRelationship>

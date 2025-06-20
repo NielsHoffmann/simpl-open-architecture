@@ -1,0 +1,12 @@
+<archimate:FlowRelationship
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Need termination"
+    id="id-fa28d485d0d74102a212b7f863982df0">
+  <source
+      xsi:type="archimate:Junction"
+      href="Junction_id-4af136917ea74860bd3e6e71da919d71.xml#id-4af136917ea74860bd3e6e71da919d71"/>
+  <target
+      xsi:type="archimate:Junction"
+      href="Junction_id-5ea34bdfb49645338dd48e8743fe83c7.xml#id-5ea34bdfb49645338dd48e8743fe83c7"/>
+</archimate:FlowRelationship>
