@@ -1,0 +1,11 @@
+<archimate:ServingRelationship
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    id="id-adfc4bb0315a4bb6a8094427cc139be3">
+  <source
+      xsi:type="archimate:Node"
+      href="Node_id-571e58ae0e264f158c7607d71a284e30.xml#id-571e58ae0e264f158c7607d71a284e30"/>
+  <target
+      xsi:type="archimate:TechnologyService"
+      href="TechnologyService_id-6c3ab2d15f8740e6990fbc9b0542cfec.xml#id-6c3ab2d15f8740e6990fbc9b0542cfec"/>
+</archimate:ServingRelationship>
