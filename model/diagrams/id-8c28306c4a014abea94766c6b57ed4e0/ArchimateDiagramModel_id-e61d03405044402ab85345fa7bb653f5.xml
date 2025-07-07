@@ -6866,7 +6866,7 @@
           <bounds
               x="24"
               y="24"
-              width="97"
+              width="109"
               height="25"/>
           <archimateElement
               xsi:type="archimate:SystemSoftware"
@@ -7200,7 +7200,7 @@
     </sourceConnections>
     <bounds
         x="-2040"
-        y="1128"
+        y="1175"
         width="432"
         height="528"/>
     <children

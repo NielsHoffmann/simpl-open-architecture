@@ -1559,7 +1559,7 @@
     <bounds
         x="108"
         y="792"
-        width="181"
+        width="193"
         height="103"/>
   </children>
   <children
@@ -1567,12 +1567,12 @@
       id="id-e0f103b847974027b06c67ebc2067ebc"
       textAlignment="1"
       fillColor="#ff7d78"
-      content="Not part of MVP"
+      content="Not part of current release"
       borderType="1">
     <bounds
         x="120"
         y="822"
-        width="157"
+        width="169"
         height="25"/>
   </children>
   <children
@@ -1585,7 +1585,7 @@
     <bounds
         x="120"
         y="858"
-        width="157"
+        width="169"
         height="25"/>
   </children>
   <children

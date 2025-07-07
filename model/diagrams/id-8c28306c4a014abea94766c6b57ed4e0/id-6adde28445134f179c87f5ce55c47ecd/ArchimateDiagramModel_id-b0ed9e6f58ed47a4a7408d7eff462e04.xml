@@ -459,4 +459,41 @@
         xsi:type="archimate:Grouping"
         href="Grouping_id-f900485d2c18443cadd705d22945757c.xml#id-f900485d2c18443cadd705d22945757c"/>
   </children>
+  <children
+      xsi:type="archimate:DiagramModelNote"
+      id="id-724221a95719421483b6c52ff37f68ba"
+      textAlignment="1"
+      content="Legend:">
+    <bounds
+        x="-552"
+        y="413"
+        width="193"
+        height="103"/>
+  </children>
+  <children
+      xsi:type="archimate:DiagramModelNote"
+      id="id-18519eb547ee47f590c9f04043ef5af7"
+      textAlignment="1"
+      fillColor="#ff7d78"
+      content="Not part of current release"
+      borderType="1">
+    <bounds
+        x="-540"
+        y="443"
+        width="169"
+        height="25"/>
+  </children>
+  <children
+      xsi:type="archimate:DiagramModelNote"
+      id="id-5d01b8075d8b43879279abb216d3dccd"
+      textAlignment="1"
+      fillColor="#cccccc"
+      content="Not part of Simpl-Open"
+      borderType="1">
+    <bounds
+        x="-540"
+        y="479"
+        width="169"
+        height="25"/>
+  </children>
 </archimate:ArchimateDiagramModel>

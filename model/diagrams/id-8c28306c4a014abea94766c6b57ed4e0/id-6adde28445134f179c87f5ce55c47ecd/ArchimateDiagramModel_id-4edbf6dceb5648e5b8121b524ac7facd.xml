@@ -539,7 +539,7 @@
     <bounds
         x="1020"
         y="533"
-        width="181"
+        width="193"
         height="103"/>
   </children>
   <children
@@ -547,12 +547,12 @@
       id="id-509e717c3b6e43af9168158f6918b4c2"
       textAlignment="1"
       fillColor="#ff7d78"
-      content="Not part of MVP"
+      content="Not part of current release"
       borderType="1">
     <bounds
         x="1032"
         y="563"
-        width="157"
+        width="169"
         height="25"/>
   </children>
   <children
@@ -565,7 +565,7 @@
     <bounds
         x="1032"
         y="599"
-        width="157"
+        width="169"
         height="25"/>
   </children>
 </archimate:ArchimateDiagramModel>

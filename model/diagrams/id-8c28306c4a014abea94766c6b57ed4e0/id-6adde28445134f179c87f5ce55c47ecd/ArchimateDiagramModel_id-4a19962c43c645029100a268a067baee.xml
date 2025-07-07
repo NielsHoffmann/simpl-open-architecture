@@ -135,8 +135,8 @@
               href="CompositionRelationship_id-e77643a854da412ebe1fa7b1e31f7455.xml#id-e77643a854da412ebe1fa7b1e31f7455"/>
         </sourceConnections>
         <bounds
-            x="42"
-            y="69"
+            x="60"
+            y="72"
             width="156"
             height="96"/>
         <children
@@ -160,8 +160,8 @@
           id="id-41309718c98644078942f83605792cd0"
           targetConnections="id-96c1240f757845b5b480ef258e125770 id-b0dbec899e31482fa3dcc136990f1c9a id-84634b7078f74a10906f2fbda9dd9891">
         <bounds
-            x="42"
-            y="216"
+            x="60"
+            y="219"
             width="151"
             height="55"/>
         <children
@@ -235,7 +235,7 @@
       </sourceConnections>
       <bounds
           x="36"
-          y="54"
+          y="69"
           width="210"
           height="91"/>
       <children
@@ -331,7 +331,7 @@
     <bounds
         x="-492"
         y="-7"
-        width="181"
+        width="193"
         height="103"/>
   </children>
   <children
@@ -339,12 +339,12 @@
       id="id-9c104c12737d4f53ba63527ddcb99262"
       textAlignment="1"
       fillColor="#ff7d78"
-      content="Not part of MVP"
+      content="Not part of current release"
       borderType="1">
     <bounds
         x="-480"
         y="23"
-        width="157"
+        width="169"
         height="25"/>
   </children>
   <children
@@ -357,7 +357,7 @@
     <bounds
         x="-480"
         y="59"
-        width="157"
+        width="169"
         height="25"/>
   </children>
 </archimate:ArchimateDiagramModel>

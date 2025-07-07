@@ -29,10 +29,10 @@
           href="AggregationRelationship_id-ed82a4371e4147c8b186e3da81c660cd.xml#id-ed82a4371e4147c8b186e3da81c660cd"/>
     </sourceConnections>
     <bounds
-        x="384"
+        x="36"
         y="-60"
-        width="1297"
-        height="1092"/>
+        width="1273"
+        height="949"/>
     <children
         xsi:type="archimate:DiagramModelArchimateObject"
         id="id-96f9e86ea80c4ad8b21f9d7f2fe4a838"
@@ -40,8 +40,8 @@
       <bounds
           x="24"
           y="48"
-          width="1226"
-          height="793"/>
+          width="1213"
+          height="769"/>
       <children
           xsi:type="archimate:DiagramModelArchimateObject"
           id="id-2b77a77a2ea9408cb914d3619f06c1f7"
@@ -150,6 +150,15 @@
               xsi:type="archimate:TriggeringRelationship"
               href="TriggeringRelationship_id-477b320712624745873cb484889dae9f.xml#id-477b320712624745873cb484889dae9f"/>
         </sourceConnections>
+        <sourceConnections
+            xsi:type="archimate:DiagramModelArchimateConnection"
+            id="id-8455bc8f5c90489880a01ee43979fe7f"
+            source="id-c39c59e262df4bb2bd2076186e4e8d5b"
+            target="id-7df6979399554f25b07c02e1f1c478d3">
+          <archimateRelationship
+              xsi:type="archimate:AccessRelationship"
+              href="AccessRelationship_id-ce2bf90e63104d0f845b0c89b6611f0b.xml#id-ce2bf90e63104d0f845b0c89b6611f0b"/>
+        </sourceConnections>
         <bounds
             x="192"
             y="24"
@@ -170,15 +179,16 @@
         </children>
         <children
             xsi:type="archimate:DiagramModelArchimateObject"
-            id="id-ce1ce6a8611c44c6821645bb47171b40">
+            id="id-7df6979399554f25b07c02e1f1c478d3"
+            targetConnections="id-8455bc8f5c90489880a01ee43979fe7f">
           <bounds
-              x="18"
+              x="52"
               y="84"
-              width="187"
+              width="120"
               height="25"/>
           <archimateElement
-              xsi:type="archimate:SystemSoftware"
-              href="SystemSoftware_id-8bafe79e09a64895a15a072525ce37e6.xml#id-8bafe79e09a64895a15a072525ce37e6"/>
+              xsi:type="archimate:Artifact"
+              href="Artifact_id-42273bf109c74ed9be96ddc6f0a20c46.xml#id-42273bf109c74ed9be96ddc6f0a20c46"/>
         </children>
         <archimateElement
             xsi:type="archimate:ApplicationComponent"
@@ -337,8 +347,8 @@
         <bounds
             x="624"
             y="48"
-            width="565"
-            height="733"/>
+            width="553"
+            height="697"/>
         <children
             xsi:type="archimate:DiagramModelArchimateObject"
             id="id-fd45dec1a99b43fd95e9f411f25790c1"
@@ -519,7 +529,7 @@
           <bounds
               x="335"
               y="528"
-              width="208"
+              width="194"
               height="156"/>
           <children
               xsi:type="archimate:DiagramModelArchimateObject"
@@ -716,7 +726,7 @@
           <bounds
               x="335"
               y="144"
-              width="208"
+              width="194"
               height="312"/>
           <children
               xsi:type="archimate:DiagramModelArchimateObject"
@@ -877,7 +887,7 @@
       </sourceConnections>
       <bounds
           x="384"
-          y="936"
+          y="840"
           width="168"
           height="97"/>
       <children
@@ -925,7 +935,7 @@
     <bounds
         x="-326"
         y="370"
-        width="640"
+        width="267"
         height="348"/>
     <children
         xsi:type="archimate:DiagramModelArchimateObject"
@@ -937,17 +947,22 @@
           source="id-bad2cf1d835c43f59c4617d31102b10d"
           target="id-f736db3ee6e141dab90c19c69ef6dcc0">
         <bendpoints
-            startX="6"
-            startY="-402"
-            endX="-390"
-            endY="20"/>
+            startX="197"
+            startY="-7"
+            endX="-150"
+            endY="391"/>
+        <bendpoints
+            startX="197"
+            startY="-379"
+            endX="-150"
+            endY="19"/>
         <archimateRelationship
             xsi:type="archimate:FlowRelationship"
             href="FlowRelationship_id-5a0df5fc13ac411fa7787026b61f7a52.xml#id-5a0df5fc13ac411fa7787026b61f7a52"/>
       </sourceConnections>
       <bounds
-          x="324"
-          y="60"
+          x="24"
+          y="36"
           width="210"
           height="91"/>
       <children
@@ -976,18 +991,13 @@
           source="id-239c20def70d4d23ac6645701849854b"
           target="id-2b77a77a2ea9408cb914d3619f06c1f7">
         <bendpoints
-            startX="66"
-            startY="-138"
-            endX="-1050"
-            endY="258"/>
-        <bendpoints
-            startX="1026"
-            startY="-138"
+            startX="677"
+            startY="5"
             endX="-90"
-            endY="258"/>
+            endY="486"/>
         <bendpoints
-            startX="1026"
-            startY="-378"
+            startX="677"
+            startY="-463"
             endX="-90"
             endY="18"/>
         <archimateRelationship
@@ -996,7 +1006,7 @@
       </sourceConnections>
       <bounds
           x="24"
-          y="60"
+          y="144"
           width="210"
           height="91"/>
       <children
@@ -1035,7 +1045,7 @@
     <bounds
         x="-324"
         y="-60"
-        width="336"
+        width="265"
         height="384"/>
     <children
         xsi:type="archimate:DiagramModelArchimateObject"
@@ -1084,9 +1094,9 @@
       textAlignment="1"
       content="Legend:">
     <bounds
-        x="1728"
-        y="929"
-        width="181"
+        x="1368"
+        y="786"
+        width="193"
         height="103"/>
   </children>
   <children
@@ -1094,12 +1104,12 @@
       id="id-e2eeb82fbc54463aa4bbc13b4852ebf8"
       textAlignment="1"
       fillColor="#ff7d78"
-      content="Not part of MVP"
+      content="Not part of current release"
       borderType="1">
     <bounds
-        x="1740"
-        y="959"
-        width="157"
+        x="1380"
+        y="816"
+        width="169"
         height="25"/>
   </children>
   <children
@@ -1110,9 +1120,9 @@
       content="Not part of Simpl-Open"
       borderType="1">
     <bounds
-        x="1740"
-        y="995"
-        width="157"
+        x="1380"
+        y="853"
+        width="169"
         height="25"/>
   </children>
 </archimate:ArchimateDiagramModel>
