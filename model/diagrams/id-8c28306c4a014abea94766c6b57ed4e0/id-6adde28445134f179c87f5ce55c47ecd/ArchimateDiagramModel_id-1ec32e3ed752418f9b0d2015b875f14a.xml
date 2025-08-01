@@ -20,10 +20,10 @@
           href="AggregationRelationship_id-7011f63cd3c14bd1988ec81c05f2b223.xml#id-7011f63cd3c14bd1988ec81c05f2b223"/>
     </sourceConnections>
     <bounds
-        x="238"
-        y="-314"
-        width="483"
-        height="422"/>
+        x="180"
+        y="-313"
+        width="349"
+        height="386"/>
     <children
         xsi:type="archimate:DiagramModelArchimateObject"
         id="id-8f9d63bf3ab04b30814edcdf75c9dfa1"
@@ -41,9 +41,9 @@
             href="FlowRelationship_id-64a78c9e83c74293bca04102b1e36014.xml#id-64a78c9e83c74293bca04102b1e36014"/>
       </sourceConnections>
       <bounds
-          x="72"
+          x="34"
           y="48"
-          width="358"
+          width="289"
           height="313"/>
       <children
           xsi:type="archimate:DiagramModelArchimateObject"
@@ -77,7 +77,7 @@
               href="AccessRelationship_id-f667f7aaeba3486fa72055c91c7708b6.xml#id-f667f7aaeba3486fa72055c91c7708b6"/>
         </sourceConnections>
         <bounds
-            x="60"
+            x="24"
             y="48"
             width="240"
             height="240"/>
@@ -203,10 +203,10 @@
           href="AggregationRelationship_id-4348ec3b73564e198d94baf47bdc0200.xml#id-4348ec3b73564e198d94baf47bdc0200"/>
     </sourceConnections>
     <bounds
-        x="-588"
+        x="-480"
         y="-312"
-        width="792"
-        height="420"/>
+        width="625"
+        height="385"/>
     <children
         xsi:type="archimate:DiagramModelArchimateObject"
         id="id-4e08c7606f43492f93542acd17c14d97"
@@ -221,8 +221,8 @@
             href="AssociationRelationship_id-98778d49b1fc4652bda8ccb09071d184.xml#id-98778d49b1fc4652bda8ccb09071d184"/>
       </sourceConnections>
       <bounds
-          x="48"
-          y="87"
+          x="24"
+          y="84"
           width="210"
           height="91"/>
       <children
@@ -256,8 +256,8 @@
             href="AssociationRelationship_id-f9f0bb6c228b406396caddcf5a1d801b.xml#id-f9f0bb6c228b406396caddcf5a1d801b"/>
       </sourceConnections>
       <bounds
-          x="48"
-          y="243"
+          x="24"
+          y="240"
           width="210"
           height="90"/>
       <children
@@ -298,9 +298,9 @@
             href="FlowRelationship_id-ea642ba5ae3e46169edc09afe00de16f.xml#id-ea642ba5ae3e46169edc09afe00de16f"/>
       </sourceConnections>
       <bounds
-          x="372"
+          x="300"
           y="48"
-          width="358"
+          width="289"
           height="313"/>
       <children
           xsi:type="archimate:DiagramModelArchimateObject"
@@ -334,7 +334,7 @@
               href="AccessRelationship_id-f667f7aaeba3486fa72055c91c7708b6.xml#id-f667f7aaeba3486fa72055c91c7708b6"/>
         </sourceConnections>
         <bounds
-            x="60"
+            x="24"
             y="48"
             width="240"
             height="240"/>
@@ -434,8 +434,8 @@
       textAlignment="1"
       content="Legend:">
     <bounds
-        x="768"
-        y="5"
+        x="588"
+        y="-30"
         width="193"
         height="103"/>
   </children>
@@ -447,8 +447,7 @@
       content="Not part of current release"
       borderType="1">
     <bounds
-        x="780"
-        y="35"
+        x="600"
         width="169"
         height="25"/>
   </children>
@@ -460,8 +459,8 @@
       content="Not part of Simpl-Open"
       borderType="1">
     <bounds
-        x="780"
-        y="71"
+        x="600"
+        y="36"
         width="169"
         height="25"/>
   </children>

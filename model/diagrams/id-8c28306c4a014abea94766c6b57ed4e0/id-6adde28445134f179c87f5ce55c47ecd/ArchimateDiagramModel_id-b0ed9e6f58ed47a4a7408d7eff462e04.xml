@@ -45,9 +45,9 @@
     </sourceConnections>
     <bounds
         x="-1572"
-        y="-122"
-        width="888"
-        height="638"/>
+        y="-264"
+        width="637"
+        height="378"/>
     <children
         xsi:type="archimate:DiagramModelArchimateObject"
         id="id-28ffc456ad6949228dbc29d93b0c9ae2"
@@ -63,8 +63,8 @@
             href="TriggeringRelationship_id-d280e1d93a8541d98261297aa266745e.xml#id-d280e1d93a8541d98261297aa266745e"/>
       </sourceConnections>
       <bounds
-          x="48"
-          y="48"
+          x="60"
+          y="34"
           width="210"
           height="91"/>
       <children
@@ -88,18 +88,18 @@
         id="id-91320c57a44e47e498684cc23a5451ed"
         targetConnections="id-45a285a7b7074bf693923ff37837c19c">
       <bounds
-          x="48"
-          y="288"
-          width="384"
-          height="173"/>
+          x="60"
+          y="154"
+          width="349"
+          height="109"/>
       <children
           xsi:type="archimate:DiagramModelArchimateObject"
           id="id-3e02b40ad5d74e33a3bea073a1cbcb5d"
           targetConnections="id-a5f10992e41042399db7d50382988c5a id-aa4db38e2f0a4596a3ad56bc32d08422"
           fillColor="#ff8080">
         <bounds
-            x="36"
-            y="60"
+            x="24"
+            y="36"
             width="133"
             height="55"/>
         <children
@@ -165,8 +165,8 @@
               href="FlowRelationship_id-17d4536dc7e54a4ea5b5abc561dfd023.xml#id-17d4536dc7e54a4ea5b5abc561dfd023"/>
         </sourceConnections>
         <bounds
-            x="216"
-            y="60"
+            x="204"
+            y="36"
             width="120"
             height="55"/>
         <archimateElement
@@ -182,8 +182,8 @@
         id="id-ac22acee3c0a4ee892d97c0332747c81"
         targetConnections="id-9447a6cdd4f944b49ae4203af292045c id-a7f5e2f4c6de4355b2429d8e0dcd65f5">
       <bounds
-          x="480"
-          y="228"
+          x="444"
+          y="82"
           width="168"
           height="97"/>
       <children
@@ -208,8 +208,8 @@
         targetConnections="id-c4318b0391854c8993c6f0aae52a40b2 id-0e32e2a5322c47e0b7284e89382ead28"
         fillColor="#ff7d78">
       <bounds
-          x="480"
-          y="444"
+          x="444"
+          y="262"
           width="168"
           height="91"/>
       <children
@@ -274,9 +274,9 @@
     </sourceConnections>
     <bounds
         x="-1572"
-        y="-672"
-        width="888"
-        height="528"/>
+        y="-624"
+        width="637"
+        height="337"/>
     <children
         xsi:type="archimate:DiagramModelArchimateObject"
         id="id-708e98b789da4a48970848b13918359a"
@@ -292,7 +292,7 @@
       </sourceConnections>
       <bounds
           x="48"
-          y="406"
+          y="228"
           width="210"
           height="91"/>
       <children
@@ -317,9 +317,9 @@
         targetConnections="id-16ef2c1cd64a4466b7e6f04178f43a31">
       <bounds
           x="48"
-          y="104"
-          width="384"
-          height="173"/>
+          y="84"
+          width="373"
+          height="109"/>
       <children
           xsi:type="archimate:DiagramModelArchimateObject"
           id="id-dd1397d378e8461886e2930d423a00ad"
@@ -327,7 +327,7 @@
           fillColor="#ff8080">
         <bounds
             x="36"
-            y="58"
+            y="30"
             width="132"
             height="57"/>
         <children
@@ -393,7 +393,7 @@
         </sourceConnections>
         <bounds
             x="228"
-            y="60"
+            y="32"
             width="120"
             height="55"/>
         <archimateElement
@@ -410,7 +410,7 @@
         targetConnections="id-7c2f5fa4a1f44021b5a5df0c4b14492a id-985709ad0f31455687eef3cbc6f8483e">
       <bounds
           x="456"
-          y="252"
+          y="192"
           width="168"
           height="97"/>
       <children
@@ -436,7 +436,7 @@
         fillColor="#ff7d78">
       <bounds
           x="456"
-          y="60"
+          y="24"
           width="168"
           height="91"/>
       <children
@@ -465,8 +465,8 @@
       textAlignment="1"
       content="Legend:">
     <bounds
-        x="-552"
-        y="413"
+        x="-876"
+        y="11"
         width="193"
         height="103"/>
   </children>
@@ -478,8 +478,8 @@
       content="Not part of current release"
       borderType="1">
     <bounds
-        x="-540"
-        y="443"
+        x="-864"
+        y="41"
         width="169"
         height="25"/>
   </children>
@@ -491,8 +491,8 @@
       content="Not part of Simpl-Open"
       borderType="1">
     <bounds
-        x="-540"
-        y="479"
+        x="-864"
+        y="77"
         width="169"
         height="25"/>
   </children>

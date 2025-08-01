@@ -972,8 +972,8 @@
                 href="Artifact_id-f51a999308f14fc598b602390a0b8fac.xml#id-f51a999308f14fc598b602390a0b8fac"/>
           </children>
           <archimateElement
-              xsi:type="archimate:ApplicationInterface"
-              href="ApplicationInterface_id-fa35402d4c104bf2b8636a25645cea64.xml#id-fa35402d4c104bf2b8636a25645cea64"/>
+              xsi:type="archimate:ApplicationComponent"
+              href="ApplicationComponent_id-2231517b243042d888b112c1327b5bdc.xml#id-2231517b243042d888b112c1327b5bdc"/>
         </children>
         <archimateElement
             xsi:type="archimate:Node"
@@ -2623,8 +2623,8 @@
                 href="Artifact_id-f51a999308f14fc598b602390a0b8fac.xml#id-f51a999308f14fc598b602390a0b8fac"/>
           </children>
           <archimateElement
-              xsi:type="archimate:ApplicationInterface"
-              href="ApplicationInterface_id-fa35402d4c104bf2b8636a25645cea64.xml#id-fa35402d4c104bf2b8636a25645cea64"/>
+              xsi:type="archimate:ApplicationComponent"
+              href="ApplicationComponent_id-2231517b243042d888b112c1327b5bdc.xml#id-2231517b243042d888b112c1327b5bdc"/>
         </children>
         <archimateElement
             xsi:type="archimate:Node"
@@ -4856,8 +4856,8 @@
                 href="Artifact_id-f51a999308f14fc598b602390a0b8fac.xml#id-f51a999308f14fc598b602390a0b8fac"/>
           </children>
           <archimateElement
-              xsi:type="archimate:ApplicationInterface"
-              href="ApplicationInterface_id-fa35402d4c104bf2b8636a25645cea64.xml#id-fa35402d4c104bf2b8636a25645cea64"/>
+              xsi:type="archimate:ApplicationComponent"
+              href="ApplicationComponent_id-2231517b243042d888b112c1327b5bdc.xml#id-2231517b243042d888b112c1327b5bdc"/>
         </children>
         <archimateElement
             xsi:type="archimate:Node"

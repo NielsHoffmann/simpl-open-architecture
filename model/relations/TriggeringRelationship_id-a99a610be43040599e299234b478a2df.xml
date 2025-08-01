@@ -4,8 +4,8 @@
     name="Add-Remove Script/Configuration/Decommission"
     id="id-a99a610be43040599e299234b478a2df">
   <source
-      xsi:type="archimate:ApplicationInterface"
-      href="ApplicationInterface_id-bda0942ff380456f9c3052ea94b9cb9f.xml#id-bda0942ff380456f9c3052ea94b9cb9f"/>
+      xsi:type="archimate:ApplicationComponent"
+      href="ApplicationComponent_id-107737780c4c4034bf7238d6cb243f51.xml#id-107737780c4c4034bf7238d6cb243f51"/>
   <target
       xsi:type="archimate:ApplicationInterface"
       href="ApplicationInterface_id-a6d14fa40e814de19028d53defa4edce.xml#id-a6d14fa40e814de19028d53defa4edce"/>
