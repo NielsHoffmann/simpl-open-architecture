@@ -357,6 +357,15 @@
               xsi:type="archimate:AssociationRelationship"
               href="AssociationRelationship_id-2c27c13a90e5497da9d70ac739b2f3d9.xml#id-2c27c13a90e5497da9d70ac739b2f3d9"/>
         </sourceConnections>
+        <sourceConnections
+            xsi:type="archimate:DiagramModelArchimateConnection"
+            id="id-cb8b875ea0b7463fa413b64890d0389b"
+            source="id-177293e074494638a053d8a8eec2002b"
+            target="id-e3b4985c473c49b2bec984ccddbd1eae">
+          <archimateRelationship
+              xsi:type="archimate:FlowRelationship"
+              href="FlowRelationship_id-86d58ba69e1440b988b8cacc953f5b4e.xml#id-86d58ba69e1440b988b8cacc953f5b4e"/>
+        </sourceConnections>
         <bounds
             x="108"
             y="672"
@@ -879,15 +888,6 @@
       xsi:type="archimate:DiagramModelArchimateObject"
       id="id-2855b945b78744b9b5071a039483aace"
       targetConnections="id-fce285ff31cb44edb6cfb282a9f8429f">
-    <sourceConnections
-        xsi:type="archimate:DiagramModelArchimateConnection"
-        id="id-cb8b875ea0b7463fa413b64890d0389b"
-        source="id-2855b945b78744b9b5071a039483aace"
-        target="id-e3b4985c473c49b2bec984ccddbd1eae">
-      <archimateRelationship
-          xsi:type="archimate:FlowRelationship"
-          href="FlowRelationship_id-86d58ba69e1440b988b8cacc953f5b4e.xml#id-86d58ba69e1440b988b8cacc953f5b4e"/>
-    </sourceConnections>
     <bounds
         x="-181"
         y="804"
