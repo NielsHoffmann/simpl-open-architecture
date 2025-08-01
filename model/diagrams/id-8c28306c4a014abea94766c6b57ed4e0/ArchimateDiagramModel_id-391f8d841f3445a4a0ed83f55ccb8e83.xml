@@ -1,7 +1,7 @@
 <archimate:ArchimateDiagramModel
     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
     xmlns:archimate="http://www.archimatetool.com/archimate"
-    name="ACV Dynamic - BP 05B - Publish and consume resources"
+    name="ACV Dynamic - BP 05B - Manage resources"
     id="id-391f8d841f3445a4a0ed83f55ccb8e83">
   <children
       xsi:type="archimate:DiagramModelArchimateObject"
