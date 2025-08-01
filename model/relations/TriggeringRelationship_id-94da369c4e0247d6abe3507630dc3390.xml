@@ -1,0 +1,12 @@
+<archimate:TriggeringRelationship
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Revoke SD"
+    id="id-94da369c4e0247d6abe3507630dc3390">
+  <source
+      xsi:type="archimate:ApplicationProcess"
+      href="ApplicationProcess_id-f53231ee107147af9d282916bbaf63cf.xml#id-f53231ee107147af9d282916bbaf63cf"/>
+  <target
+      xsi:type="archimate:ApplicationProcess"
+      href="ApplicationProcess_id-ba867d0103af4f83b6f6b3d28300ddb9.xml#id-ba867d0103af4f83b6f6b3d28300ddb9"/>
+</archimate:TriggeringRelationship>
