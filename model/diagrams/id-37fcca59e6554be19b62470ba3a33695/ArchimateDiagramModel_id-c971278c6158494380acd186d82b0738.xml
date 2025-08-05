@@ -2,8 +2,7 @@
     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
     xmlns:archimate="http://www.archimatetool.com/archimate"
     name="ACV/TCV - Domain 3 - Management/Operation of Data Space"
-    id="id-c971278c6158494380acd186d82b0738"
-    viewpoint="application_usage">
+    id="id-c971278c6158494380acd186d82b0738">
   <children
       xsi:type="archimate:DiagramModelArchimateObject"
       id="id-d7f67804ed324b34997a2c7165f1091a">
@@ -71,14 +70,19 @@
           id="id-23b41a79f7af4c3589ed552d92398b45"
           source="id-b12274b467934d2eb202e262349b4a02"
           target="id-8a3ec070932c4d8a92d06fa414607db0">
+        <bendpoints
+            startX="-42"
+            startY="-96"
+            endX="84"
+            endY="57"/>
         <archimateRelationship
             xsi:type="archimate:TriggeringRelationship"
             href="TriggeringRelationship_id-c3655adfeb894e869554678b94b672f3.xml#id-c3655adfeb894e869554678b94b672f3"/>
       </sourceConnections>
       <bounds
-          x="372"
+          x="348"
           y="36"
-          width="229"
+          width="253"
           height="97"/>
       <children
           xsi:type="archimate:DiagramModelArchimateObject"
@@ -86,7 +90,7 @@
         <bounds
             x="12"
             y="48"
-            width="96"
+            width="109"
             height="25"/>
         <archimateElement
             xsi:type="archimate:SystemSoftware"
@@ -96,9 +100,9 @@
           xsi:type="archimate:DiagramModelArchimateObject"
           id="id-af9e826958e9481eb6df4c41ddc225b1">
         <bounds
-            x="120"
+            x="132"
             y="48"
-            width="97"
+            width="109"
             height="25"/>
         <archimateElement
             xsi:type="archimate:SystemSoftware"

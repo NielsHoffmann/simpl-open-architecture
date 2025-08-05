@@ -68,7 +68,7 @@
         x="-525"
         y="744"
         width="144"
-        height="61"/>
+        height="73"/>
     <archimateElement
         xsi:type="archimate:BusinessProcess"
         href="BusinessProcess_id-9211405933bd47b594cee680122e9898.xml#id-9211405933bd47b594cee680122e9898"/>
@@ -557,7 +557,7 @@
         x="-525"
         y="207"
         width="144"
-        height="61"/>
+        height="70"/>
     <archimateElement
         xsi:type="archimate:BusinessProcess"
         href="BusinessProcess_id-9211405933bd47b594cee680122e9898.xml#id-9211405933bd47b594cee680122e9898"/>
