@@ -4,8 +4,8 @@
     name="manages onboarding requests"
     id="id-8bf28dc9007f4ebe906fbeeeae0d4add">
   <source
-      xsi:type="archimate:BusinessActor"
-      href="BusinessActor_id-54220d1d10e540c7b4b1b005eca23bf6.xml#id-54220d1d10e540c7b4b1b005eca23bf6"/>
+      xsi:type="archimate:BusinessRole"
+      href="BusinessRole_id-90c2cbb0d4fa40e0852ee33dd3fc57d2.xml#id-90c2cbb0d4fa40e0852ee33dd3fc57d2"/>
   <target
       xsi:type="archimate:ApplicationInterface"
       href="ApplicationInterface_id-f8d60586b23f4040be0b51731d38e93a.xml#id-f8d60586b23f4040be0b51731d38e93a"/>

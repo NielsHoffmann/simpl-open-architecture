@@ -4,8 +4,8 @@
     name="applies to join the data space"
     id="id-1b5541a0200e433496256c4d94e19091">
   <source
-      xsi:type="archimate:BusinessActor"
-      href="BusinessActor_id-58148e9b9ba842c99d25bc110d4dafc7.xml#id-58148e9b9ba842c99d25bc110d4dafc7"/>
+      xsi:type="archimate:BusinessRole"
+      href="BusinessRole_id-f34df18361414467b9b1f7588ffe1c59.xml#id-f34df18361414467b9b1f7588ffe1c59"/>
   <target
       xsi:type="archimate:ApplicationInterface"
       href="ApplicationInterface_id-f8d60586b23f4040be0b51731d38e93a.xml#id-f8d60586b23f4040be0b51731d38e93a"/>

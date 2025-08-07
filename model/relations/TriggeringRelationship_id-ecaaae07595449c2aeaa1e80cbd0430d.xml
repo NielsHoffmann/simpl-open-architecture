@@ -4,8 +4,8 @@
     name="manages participant credentials"
     id="id-ecaaae07595449c2aeaa1e80cbd0430d">
   <source
-      xsi:type="archimate:BusinessActor"
-      href="BusinessActor_id-63a1c69163af4c6f8b2b769b2896a7d7.xml#id-63a1c69163af4c6f8b2b769b2896a7d7"/>
+      xsi:type="archimate:BusinessRole"
+      href="BusinessRole_id-bbc1bd748a2243d090e1e77a1ab12c2a.xml#id-bbc1bd748a2243d090e1e77a1ab12c2a"/>
   <target
       xsi:type="archimate:ApplicationInterface"
       href="ApplicationInterface_id-7e7b6b63712a41658fc65a38f530798b.xml#id-7e7b6b63712a41658fc65a38f530798b"/>

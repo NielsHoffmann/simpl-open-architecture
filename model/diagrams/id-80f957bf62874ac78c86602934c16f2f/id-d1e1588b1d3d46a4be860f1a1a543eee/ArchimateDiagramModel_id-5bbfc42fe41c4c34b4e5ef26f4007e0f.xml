@@ -883,8 +883,8 @@
         width="120"
         height="55"/>
     <archimateElement
-        xsi:type="archimate:BusinessActor"
-        href="BusinessActor_id-54220d1d10e540c7b4b1b005eca23bf6.xml#id-54220d1d10e540c7b4b1b005eca23bf6"/>
+        xsi:type="archimate:BusinessRole"
+        href="BusinessRole_id-90c2cbb0d4fa40e0852ee33dd3fc57d2.xml#id-90c2cbb0d4fa40e0852ee33dd3fc57d2"/>
   </children>
   <children
       xsi:type="archimate:DiagramModelArchimateObject"
@@ -1370,8 +1370,8 @@
         width="120"
         height="55"/>
     <archimateElement
-        xsi:type="archimate:BusinessActor"
-        href="BusinessActor_id-58148e9b9ba842c99d25bc110d4dafc7.xml#id-58148e9b9ba842c99d25bc110d4dafc7"/>
+        xsi:type="archimate:BusinessRole"
+        href="BusinessRole_id-f34df18361414467b9b1f7588ffe1c59.xml#id-f34df18361414467b9b1f7588ffe1c59"/>
   </children>
   <children
       xsi:type="archimate:DiagramModelArchimateObject"
@@ -1419,7 +1419,7 @@
         width="120"
         height="55"/>
     <archimateElement
-        xsi:type="archimate:BusinessActor"
-        href="BusinessActor_id-63a1c69163af4c6f8b2b769b2896a7d7.xml#id-63a1c69163af4c6f8b2b769b2896a7d7"/>
+        xsi:type="archimate:BusinessRole"
+        href="BusinessRole_id-bbc1bd748a2243d090e1e77a1ab12c2a.xml#id-bbc1bd748a2243d090e1e77a1ab12c2a"/>
   </children>
 </archimate:ArchimateDiagramModel>

@@ -3,8 +3,8 @@
     xmlns:archimate="http://www.archimatetool.com/archimate"
     id="id-fa52163110ba4e03abaa2bb7ebea9831">
   <source
-      xsi:type="archimate:BusinessActor"
-      href="BusinessActor_id-63a1c69163af4c6f8b2b769b2896a7d7.xml#id-63a1c69163af4c6f8b2b769b2896a7d7"/>
+      xsi:type="archimate:BusinessRole"
+      href="BusinessRole_id-bbc1bd748a2243d090e1e77a1ab12c2a.xml#id-bbc1bd748a2243d090e1e77a1ab12c2a"/>
   <target
       xsi:type="archimate:ApplicationProcess"
       href="ApplicationProcess_id-a1c6e1fd268842ccb77a1f6b08bc99c4.xml#id-a1c6e1fd268842ccb77a1f6b08bc99c4"/>
