@@ -1,0 +1,12 @@
+<archimate:AccessRelationship
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="stores"
+    id="id-052175d125a94545953caba86908f741">
+  <source
+      xsi:type="archimate:ApplicationFunction"
+      href="ApplicationFunction_id-0dcdf1d6e8b84edcaf7c0d8beb009bf6.xml#id-0dcdf1d6e8b84edcaf7c0d8beb009bf6"/>
+  <target
+      xsi:type="archimate:DataObject"
+      href="DataObject_id-58d216f05a6546f797fda237b14f9cd2.xml#id-58d216f05a6546f797fda237b14f9cd2"/>
+</archimate:AccessRelationship>
