@@ -17,7 +17,7 @@ The Archi model is versioned in this repository.
 
 ![](./img/toggle_branches.png)
 
-5. Make sure to be on the "master" branch (not the main !) or switch to it:
+5. Make sure to be on the **master** branch (not the main !) or switch to it:
 
 ![](./img/master_branch.png)
 
