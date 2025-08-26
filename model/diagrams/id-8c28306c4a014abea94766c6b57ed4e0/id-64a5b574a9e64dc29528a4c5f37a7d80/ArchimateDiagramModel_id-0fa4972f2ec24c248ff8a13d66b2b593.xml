@@ -405,7 +405,7 @@
   <children
       xsi:type="archimate:DiagramModelArchimateObject"
       id="id-2ddd7da3ba1942a1b4dae53ea0fbbb6a"
-      targetConnections="id-d467d6886c6a413bb3985c23751054b3 id-b46647224c2a4167890b781fbdad813d id-547c11d1110d401bbfb8e8adba445fa1 id-7fe1f991b6d54151b019d1f1c30c19c0 id-f4546b453f6240d3b5f22be0b73478da">
+      targetConnections="id-d467d6886c6a413bb3985c23751054b3 id-b46647224c2a4167890b781fbdad813d id-547c11d1110d401bbfb8e8adba445fa1 id-7fe1f991b6d54151b019d1f1c30c19c0 id-def2a923de5a4c919a8ae46d27df1763">
     <sourceConnections
         xsi:type="archimate:DiagramModelArchimateConnection"
         id="id-093c6820ee2742958623925556e2eb39"
@@ -468,7 +468,7 @@
     <children
         xsi:type="archimate:DiagramModelArchimateObject"
         id="id-ef4a06af23d8400b87a11f98df485586"
-        targetConnections="id-71fa02e313914b3dbf4e70d1073b97bf id-ed9b15e31ce043839f099eb036c273de">
+        targetConnections="id-71fa02e313914b3dbf4e70d1073b97bf">
       <sourceConnections
           xsi:type="archimate:DiagramModelArchimateConnection"
           id="id-b44d7ab4ff324a78af0ba3e3dcb4fe6a"
@@ -828,7 +828,7 @@
     <children
         xsi:type="archimate:DiagramModelArchimateObject"
         id="id-535bd4771f244e769a128d150339495b"
-        targetConnections="id-093c6820ee2742958623925556e2eb39 id-d4d106f3b6e1402994f448b2d9f8da39">
+        targetConnections="id-093c6820ee2742958623925556e2eb39">
       <sourceConnections
           xsi:type="archimate:DiagramModelArchimateConnection"
           id="id-47b4bb82fd3447f8a82becd60728d920"
@@ -1169,6 +1169,7 @@
         <sourceConnections
             xsi:type="archimate:DiagramModelArchimateConnection"
             id="id-def951843c9e41cd846158412cac3218"
+            targetConnections="id-54ca72fcbf3d4cc9bc44bd2e873476cc"
             source="id-71ba5111884746d4893bde8f1b61a3bf"
             target="id-4eb114615b60465e924459184dba854e">
           <archimateRelationship
@@ -1297,7 +1298,7 @@
     <children
         xsi:type="archimate:DiagramModelArchimateObject"
         id="id-68b77005b1e241149e87a520ab75b64f"
-        targetConnections="id-dceb2c13748a4592b20ac9fd47a27c38 id-def2a923de5a4c919a8ae46d27df1763"
+        targetConnections="id-dceb2c13748a4592b20ac9fd47a27c38"
         textAlignment="1">
       <sourceConnections
           xsi:type="archimate:DiagramModelArchimateConnection"
@@ -1482,7 +1483,7 @@
     <bounds
         x="33"
         y="344"
-        width="120"
+        width="184"
         height="55"/>
     <archimateElement
         xsi:type="archimate:ApplicationComponent"
@@ -1642,7 +1643,8 @@
   </children>
   <children
       xsi:type="archimate:DiagramModelArchimateObject"
-      id="id-3e95b11a15c040ecbf6663c01ae917c6">
+      id="id-3e95b11a15c040ecbf6663c01ae917c6"
+      targetConnections="id-ed9b15e31ce043839f099eb036c273de id-f4546b453f6240d3b5f22be0b73478da">
     <sourceConnections
         xsi:type="archimate:DiagramModelArchimateConnection"
         id="id-d467d6886c6a413bb3985c23751054b3"
@@ -1654,8 +1656,8 @@
     </sourceConnections>
     <bounds
         x="33"
-        y="416"
-        width="120"
+        y="516"
+        width="184"
         height="55"/>
     <archimateElement
         xsi:type="archimate:ApplicationComponent"
@@ -1675,8 +1677,8 @@
     </sourceConnections>
     <bounds
         x="33"
-        y="488"
-        width="120"
+        y="420"
+        width="184"
         height="55"/>
     <archimateElement
         xsi:type="archimate:ApplicationComponent"
@@ -1685,7 +1687,7 @@
   <children
       xsi:type="archimate:DiagramModelArchimateObject"
       id="id-4eb114615b60465e924459184dba854e"
-      targetConnections="id-def951843c9e41cd846158412cac3218">
+      targetConnections="id-def951843c9e41cd846158412cac3218 id-ef6659f1d5094bff960a2fd998114d4e">
     <bounds
         x="33"
         y="1476"
@@ -1825,7 +1827,7 @@
         xsi:type="archimate:DiagramModelArchimateConnection"
         id="id-def2a923de5a4c919a8ae46d27df1763"
         source="id-38d7273d3beb430f8b24b140c949e8c2"
-        target="id-68b77005b1e241149e87a520ab75b64f">
+        target="id-2ddd7da3ba1942a1b4dae53ea0fbbb6a">
       <archimateRelationship
           xsi:type="archimate:AssociationRelationship"
           href="AssociationRelationship_id-227887068da74641b3a44bb628a56e2f.xml#id-227887068da74641b3a44bb628a56e2f"/>
@@ -1847,34 +1849,21 @@
         xsi:type="archimate:DiagramModelArchimateConnection"
         id="id-ed9b15e31ce043839f099eb036c273de"
         source="id-57b1a45897fd4fbd8ba785baa38fc36e"
-        target="id-ef4a06af23d8400b87a11f98df485586">
+        target="id-3e95b11a15c040ecbf6663c01ae917c6">
+      <bendpoints
+          startX="-5"
+          startY="-72"
+          endX="-29"
+          endY="69"/>
       <archimateRelationship
           xsi:type="archimate:AssociationRelationship"
           href="AssociationRelationship_id-20159491348a41d7a84b5533fe70997b.xml#id-20159491348a41d7a84b5533fe70997b"/>
     </sourceConnections>
-    <sourceConnections
-        xsi:type="archimate:DiagramModelArchimateConnection"
-        id="id-d4d106f3b6e1402994f448b2d9f8da39"
-        source="id-57b1a45897fd4fbd8ba785baa38fc36e"
-        target="id-535bd4771f244e769a128d150339495b">
-      <bendpoints
-          startY="420"
-          endX="-461"
-          endY="-176"/>
-      <bendpoints
-          startX="168"
-          startY="420"
-          endX="-293"
-          endY="-176"/>
-      <archimateRelationship
-          xsi:type="archimate:AssociationRelationship"
-          href="AssociationRelationship_id-930a9fd2fe054b85b804638c551bd7f8.xml#id-930a9fd2fe054b85b804638c551bd7f8"/>
-    </sourceConnections>
     <bounds
         x="33"
-        y="696"
-        width="169"
-        height="49"/>
+        y="648"
+        width="136"
+        height="73"/>
     <archimateElement
         xsi:type="archimate:BusinessProcess"
         href="BusinessProcess_id-3fa36fcf28254d4c8289a666b7725b98.xml#id-3fa36fcf28254d4c8289a666b7725b98"/>
@@ -1883,9 +1872,18 @@
       xsi:type="archimate:DiagramModelArchimateObject"
       id="id-4195cf805c9d4592b297892e49ca9977"
       textPosition="1">
+    <sourceConnections
+        xsi:type="archimate:DiagramModelArchimateConnection"
+        id="id-ef6659f1d5094bff960a2fd998114d4e"
+        source="id-4195cf805c9d4592b297892e49ca9977"
+        target="id-4eb114615b60465e924459184dba854e">
+      <archimateRelationship
+          xsi:type="archimate:AssociationRelationship"
+          href="AssociationRelationship_id-e17d91b1b6bf4037bf8350880f3bed93.xml#id-e17d91b1b6bf4037bf8350880f3bed93"/>
+    </sourceConnections>
     <bounds
         x="33"
-        y="1620"
+        y="1584"
         width="169"
         height="49"/>
     <archimateElement
@@ -1899,18 +1897,38 @@
         xsi:type="archimate:DiagramModelArchimateConnection"
         id="id-f4546b453f6240d3b5f22be0b73478da"
         source="id-729ec7c29c9243cfa71429efa01420a8"
-        target="id-2ddd7da3ba1942a1b4dae53ea0fbbb6a">
+        target="id-3e95b11a15c040ecbf6663c01ae917c6">
+      <bendpoints
+          startX="43"
+          startY="-132"
+          endX="67"
+          endY="129"/>
       <archimateRelationship
           xsi:type="archimate:AssociationRelationship"
           href="AssociationRelationship_id-263e3410c06d4e22aa53a5062842f566.xml#id-263e3410c06d4e22aa53a5062842f566"/>
     </sourceConnections>
     <bounds
-        x="33"
-        y="1200"
-        width="169"
-        height="61"/>
+        x="81"
+        y="756"
+        width="136"
+        height="73"/>
     <archimateElement
         xsi:type="archimate:BusinessProcess"
         href="BusinessProcess_id-3cd1439634f64970906df6a1336a0cd2.xml#id-3cd1439634f64970906df6a1336a0cd2"/>
+  </children>
+  <children
+      xsi:type="archimate:DiagramModelNote"
+      id="id-c7a27fbac47841e3a51fff616dad8cb6"
+      textAlignment="1"
+      content="Currently auth information provided by mail. Will change in the future.&#xA;">
+    <sourceConnections
+        id="id-54ca72fcbf3d4cc9bc44bd2e873476cc"
+        source="id-c7a27fbac47841e3a51fff616dad8cb6"
+        target="id-def951843c9e41cd846158412cac3218"/>
+    <bounds
+        x="32"
+        y="1344"
+        width="185"
+        height="61"/>
   </children>
 </archimate:ArchimateDiagramModel>
