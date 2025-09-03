@@ -63,7 +63,7 @@
     <children
         xsi:type="archimate:DiagramModelArchimateObject"
         id="id-bc375202e826401b9fb5bd3de2b6a49a"
-        targetConnections="id-1dbf288a382843828302f3ec66bcb0aa id-26b116272df645379f5e10b5aa075db8 id-284bde847122468187ed58aa404db145">
+        targetConnections="id-1dbf288a382843828302f3ec66bcb0aa id-26b116272df645379f5e10b5aa075db8 id-284bde847122468187ed58aa404db145 id-833f5103692b4b2ab477a70a16781c0f id-4dbdd583cc8143219676e6b8ab6ee133">
       <bounds
           x="72"
           y="468"
@@ -552,6 +552,15 @@
         xsi:type="archimate:DiagramModelArchimateObject"
         id="id-4e7ac43195964a0cadc381f520a8067b"
         targetConnections="id-7c34ea4a11a14fd19320b5bf5d855408 id-c846285042f1419ea7bbd15cf520285c">
+      <sourceConnections
+          xsi:type="archimate:DiagramModelArchimateConnection"
+          id="id-833f5103692b4b2ab477a70a16781c0f"
+          source="id-4e7ac43195964a0cadc381f520a8067b"
+          target="id-bc375202e826401b9fb5bd3de2b6a49a">
+        <archimateRelationship
+            xsi:type="archimate:ServingRelationship"
+            href="ServingRelationship_id-6e350005e8e74adc81887b89e7c8a079.xml#id-6e350005e8e74adc81887b89e7c8a079"/>
+      </sourceConnections>
       <bounds
           x="1260"
           y="228"
@@ -1190,6 +1199,20 @@
         <archimateRelationship
             xsi:type="archimate:TriggeringRelationship"
             href="TriggeringRelationship_id-bac75ddb21bc4a33a123606a722bb1de.xml#id-bac75ddb21bc4a33a123606a722bb1de"/>
+      </sourceConnections>
+      <sourceConnections
+          xsi:type="archimate:DiagramModelArchimateConnection"
+          id="id-4dbdd583cc8143219676e6b8ab6ee133"
+          source="id-c068ebcb18464aed9d62203e841c8a63"
+          target="id-bc375202e826401b9fb5bd3de2b6a49a">
+        <bendpoints
+            startX="797"
+            startY="15"
+            endX="-81"
+            endY="-561"/>
+        <archimateRelationship
+            xsi:type="archimate:ServingRelationship"
+            href="ServingRelationship_id-c88b61d4710c4e84843362df4b0d8955.xml#id-c88b61d4710c4e84843362df4b0d8955"/>
       </sourceConnections>
       <bounds
           x="778"
