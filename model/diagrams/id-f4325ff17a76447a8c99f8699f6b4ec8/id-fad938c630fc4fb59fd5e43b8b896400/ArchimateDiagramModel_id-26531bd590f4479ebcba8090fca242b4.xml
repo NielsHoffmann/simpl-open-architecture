@@ -1,7 +1,7 @@
 <archimate:ArchimateDiagramModel
     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
     xmlns:archimate="http://www.archimatetool.com/archimate"
-    name="PCBP08HLv2"
+    name="BP 08 - High level view - Consumers select and use an Infrastructure Catalogue Resource from the Infrastructure Provider"
     id="id-26531bd590f4479ebcba8090fca242b4">
   <children
       xsi:type="archimate:DiagramModelArchimateObject"

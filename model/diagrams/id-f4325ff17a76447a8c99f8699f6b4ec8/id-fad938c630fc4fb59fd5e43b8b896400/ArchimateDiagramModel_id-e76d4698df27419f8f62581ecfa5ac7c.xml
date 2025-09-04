@@ -481,9 +481,9 @@
     </sourceConnections>
     <bounds
         x="618"
-        y="489"
+        y="480"
         width="181"
-        height="90"/>
+        height="99"/>
     <archimateElement
         xsi:type="archimate:BusinessProcess"
         href="BusinessProcess_id-6e2c298d32a34a3085515f856a4c986d.xml#id-6e2c298d32a34a3085515f856a4c986d"/>
