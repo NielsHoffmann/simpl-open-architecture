@@ -73,8 +73,8 @@
           width="241"
           height="133"/>
       <archimateElement
-          xsi:type="archimate:ApplicationComponent"
-          href="ApplicationComponent_id-873e7ff04739467a9a8cb06b06f3814c.xml#id-873e7ff04739467a9a8cb06b06f3814c"/>
+          xsi:type="archimate:ApplicationService"
+          href="ApplicationService_id-82a0eecb216449f59fc4abe88a179b60.xml#id-82a0eecb216449f59fc4abe88a179b60"/>
     </children>
     <children
         xsi:type="archimate:DiagramModelArchimateObject"

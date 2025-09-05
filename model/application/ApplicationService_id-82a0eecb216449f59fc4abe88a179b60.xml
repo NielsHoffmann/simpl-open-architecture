@@ -1,0 +1,4 @@
+<archimate:ApplicationService
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Orchestration Run Worker [multiple instances, spawned for each workflow run]"
+    id="id-82a0eecb216449f59fc4abe88a179b60"/>
