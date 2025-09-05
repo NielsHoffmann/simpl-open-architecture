@@ -369,7 +369,7 @@
         x="-1896"
         y="-24"
         width="1524"
-        height="780"/>
+        height="924"/>
     <children
         xsi:type="archimate:DiagramModelArchimateObject"
         id="id-370b6634386844efb305671ba583c06f"
@@ -443,6 +443,20 @@
         <archimateRelationship
             xsi:type="archimate:TriggeringRelationship"
             href="TriggeringRelationship_id-e0ae80bf0efa4e57b5d60d65159672a5.xml#id-e0ae80bf0efa4e57b5d60d65159672a5"/>
+      </sourceConnections>
+      <sourceConnections
+          xsi:type="archimate:DiagramModelArchimateConnection"
+          id="id-9be59d7190f74a4497050908f834cc21"
+          source="id-370b6634386844efb305671ba583c06f"
+          target="id-992f03e4e99745f6a04f96ce3b8f0b75">
+        <bendpoints
+            startX="-148"
+            startY="331"
+            endX="-6"
+            endY="-324"/>
+        <archimateRelationship
+            xsi:type="archimate:TriggeringRelationship"
+            href="TriggeringRelationship_id-9862173011054748918a7ae5e130bf1b.xml#id-9862173011054748918a7ae5e130bf1b"/>
       </sourceConnections>
       <bounds
           x="154"
@@ -897,6 +911,31 @@
       <archimateElement
           xsi:type="archimate:ApplicationService"
           href="ApplicationService_id-48539a34be1a4feeb00b0673516af8d1.xml#id-48539a34be1a4feeb00b0673516af8d1"/>
+    </children>
+    <children
+        xsi:type="archimate:DiagramModelArchimateObject"
+        id="id-992f03e4e99745f6a04f96ce3b8f0b75"
+        targetConnections="id-9be59d7190f74a4497050908f834cc21">
+      <bounds
+          x="72"
+          y="696"
+          width="229"
+          height="121"/>
+      <children
+          xsi:type="archimate:DiagramModelReference"
+          id="id-81a64f286462459e91acc32cd82da25b">
+        <bounds
+            x="48"
+            y="48"
+            width="120"
+            height="55"/>
+        <referencedModel
+            xsi:type="archimate:ArchimateDiagramModel"
+            href="ArchimateDiagramModel_id-e6113fb4fc4b41d9be2d3cbf2e1d65c5.xml#id-e6113fb4fc4b41d9be2d3cbf2e1d65c5"/>
+      </children>
+      <archimateElement
+          xsi:type="archimate:ApplicationService"
+          href="ApplicationService_id-0d4ff5e42af44636a15fdc33412d28c7.xml#id-0d4ff5e42af44636a15fdc33412d28c7"/>
     </children>
     <archimateElement
         xsi:type="archimate:Grouping"
