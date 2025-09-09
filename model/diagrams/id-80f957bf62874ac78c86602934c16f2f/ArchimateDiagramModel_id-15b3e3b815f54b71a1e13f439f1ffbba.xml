@@ -670,7 +670,7 @@
           target="id-aa57864107ac4bf589c87656a9067fdc">
         <features
             name="labelExpression"
-            value="Tier 2 credentials verification"/>
+            value="Tier 2 credentials verification and renewal"/>
         <bendpoints
             startX="-162"
             startY="36"
