@@ -2,7 +2,8 @@
     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
     xmlns:archimate="http://www.archimatetool.com/archimate"
     name="Signer service"
-    id="id-4a19962c43c645029100a268a067baee">
+    id="id-4a19962c43c645029100a268a067baee"
+    viewpoint="application_usage">
   <children
       xsi:type="archimate:DiagramModelArchimateObject"
       id="id-fb3f9a3ef220446583d1b4aca9663e96"
@@ -346,7 +347,7 @@
       xsi:type="archimate:DiagramModelNote"
       id="id-6a95517e26fb4cc29dfb6806178828c0"
       textAlignment="1"
-      fillColor="#cccccc"
+      fillColor="#ffd478"
       content="Not part of Simpl-Open"
       borderType="1">
     <bounds

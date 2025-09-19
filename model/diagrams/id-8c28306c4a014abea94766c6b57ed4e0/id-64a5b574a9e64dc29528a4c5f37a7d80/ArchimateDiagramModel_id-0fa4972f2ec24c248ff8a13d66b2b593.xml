@@ -16,7 +16,7 @@
         xsi:type="archimate:DiagramModelArchimateObject"
         id="id-d166003b6ed04692baa114d1e7b759cc"
         targetConnections="id-1731695e5fab478ca19ad97b58b85127 id-7ef4a6ee1bdb487186e117ec6bf14c38"
-        fillColor="#c0c0c0">
+        fillColor="#ffd478">
       <bounds
           x="12"
           y="36"
@@ -1529,7 +1529,7 @@
         xsi:type="archimate:DiagramModelArchimateObject"
         id="id-5c89414f5619462586d430bb11d5d530"
         targetConnections="id-2b5e861486004890893397b5a65154f5 id-337e2c888e224d9ca821d69d337bb9a5 id-fd9c7ca6cda34c75b0168fd47bdb7256 id-84fd5b709c7e47e29b1c4fd42fcf91ee"
-        fillColor="#c0c0c0">
+        fillColor="#ffd478">
       <sourceConnections
           xsi:type="archimate:DiagramModelArchimateConnection"
           id="id-744efeaf61a44fd4a00739df92379092"
@@ -1566,7 +1566,7 @@
         xsi:type="archimate:DiagramModelArchimateObject"
         id="id-586d2b9e9f524ac18d4abdd90d184f82"
         targetConnections="id-e373240bf2284964a96bb7261a62ba56 id-381f9d786bf34481967a3aa29360cc98 id-b36ae12112324ac99f06b047b11778ae id-7607216faedb4ca6860297f0802be09f"
-        fillColor="#c0c0c0">
+        fillColor="#ffd478">
       <sourceConnections
           xsi:type="archimate:DiagramModelArchimateConnection"
           id="id-6656621b64374f69a3b55fdb4a8da752"
@@ -1613,7 +1613,7 @@
         xsi:type="archimate:DiagramModelArchimateObject"
         id="id-5750e0e67c3d4eeebc405a8dd8720b14"
         targetConnections="id-b509813087eb42fa9ffff8663bc08b7a id-3e8cae1632e34bfd8dd07c32fe9334df"
-        fillColor="#c0c0c0">
+        fillColor="#ffd478">
       <sourceConnections
           xsi:type="archimate:DiagramModelArchimateConnection"
           id="id-425e47b6fcd4424ba545b090f0cd968a"
@@ -1930,5 +1930,42 @@
         y="1344"
         width="185"
         height="61"/>
+  </children>
+  <children
+      xsi:type="archimate:DiagramModelNote"
+      id="id-cc2d380c300343c9b57a6dfbe198b0fd"
+      textAlignment="1"
+      content="Legend:">
+    <bounds
+        x="2256"
+        y="2016"
+        width="193"
+        height="103"/>
+  </children>
+  <children
+      xsi:type="archimate:DiagramModelNote"
+      id="id-3286e90d981743279baf3856bc2965cd"
+      textAlignment="1"
+      fillColor="#ff7d78"
+      content="Not part of current release"
+      borderType="1">
+    <bounds
+        x="2268"
+        y="2046"
+        width="169"
+        height="25"/>
+  </children>
+  <children
+      xsi:type="archimate:DiagramModelNote"
+      id="id-30a18d833244431e9fd7bca6b534a083"
+      textAlignment="1"
+      fillColor="#ffd478"
+      content="Not part of Simpl-Open"
+      borderType="1">
+    <bounds
+        x="2268"
+        y="2082"
+        width="169"
+        height="25"/>
   </children>
 </archimate:ArchimateDiagramModel>

@@ -2,7 +2,8 @@
     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
     xmlns:archimate="http://www.archimatetool.com/archimate"
     name="Contract service"
-    id="id-ae11f1e4740c40208df0eecb7c9fdc4f">
+    id="id-ae11f1e4740c40208df0eecb7c9fdc4f"
+    viewpoint="application_usage">
   <children
       xsi:type="archimate:DiagramModelArchimateObject"
       id="id-a082086efc1b44d5b340334749b2e220"
@@ -187,7 +188,7 @@
       <children
           xsi:type="archimate:DiagramModelArchimateObject"
           id="id-1278bb730092492190650f0c9db9f708"
-          targetConnections="id-f20bdcff49d242d0a94a9e2a2d1d3be2 id-146b7cd32c1c4b9a95e572205fe4e579">
+          targetConnections="id-f20bdcff49d242d0a94a9e2a2d1d3be2 id-146b7cd32c1c4b9a95e572205fe4e579 id-a47cb9be67da42cbaee7f5ef053a73eb">
         <sourceConnections
             xsi:type="archimate:DiagramModelArchimateConnection"
             id="id-bd6c129ad96040b7a3df49fe8cbba2bf"
@@ -392,6 +393,15 @@
           <archimateRelationship
               xsi:type="archimate:AccessRelationship"
               href="AccessRelationship_id-ba4ee51a901f4734bf6b372b5d20ad57.xml#id-ba4ee51a901f4734bf6b372b5d20ad57"/>
+        </sourceConnections>
+        <sourceConnections
+            xsi:type="archimate:DiagramModelArchimateConnection"
+            id="id-a47cb9be67da42cbaee7f5ef053a73eb"
+            source="id-22cb22825e964c30872805b4db2d5e4f"
+            target="id-1278bb730092492190650f0c9db9f708">
+          <archimateRelationship
+              xsi:type="archimate:AssociationRelationship"
+              href="AssociationRelationship_id-b8d4bb2e41424457b4910836961dd1c6.xml#id-b8d4bb2e41424457b4910836961dd1c6"/>
         </sourceConnections>
         <bounds
             x="24"
@@ -883,7 +893,7 @@
       xsi:type="archimate:DiagramModelNote"
       id="id-28d025fa659a423b8533015879806bdc"
       textAlignment="1"
-      fillColor="#cccccc"
+      fillColor="#ffd478"
       content="Not part of Simpl-Open"
       borderType="1">
     <bounds

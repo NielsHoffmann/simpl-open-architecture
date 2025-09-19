@@ -2,7 +2,8 @@
     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
     xmlns:archimate="http://www.archimatetool.com/archimate"
     name="Contract template datastore service"
-    id="id-edab51f3ada04933aa0c46fd3267452e">
+    id="id-edab51f3ada04933aa0c46fd3267452e"
+    viewpoint="application_usage">
   <children
       xsi:type="archimate:DiagramModelArchimateObject"
       id="id-71be1215bb474f77b94a7ca0e25a47f7"
@@ -314,7 +315,7 @@
       xsi:type="archimate:DiagramModelNote"
       id="id-a699a41b033447a78a8dc7d30a6827c9"
       textAlignment="1"
-      fillColor="#cccccc"
+      fillColor="#ffd478"
       content="Not part of Simpl-Open"
       borderType="1">
     <bounds

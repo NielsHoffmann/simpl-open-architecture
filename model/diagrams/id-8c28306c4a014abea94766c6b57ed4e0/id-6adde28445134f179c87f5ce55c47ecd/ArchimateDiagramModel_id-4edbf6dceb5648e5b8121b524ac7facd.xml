@@ -2,7 +2,8 @@
     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
     xmlns:archimate="http://www.archimatetool.com/archimate"
     name="Schema management service"
-    id="id-4edbf6dceb5648e5b8121b524ac7facd">
+    id="id-4edbf6dceb5648e5b8121b524ac7facd"
+    viewpoint="application_usage">
   <children
       xsi:type="archimate:DiagramModelArchimateObject"
       id="id-83d9177c83fe4705a3ea044a263bbf54"
@@ -562,7 +563,7 @@
       xsi:type="archimate:DiagramModelNote"
       id="id-d089066f497c47feae1781a56f83b0f8"
       textAlignment="1"
-      fillColor="#cccccc"
+      fillColor="#ffd478"
       content="Not part of Simpl-Open"
       borderType="1">
     <bounds

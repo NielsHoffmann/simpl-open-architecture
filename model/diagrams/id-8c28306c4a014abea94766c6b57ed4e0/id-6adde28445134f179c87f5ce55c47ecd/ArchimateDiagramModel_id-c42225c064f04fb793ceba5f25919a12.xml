@@ -2,7 +2,8 @@
     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
     xmlns:archimate="http://www.archimatetool.com/archimate"
     name="Vocabulary management service"
-    id="id-c42225c064f04fb793ceba5f25919a12">
+    id="id-c42225c064f04fb793ceba5f25919a12"
+    viewpoint="application_usage">
   <children
       xsi:type="archimate:DiagramModelArchimateObject"
       id="id-93bbac2dec0d407f8366867a71a591fa"
@@ -256,7 +257,7 @@
     <bounds
         x="780"
         y="270"
-        width="181"
+        width="193"
         height="103"/>
   </children>
   <children
@@ -264,25 +265,25 @@
       id="id-d82b25ace48b4df89a0e437e6cf7d387"
       textAlignment="1"
       fillColor="#ff7d78"
-      content="Not part of MVP"
+      content="Not part of current release"
       borderType="1">
     <bounds
         x="792"
         y="300"
-        width="157"
+        width="169"
         height="25"/>
   </children>
   <children
       xsi:type="archimate:DiagramModelNote"
       id="id-4306a0e7a1ee4e419568d11e005191c0"
       textAlignment="1"
-      fillColor="#cccccc"
+      fillColor="#ffd478"
       content="Not part of Simpl-Open"
       borderType="1">
     <bounds
         x="792"
         y="336"
-        width="157"
+        width="169"
         height="25"/>
   </children>
 </archimate:ArchimateDiagramModel>

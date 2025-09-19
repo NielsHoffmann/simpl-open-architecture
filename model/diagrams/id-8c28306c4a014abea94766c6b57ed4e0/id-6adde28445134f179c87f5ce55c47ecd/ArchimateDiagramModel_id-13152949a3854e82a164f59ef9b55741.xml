@@ -2,7 +2,8 @@
     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
     xmlns:archimate="http://www.archimatetool.com/archimate"
     name="Wallet service"
-    id="id-13152949a3854e82a164f59ef9b55741">
+    id="id-13152949a3854e82a164f59ef9b55741"
+    viewpoint="application_usage">
   <children
       xsi:type="archimate:DiagramModelArchimateObject"
       id="id-9a3869286126455d8f784e9c4c3cf9b9"
@@ -499,7 +500,7 @@
       xsi:type="archimate:DiagramModelNote"
       id="id-4e8f1e8a73dd4182bfc6e2ac80c06568"
       textAlignment="1"
-      fillColor="#cccccc"
+      fillColor="#ffd478"
       content="Not part of Simpl-Open"
       borderType="1">
     <bounds
