@@ -2,8 +2,7 @@
     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
     xmlns:archimate="http://www.archimatetool.com/archimate"
     name="Connector service"
-    id="id-65393141feea46379bbdd1b69b874a13"
-    viewpoint="application_usage">
+    id="id-65393141feea46379bbdd1b69b874a13">
   <children
       xsi:type="archimate:DiagramModelArchimateObject"
       id="id-1eafc66ef52844f690e0a2351af660cc"

@@ -2,8 +2,7 @@
     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
     xmlns:archimate="http://www.archimatetool.com/archimate"
     name="Signer service"
-    id="id-4a19962c43c645029100a268a067baee"
-    viewpoint="application_usage">
+    id="id-4a19962c43c645029100a268a067baee">
   <children
       xsi:type="archimate:DiagramModelArchimateObject"
       id="id-fb3f9a3ef220446583d1b4aca9663e96"
@@ -307,6 +306,18 @@
             y="36"
             width="144"
             height="60"/>
+        <children
+            xsi:type="archimate:DiagramModelArchimateObject"
+            id="id-248c591466fc4dd6a28baedc9bc4e25e">
+          <bounds
+              x="12"
+              y="24"
+              width="120"
+              height="31"/>
+          <archimateElement
+              xsi:type="archimate:SystemSoftware"
+              href="SystemSoftware_id-4cc0806e7ea5416a98c3ba27ba943caa.xml#id-4cc0806e7ea5416a98c3ba27ba943caa"/>
+        </children>
         <archimateElement
             xsi:type="archimate:ApplicationComponent"
             href="ApplicationComponent_id-dbdc5114036043eaa41fc1f63d591f00.xml#id-dbdc5114036043eaa41fc1f63d591f00"/>

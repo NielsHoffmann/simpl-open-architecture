@@ -2,8 +2,7 @@
     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
     xmlns:archimate="http://www.archimatetool.com/archimate"
     name="Identity attributes service"
-    id="id-bab3c53c09264eb680f8abf4c0689033"
-    viewpoint="application_usage">
+    id="id-bab3c53c09264eb680f8abf4c0689033">
   <children
       xsi:type="archimate:DiagramModelArchimateObject"
       id="id-3080cd94580c4c2cb4ed65a53689c03a"

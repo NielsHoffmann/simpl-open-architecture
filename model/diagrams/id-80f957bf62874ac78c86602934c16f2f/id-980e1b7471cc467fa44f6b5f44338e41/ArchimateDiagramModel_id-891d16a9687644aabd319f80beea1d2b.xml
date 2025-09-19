@@ -2,8 +2,7 @@
     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
     xmlns:archimate="http://www.archimatetool.com/archimate"
     name="Identity provider service"
-    id="id-891d16a9687644aabd319f80beea1d2b"
-    viewpoint="application_usage">
+    id="id-891d16a9687644aabd319f80beea1d2b">
   <children
       xsi:type="archimate:DiagramModelArchimateObject"
       id="id-662b140a6ced44a6b11ba8dafb55c739"

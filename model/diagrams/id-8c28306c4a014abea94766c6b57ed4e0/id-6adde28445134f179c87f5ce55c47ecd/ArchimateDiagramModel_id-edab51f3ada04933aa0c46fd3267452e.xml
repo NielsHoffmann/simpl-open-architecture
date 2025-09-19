@@ -2,8 +2,7 @@
     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
     xmlns:archimate="http://www.archimatetool.com/archimate"
     name="Contract template datastore service"
-    id="id-edab51f3ada04933aa0c46fd3267452e"
-    viewpoint="application_usage">
+    id="id-edab51f3ada04933aa0c46fd3267452e">
   <children
       xsi:type="archimate:DiagramModelArchimateObject"
       id="id-71be1215bb474f77b94a7ca0e25a47f7"

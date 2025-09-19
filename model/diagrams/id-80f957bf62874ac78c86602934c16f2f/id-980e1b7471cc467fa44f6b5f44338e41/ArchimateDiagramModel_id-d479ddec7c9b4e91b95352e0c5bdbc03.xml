@@ -2,8 +2,7 @@
     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
     xmlns:archimate="http://www.archimatetool.com/archimate"
     name="Onboarding service"
-    id="id-d479ddec7c9b4e91b95352e0c5bdbc03"
-    viewpoint="application_usage">
+    id="id-d479ddec7c9b4e91b95352e0c5bdbc03">
   <children
       xsi:type="archimate:DiagramModelArchimateObject"
       id="id-0ea86907a92c49a699e2bbde497241bc"
