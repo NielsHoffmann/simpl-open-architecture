@@ -1143,7 +1143,7 @@
       xsi:type="archimate:DiagramModelArchimateObject"
       id="id-e3e4bcbb8fe34822aff87cd74fdfa259"
       targetConnections="id-e50273967e2d47c1affcd0f43f3ac5a9"
-      fillColor="#c0c0c0">
+      fillColor="#ffd478">
     <bounds
         x="409"
         y="1092"
@@ -1181,7 +1181,7 @@
       xsi:type="archimate:DiagramModelNote"
       id="id-51d7f9eb2ced4f819a23ddd6527bff77"
       textAlignment="1"
-      fillColor="#cccccc"
+      fillColor="#ffd478"
       content="Not part of Simpl-Open"
       borderType="1">
     <bounds
