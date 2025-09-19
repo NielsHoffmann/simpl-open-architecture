@@ -2,7 +2,8 @@
     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
     xmlns:archimate="http://www.archimatetool.com/archimate"
     name="Tier 2 authentication service"
-    id="id-b7ad8b968de94197b507be4d84cda81e">
+    id="id-b7ad8b968de94197b507be4d84cda81e"
+    viewpoint="application_usage">
   <children
       xsi:type="archimate:DiagramModelArchimateObject"
       id="id-81dd840653244e36bbf0e4808e79d054"

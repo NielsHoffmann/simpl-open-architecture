@@ -1241,18 +1241,6 @@
           xsi:type="archimate:ApplicationComponent"
           href="ApplicationComponent_id-1149b299a7644e7ba1643c0227d8b78a.xml#id-1149b299a7644e7ba1643c0227d8b78a"/>
     </children>
-    <children
-        xsi:type="archimate:DiagramModelNote"
-        id="id-1808cb4ed476481b8272045f684b83c4"
-        textAlignment="1"
-        fillColor="#ffd478"
-        content="to-do : Add explanation of the first 2 steps in confluence.">
-      <bounds
-          x="252"
-          y="120"
-          width="185"
-          height="80"/>
-    </children>
     <archimateElement
         xsi:type="archimate:Grouping"
         href="Grouping_id-fc28a2d28b0b41c0b0cd8d2a5c91add8.xml#id-fc28a2d28b0b41c0b0cd8d2a5c91add8"/>

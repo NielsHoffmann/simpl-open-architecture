@@ -2,7 +2,8 @@
     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
     xmlns:archimate="http://www.archimatetool.com/archimate"
     name="Authorisation service"
-    id="id-549107d4f05a4cd9a097637643364b48">
+    id="id-549107d4f05a4cd9a097637643364b48"
+    viewpoint="application_usage">
   <children
       xsi:type="archimate:DiagramModelArchimateObject"
       id="id-7948bf1d30084c2fb9a2508d4eed8c27"
@@ -994,7 +995,7 @@
       xsi:type="archimate:DiagramModelNote"
       id="id-b8628ad475a542729b65fcb7f35a7f04"
       textAlignment="1"
-      fillColor="#cccccc"
+      fillColor="#ffd478"
       content="Not part of Simpl-Open"
       borderType="1">
     <bounds

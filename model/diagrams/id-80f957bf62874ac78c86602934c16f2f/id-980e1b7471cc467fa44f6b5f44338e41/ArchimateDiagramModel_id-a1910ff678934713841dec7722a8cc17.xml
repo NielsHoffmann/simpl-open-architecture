@@ -2,7 +2,8 @@
     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
     xmlns:archimate="http://www.archimatetool.com/archimate"
     name="User management service"
-    id="id-a1910ff678934713841dec7722a8cc17">
+    id="id-a1910ff678934713841dec7722a8cc17"
+    viewpoint="application_usage">
   <children
       xsi:type="archimate:DiagramModelArchimateObject"
       id="id-f215ff0692864bc4859596e101df14a2"
