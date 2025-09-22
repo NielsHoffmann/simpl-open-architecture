@@ -306,6 +306,18 @@
             y="36"
             width="144"
             height="60"/>
+        <children
+            xsi:type="archimate:DiagramModelArchimateObject"
+            id="id-248c591466fc4dd6a28baedc9bc4e25e">
+          <bounds
+              x="12"
+              y="24"
+              width="120"
+              height="31"/>
+          <archimateElement
+              xsi:type="archimate:SystemSoftware"
+              href="SystemSoftware_id-4cc0806e7ea5416a98c3ba27ba943caa.xml#id-4cc0806e7ea5416a98c3ba27ba943caa"/>
+        </children>
         <archimateElement
             xsi:type="archimate:ApplicationComponent"
             href="ApplicationComponent_id-dbdc5114036043eaa41fc1f63d591f00.xml#id-dbdc5114036043eaa41fc1f63d591f00"/>
@@ -346,7 +358,7 @@
       xsi:type="archimate:DiagramModelNote"
       id="id-6a95517e26fb4cc29dfb6806178828c0"
       textAlignment="1"
-      fillColor="#cccccc"
+      fillColor="#ffd478"
       content="Not part of Simpl-Open"
       borderType="1">
     <bounds

@@ -610,7 +610,7 @@
       xsi:type="archimate:DiagramModelNote"
       id="id-ec77a0a189a34048adfd6c677b8dfda2"
       textAlignment="1"
-      fillColor="#cccccc"
+      fillColor="#ffd478"
       content="Not part of Simpl-Open"
       borderType="1">
     <bounds
@@ -622,7 +622,7 @@
   <children
       xsi:type="archimate:DiagramModelArchimateObject"
       id="id-949472b1b50640cb8f4df0e7a9785b4f"
-      fillColor="#c0c0c0">
+      fillColor="#ffd478">
     <sourceConnections
         xsi:type="archimate:DiagramModelArchimateConnection"
         id="id-355fecfee23142719f7c881eaa100af9"
