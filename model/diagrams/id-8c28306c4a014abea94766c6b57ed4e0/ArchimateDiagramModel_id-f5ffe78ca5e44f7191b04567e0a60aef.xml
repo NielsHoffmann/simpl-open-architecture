@@ -1871,15 +1871,6 @@
       </sourceConnections>
       <sourceConnections
           xsi:type="archimate:DiagramModelArchimateConnection"
-          id="id-078675848fdf46b99dc2ca2927d5ccf0"
-          source="id-c9d08cb4549945c682face939fd746c9"
-          target="id-349ee890950d40d69957d41a6035c52a">
-        <archimateRelationship
-            xsi:type="archimate:AssignmentRelationship"
-            href="AssignmentRelationship_id-e940cc27c683449fbf6792b3b4e736e6.xml#id-e940cc27c683449fbf6792b3b4e736e6"/>
-      </sourceConnections>
-      <sourceConnections
-          xsi:type="archimate:DiagramModelArchimateConnection"
           id="id-0e2873f4ca59462ba68dd3914ebf0fce"
           lineColor="#c0c0c0"
           source="id-c9d08cb4549945c682face939fd746c9"
@@ -1887,6 +1878,15 @@
         <archimateRelationship
             xsi:type="archimate:CompositionRelationship"
             href="CompositionRelationship_id-12362c8ad44c46c1aa618885af9f75d2.xml#id-12362c8ad44c46c1aa618885af9f75d2"/>
+      </sourceConnections>
+      <sourceConnections
+          xsi:type="archimate:DiagramModelArchimateConnection"
+          id="id-078675848fdf46b99dc2ca2927d5ccf0"
+          source="id-c9d08cb4549945c682face939fd746c9"
+          target="id-349ee890950d40d69957d41a6035c52a">
+        <archimateRelationship
+            xsi:type="archimate:AssociationRelationship"
+            href="AssociationRelationship_id-91001259e06e40bbbed8b855a9c45890.xml#id-91001259e06e40bbbed8b855a9c45890"/>
       </sourceConnections>
       <bounds
           x="180"
@@ -1918,8 +1918,8 @@
             width="130"
             height="25"/>
         <archimateElement
-            xsi:type="archimate:ApplicationService"
-            href="ApplicationService_id-ed287b65e21d480ca767b7429502b1b6.xml#id-ed287b65e21d480ca767b7429502b1b6"/>
+            xsi:type="archimate:ApplicationCollaboration"
+            href="ApplicationCollaboration_id-5eba6797fadb43be9464fe2f3ac36453.xml#id-5eba6797fadb43be9464fe2f3ac36453"/>
       </children>
       <archimateElement
           xsi:type="archimate:ApplicationComponent"
