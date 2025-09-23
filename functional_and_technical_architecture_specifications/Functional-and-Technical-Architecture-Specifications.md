@@ -2907,14 +2907,6 @@ The Simpl-Open UX/UI Style Guide can be found in the Simpl Contributions Code of
 | A | User &amp; Roles | ACV -Domain 1 -Onboard ing &amp; IAA2425 | IAA frontend that allows to manage participant local users, assign roles to user and assign identity attributes to roles. | See the list of the users in the agent;List the roles defined for the agent (both Participant and Governance Authority);List the local copy of identity attributes of the Data Space. |
 | B | Onboar ding | ACV -Domain 1 -Onboard ing &amp; IAA2627 | IAA frontend that allows Participant and Governance Authority representatives to manage the onboarding requests of new participants in the Governance Authority agent. | Governance Authority RepresentativeManage onboarding procedure templates along with document templates;Approve or reject an onboarding request;Request new documents on an open onboarding request;Add comments to an Onboarding Request.Participant RepresentativeCreating temporary credentials for a dataspace applicant;Open a new onboarding request;Add comments to an onboarding request;Upload documents along with an onboarding request;Submit an onboarding request for review; Upload a participant public key; Download participant credentials. |
 
-1. <https://confluence.simplprogramme.eu/pages/viewpage.action?pageId=28148161>
-
-2. <https://confluence.simplprogramme.eu/pages/viewpage.action?pageId=28148161>
-
-3. <https://confluence.simplprogramme.eu/pages/viewpage.action?pageId=28148161>
-
-4. <https://confluence.simplprogramme.eu/pages/viewpage.action?pageId=28148161>
-
 | # | Compo nent | StaticView | Description | Functionalities |
 | --- | --- | --- | --- | --- |
 | # | Compo nent | StaticView | Description | Functionalities |
@@ -2922,26 +2914,10 @@ The Simpl-Open UX/UI Style Guide can be found in the Simpl Contributions Code of
 | D | Identity Provide r | ACV -Domain 1 -Onboard ing &amp; IAA3031 | N/A - not part of the current release. |  |
 | E | Particip ant Utility | ACV -Domain 1 -Onboard ing &amp; IAA3233 | IAA frontend that allows the management of credentials Participant Agent. It allows a Participant Representative to generate Keypairs and install credentials to complete the onboarding process. | Create a Keypair;Upload a locally generated Keypair;Upload the credential provided by the Governance Authority at the end of the onboarding process. |
 
-1. <https://confluence.simplprogramme.eu/pages/viewpage.action?pageId=28148161>
-
-2. <https://confluence.simplprogramme.eu/pages/viewpage.action?pageId=28148161>
-
-3. <https://confluence.simplprogramme.eu/pages/viewpage.action?pageId=28148161>
-
-4. <https://confluence.simplprogramme.eu/pages/viewpage.action?pageId=28148161>
-
-5. <https://confluence.simplprogramme.eu/pages/viewpage.action?pageId=28148161>
-
-6. <https://confluence.simplprogramme.eu/pages/viewpage.action?pageId=28148161>
-
-| # | Compo nent | StaticView | Description | Functionalities |
+| # | Component | StaticView | Description | Functionalities |
 | --- | --- | --- | --- | --- |
 | # | Compo nent | StaticView | Description | Functionalities |
 | F | Catalog ue Client Applica tion | ACV -Domain 2 -Publish and consum e resource s3435 | The Catalogue Client Application is the primary interface through which users interact with the Catalogue. It presents searchfields and options to users, which in case of advanced search are defined by the schema. | Quick Search:put a number of search terms into the barclick on "Search" to receive the resultsAdvanced SearchSelect the Schema to search forFill out the properties that you want to search on |
-
-1. [https://confluence.simplprogramme.eu/display/SIMPL/ACV+-+Domain+2+-+Publish+and+consume+resources](https://confluence.simplprogramme.eu/display/SIMPL/ACV%2B-%2BDomain%2B2%2B-%2BPublish%2Band%2Bconsume%2Bresources)
-
-2. [https://confluence.simplprogramme.eu/display/SIMPL/ACV+-+Domain+2+-+Publish+and+consume+resources](https://confluence.simplprogramme.eu/display/SIMPL/ACV%2B-%2BDomain%2B2%2B-%2BPublish%2Band%2Bconsume%2Bresources)
 
 | # | Compo nent | StaticView | Description | Functionalities |
 | --- | --- | --- | --- | --- |
@@ -2963,32 +2939,16 @@ The Simpl-Open UX/UI Style Guide can be found in the Simpl Contributions Code of
 | # | Compo nent | StaticView | Description | Functionalities |
 | G | SDTooling | ACV -Domain 2 -Publish and consum e resource s3637 | Frontend with the forms for the provider to create Self-Descriptions. Written in Angular and NodeJS. The result is a SD in the form of a JSON-LDdocument that can be uploaded to the catalogue. | Select Schema for the SD to createFill out the generated form with all mandatory propertiesPublish the SD to the catalogue on the Governance Authority |
 
-1. [https://confluence.simplprogramme.eu/display/SIMPL/ACV+-+Domain+2+-+Publish+and+consume+resources](https://confluence.simplprogramme.eu/display/SIMPL/ACV%2B-%2BDomain%2B2%2B-%2BPublish%2Band%2Bconsume%2Bresources)
-
-2. [https://confluence.simplprogramme.eu/display/SIMPL/ACV+-+Domain+2+-+Publish+and+consume+resources](https://confluence.simplprogramme.eu/display/SIMPL/ACV%2B-%2BDomain%2B2%2B-%2BPublish%2Band%2Bconsume%2Bresources)
-
 | # | Compo nent | StaticView | Description | Functionalities |
 | --- | --- | --- | --- | --- |
 | # | Compo nent | StaticView | Description | Functionalities |
 | H | Schem a Manag ement UI | ACV -Domain 2 -Publish and consum e resource s3839 | N/A - not part of the current release. |  |
 | I | Vocabu lary Manag ement UI | ACV -Domain 2 -Publish and consum e resource s4041 | N/A - not part of the current release. |  |
 
-1. [https://confluence.simplprogramme.eu/display/SIMPL/ACV+-+Domain+2+-+Publish+and+consume+resources](https://confluence.simplprogramme.eu/display/SIMPL/ACV%2B-%2BDomain%2B2%2B-%2BPublish%2Band%2Bconsume%2Bresources)
-
-2. [https://confluence.simplprogramme.eu/display/SIMPL/ACV+-+Domain+2+-+Publish+and+consume+resources](https://confluence.simplprogramme.eu/display/SIMPL/ACV%2B-%2BDomain%2B2%2B-%2BPublish%2Band%2Bconsume%2Bresources)
-
-3. [https://confluence.simplprogramme.eu/display/SIMPL/ACV+-+Domain+2+-+Publish+and+consume+resources](https://confluence.simplprogramme.eu/display/SIMPL/ACV%2B-%2BDomain%2B2%2B-%2BPublish%2Band%2Bconsume%2Bresources)
-
-4. [https://confluence.simplprogramme.eu/display/SIMPL/ACV+-+Domain+2+-+Publish+and+consume+resources](https://confluence.simplprogramme.eu/display/SIMPL/ACV%2B-%2BDomain%2B2%2B-%2BPublish%2Band%2Bconsume%2Bresources)
-
 | # | Compo nent | StaticView | Description | Functionalities |
 | --- | --- | --- | --- | --- |
 | # | Compo nent | StaticView | Description | Functionalities |
 | J | Infrastr ucture Deploy ment Script Manag ement UI | ACV -Domain 2 -Publish and consum e resource s4243 | User Interface for adding and removing (invalidating) the Deployment Scripts, that can provision infrastructure resources and/or deploy applications. The UI also allows the addition of Post- Configuration script associated with a Deployment Script. | List Deployment Scripts, by accessing the "Deployment Scripts" menuAdd/Upload a Deployment Script, by clicking the "+ Add Script +" button |
-
-1. [https://confluence.simplprogramme.eu/display/SIMPL/ACV+-+Domain+2+-+Publish+and+consume+resources](https://confluence.simplprogramme.eu/display/SIMPL/ACV%2B-%2BDomain%2B2%2B-%2BPublish%2Band%2Bconsume%2Bresources)
-
-2. [https://confluence.simplprogramme.eu/display/SIMPL/ACV+-+Domain+2+-+Publish+and+consume+resources](https://confluence.simplprogramme.eu/display/SIMPL/ACV%2B-%2BDomain%2B2%2B-%2BPublish%2Band%2Bconsume%2Bresources)
 
 | # | Compo nent | StaticView | Description | Functionalities |
 | --- | --- | --- | --- | --- |
@@ -3828,16 +3788,12 @@ Attributes labelled with "NN" are Not Null.
 
 ####  12.3.1. <a name='PDM-Domain1-OnboardingIAA'></a>PDM - Domain 1 - Onboarding & IAA
 
-[Contains the export of the physical data model of IAA Microservice.
-Please refer to the LDM - Domain 1 - Onboarding & IAA<sup>4445</sup> for a description of entities and fields.](https://confluence.simplprogramme.eu/pages/viewpage.action?pageId=28148031)
+Contains the export of the physical data model of IAA Microservice.
+Please refer to the LDM - Domain 1 - Onboarding & IAA for a description of entities and fields.
 
 ##### PDM - Onboarding
 
 Postgres physical data model of the Onboarding service. It handles the onboarding of a new participant in the Data Space.
-
-1. <https://confluence.simplprogramme.eu/pages/viewpage.action?pageId=28148031>
-
-2. <https://confluence.simplprogramme.eu/pages/viewpage.action?pageId=28148031>
 
 ![](./media/image86.jpeg)
 
@@ -6300,11 +6256,8 @@ Since all write requests are handled by the database, the transactional function
 
 Todo: include the sections in our Wiki
 
-- [Federated Catalogue - Verification of self-description
-    \[WiP\]](https://confluence.simplprogramme.eu/pages/viewpage.action?pageId=18547488)<sup>117118</sup>
-
-- [Architecture
-    Decisions](https://confluence.simplprogramme.eu/display/SIMPL/Architecture%2BDecisions)<sup>119120</sup>
+- Federated Catalogue - Verification of self-description \[WiP\]
+- Architecture Decisions
 
 ###  16.5. <a name='Contract'></a>Contract
 
@@ -6319,14 +6272,6 @@ After successful contract negotiation the Transfer Process can be invoked via th
 ![](./media/image140.png)
 
 1. [https://gaia-x.gitlab.io/data-infrastructure-federation-services/cat/architecture-document/architecture/catalogue-architecture.html\#\_footnotedef\_18](<https://gaia-x.gitlab.io/data-infrastructure-federation-services/cat/architecture-document/architecture/catalogue-architecture.html#_footnotedef_18>)
-
-2. <https://confluence.simplprogramme.eu/pages/viewpage.action?pageId=18547488>
-
-3. <https://confluence.simplprogramme.eu/pages/viewpage.action?pageId=18547488>
-
-4. [https://confluence.simplprogramme.eu/display/SIMPL/Architecture+Decisions](https://confluence.simplprogramme.eu/display/SIMPL/Architecture%2BDecisions)
-
-5. [https://confluence.simplprogramme.eu/display/SIMPL/Architecture+Decisions](https://confluence.simplprogramme.eu/display/SIMPL/Architecture%2BDecisions)
 
 6. <https://docs.internationaldataspaces.org/ids-knowledgebase/v/dataspace-protocol/overview/terminology#consumer>
 
