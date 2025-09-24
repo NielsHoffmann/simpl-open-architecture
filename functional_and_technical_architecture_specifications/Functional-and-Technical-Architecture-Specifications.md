@@ -2587,7 +2587,7 @@ The API guidelines of Simpl-Open can be found in the Simpl Contributions Code of
 
 The '***Monitoring Integration***' column indicted if an API endpoint emits business log to the centralised monitoring component. In the end state all API endpoints should emits business logs to ensure auditability and traceability of all flows.
 
-| # | Component | Sync APIs | Async APIs | Monitoring Integration (yes/no) | APIGuid elin es Pha se 1 Com plia ncy |  |  |
+| # | Component | Sync APIs | Async APIs | | | Monitoring Integration (yes/no) | APIGuidelines Phase 1 Compliancy |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | Name | Technical definition | Name | Technical definition |  |  |
 | 1 | SD Tooling | SD Tooling APIPOST /sd/enrichAndValidate - Register SD Json and return it enriched and validatedPOST /sd/publish - Publishes a finalized (enriched, validated and signed) SD json into the provider catalogueGET /contract/identity/attributes- Retrieve available identity attributesGET /contracyt/access/actions - Get access policy actionsPOST /contract/access - Create Access PoliciesPOST /contract/usage - CreateUsage Policies | https:// code.europa. eu/simpl/ simpl-open/ development/data1/ sdtooling- api-be/-/ blob/ develop/ openapi/ openapi- v1.yaml? ref_type=hea ds | c: schema-changed |  | yes | yes |
@@ -2625,275 +2625,100 @@ The '***Monitoring Integration***' column indicted if an API endpoint emits busi
 |  |  | Name | Technical definition | Name | Technical definition |  |  |
 |  |  | SessionsPOST /sessions/ credentials - Validate Tier 1 sessionGET /sessions/ identityAttributes - Retrieve identity attributes of a participantIdentity AttributesGET /identityAttributes - Search identity attributes with ownership |  |  |  |  |  |
 
-| # | Component | Sync APIs | Async APIs | Mon itori ng Inte grati on (yes/no) | APIGuid elin es Pha se 1 Com plia ncy |  |  |
+| # | Component | Sync APIs | Async APIs | | | Monitoring Integration (yes/no) | APIGuidelines Phase 1 Compliancy |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| # | Component | Sync APIs | Async APIs | Mon itori ng Inte grati on (yes/no) | APIGuid elin es Pha se 1 Com plia ncy |  |  |
 |  |  | Name | Technical definition | Name | Technical definition |  |  |
 |  |  |  |  | Authentication Provider Async APIConsumed EventsNoneProduced EventscredentialUpdatedEvent: The agent's credential has been updated or removedassignedIdentityAttribute sUpdatedEvent: The identity attributes assigned to the participant have changed. | https:// code.europa. eu/simpl/ simpl-open/ development/iaa/ common/-/ blob/ develop/ simpl-api- iaa/src/ main/ resources/ asyncapi/ authenticatio nprovider/ v1/ asyncapi.ya ml? ref_type=hea ds |  |  |
-
-| # | Component | Sync APIs | Async APIs | Mon itori ng Inte grati on (yes/no) | APIGuid elin es Pha se 1 Com plia ncy |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| # | Component | Sync APIs | Async APIs | Mon itori ng Inte grati on (yes/no) | APIGuid elin es Pha se 1 Com plia ncy |  |  |
 |  |  | Name | Technical definition | Name | Technical definition |  |  |
 | 15 | User &amp; Roles | User and Roles APIRoles - API for managing RolesGET /roles - Search rolesPOST /roles - Create a new roleDELETE /roles/{roleId} - Delete a role by idGET /roles/{roleId} - Find role by IDPUT /roles/{roleId} - Update an existing roleDELETE /roles/{roleId}/ identityAttributes - Delete an identity attribute from a role | https:// code.europa. eu/simpl/ simpl-open/ development/iaa/users- roles/-/blob/ develop/ openapi/ usersroles- v1.yaml? ref_type=hea ds |  |  |  |  |
-
-| # | Component | Sync APIs | Async APIs | Mon itori ng Inte grati on (yes/no) | APIGuid elin es Pha se 1 Com plia ncy |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| # | Component | Sync APIs | Async APIs | Mon itori ng Inte grati on (yes/no) | APIGuid elin es Pha se 1 Com plia ncy |  |  |
 |  |  | Name | Technical definition | Name | Technical definition |  |  |
 |  |  | PUT /roles/{roleId}/ identityAttributes - Assign identity attributes to a rolePOST /roles/{roleId}/ identityAttributes/ duplicate - Duplicate identity attributes to another rolePOST /roles/import - Import the provided roles into the systemUsers - API for managing UsersGET /users - Search usersPOST /users - Creates a userDELETE /users/{userId} - Delete user |  |  |  |  |  |
-
-| # | Component | Sync APIs | Async APIs | Mon itori ng Inte grati on (yes/no) | APIGuid elin es Pha se 1 Com plia ncy |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| # | Component | Sync APIs | Async APIs | Mon itori ng Inte grati on (yes/no) | APIGuid elin es Pha se 1 Com plia ncy |  |  |
 |  |  | Name | Technical definition | Name | Technical definition |  |  |
 |  |  | GET /users/{userId} - Get user by UUIDPUT /users/{userId} - Update userGET /users/{userId}/roles - Get user rolesPUT /users/{userId}/roles - Update user rolesPOST /users/import - Import the provided users into the system |  |  |  |  |  |
-
-| # | Component | Sync APIs | Async APIs | Mon itori ng Inte grati on (yes/no) | APIGuid elin es Pha se 1 Com plia ncy |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| # | Component | Sync APIs | Async APIs | Mon itori ng Inte grati on (yes/no) | APIGuid elin es Pha se 1 Com plia ncy |  |  |
 |  |  | Name | Technical definition | Name | Technical definition |  |  |
 |  |  |  |  | Users and Roles Async API | https:// code.europa. eu/simpl/ simpl-open/ development/iaa/ common/-/ blob/ develop/ simpl-api- iaa/src/ main/ resources/ asyncapi/ usersroles/ v1/ asyncapi.ya ml? ref_type=hea ds |  |  |
-
-| # | Component | Sync APIs | Async APIs | Mon itori ng Inte grati on (yes/no) | APIGuid elin es Pha se 1 Com plia ncy |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| # | Component | Sync APIs | Async APIs | Mon itori ng Inte grati on (yes/no) | APIGuid elin es Pha se 1 Com plia ncy |  |  |
 |  |  | Name | Technical definition | Name | Technical definition |  |  |
 | 16 | Security Attributes Provider | Security Attributes Provider APIIdentity Attributes - API for managing Identity AttributesPOST /participants/{participantId}/ identityAttributes/assign - Assign Identity AttributesPOST /participants/{participantId}/ identityAttributes/ unassign - Unassign Identity AttributesDELETE /identityAttributes/{id} - Delete Identity Attribute | V1https:// code.europa. eu/simpl/ simpl-open/ development/iaa/security- attributes- provider/-/ blob/ develop/ openapi/ securityattrib utesprovider- v1.yaml? ref_type=hea ds |  |  |  |  |
-
-| # | Component | Sync APIs | Async APIs | Mon itori ng Inte grati on (yes/no) | APIGuid elin es Pha se 1 Com plia ncy |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| # | Component | Sync APIs | Async APIs | Mon itori ng Inte grati on (yes/no) | APIGuid elin es Pha se 1 Com plia ncy |  |  |
 |  |  | Name | Technical definition | Name | Technical definition |  |  |
 |  |  | GET /identityAttributes/{id} - Find Identity Attribute by IDPUT /identityAttributes/{id} - Update Identity AttributePUT /identityAttributes/ assignable/{value} - Update Assignable ParameterGET /identityAttributes - Search Identity AttributesPOST /identityAttributes - Create Identity Attribute | Tier 1 - V2 |  |  |  |  |
-
-| # | Component | Sync APIs | Async APIs | Mon itori ng Inte grati on (yes/no) | APIGuid elin es Pha se 1 Com plia ncy |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| # | Component | Sync APIs | Async APIs | Mon itori ng Inte grati on (yes/no) | APIGuid elin es Pha se 1 Com plia ncy |  |  |
 |  |  | Name | Technical definition | Name | Technical definition |  |  |
 |  |  | POST /identityAttributes/ import - Imports the provided identity attributes into the systemMtls - API for managing MtlsGET /mtls/ identityAttributes - Get Identity Attributes with OwnershipGET /mtls/ identityAttributes/{credentialId} - Get Identity Attributes by Certificate ID | https:// code.europa. eu/simpl/ simpl-open/ development/iaa/security- attributes- provider/-/ blob/ develop/ openapi/ securityattrib utesprovider- tier1- v2.yaml? ref_type=hea ds |  |  |  |  |
-
-| # | Component | Sync APIs | Async APIs | Mon itori ng Inte grati on (yes/no) | APIGuid elin es Pha se 1 Com plia ncy |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| # | Component | Sync APIs | Async APIs | Mon itori ng Inte grati on (yes/no) | APIGuid elin es Pha se 1 Com plia ncy |  |  |
 |  |  | Name | Technical definition | Name | Technical definition |  |  |
 |  |  |  | Tier 2 - V2 |  |  |  |  |
-
-| # | Component | Sync APIs | Async APIs | Mon itori ng Inte grati on (yes/no) | APIGuid elin es Pha se 1 Com plia ncy |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| # | Component | Sync APIs | Async APIs | Mon itori ng Inte grati on (yes/no) | APIGuid elin es Pha se 1 Com plia ncy |  |  |
 |  |  | Name | Technical definition | Name | Technical definition |  |  |
 |  |  |  | https:// code.europa. eu/simpl/ simpl-open/ development/iaa/security- attributes- provider/-/ blob/ develop/ openapi/ securityattrib utesprovider- tier2- v2.yaml? ref_type=hea ds |  |  |  |  |
-
-| # | Component | Sync APIs | Async APIs | Mon itori ng Inte grati on (yes/no) | APIGuid elin es Pha se 1 Com plia ncy |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| # | Component | Sync APIs | Async APIs | Mon itori ng Inte grati on (yes/no) | APIGuid elin es Pha se 1 Com plia ncy |  |  |
 |  |  | Name | Technical definition | Name | Technical definition |  |  |
 | 17 | Identity Provider | Identity Provider APICredentials - API for managing Participant's credentialsDELETE /credentials/{id} - Revoke credentialGET /credentials/{id} - Retrieve information about the credential of the given participantPATCH /credentials/{id} - Change the status of a participant credentialPUT /credentials/{id} - Create credential | V1https:// code.europa. eu/simpl/ simpl-open/ development/iaa/identity- provider/-/ blob/ develop/ openapi/ identityprovi der-v1.yaml? ref_type=hea ds |  |  |  |  |
-
-| # | Component | Sync APIs | Async APIs | Mon itori ng Inte grati on (yes/no) | APIGuid elin es Pha se 1 Com plia ncy |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| # | Component | Sync APIs | Async APIs | Mon itori ng Inte grati on (yes/no) | APIGuid elin es Pha se 1 Com plia ncy |  |  |
 |  |  | Name | Technical definition | Name | Technical definition |  |  |
 |  |  | GET /credentials/{id}/ download - Download credentialPOST /credentials/{id}/ renew - Renew the specified credentialParticipants - API for managing ParticipantsGET /participants - Search for participantsPOST /participants - Create a new participantGET /participants/{participantId} - Get participant by ID | Tier 1 - V2https:// code.europa. eu/simpl/ simpl-open/ development/iaa/identity- provider/-/ blob/ develop/ openapi/ identityprovi der-tier1- v2.yaml? ref_type=hea ds |  |  |  |  |
-
-| # | Component | Sync APIs | Async APIs | Mon itori ng Inte grati on (yes/no) | APIGuid elin es Pha se 1 Com plia ncy |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| # | Component | Sync APIs | Async APIs | Mon itori ng Inte grati on (yes/no) | APIGuid elin es Pha se 1 Com plia ncy |  |  |
 |  |  | Name | Technical definition | Name | Technical definition |  |  |
 |  |  | Certificate Sign Requests - API for managing Certificate Sign RequestsPOST /participants/{participantId}/csr - Validate and store a CSR for a participantMtls - API for managing MtlsGET /mtls/whoami - Get participant informationPATCH /mtls/publicKey - Store tier-one public keyGET /mtls/echo - Get participant with identity attributes | Tier 2 - V2https:// code.europa. eu/simpl/ simpl-open/ development/iaa/identity- provider/-/ blob/ develop/ openapi/ identityprovi der-tier2- v2.yaml? ref_type=hea ds |  |  |  |  |
-
-| # | Component | Sync APIs | Async APIs | Mon itori ng Inte grati on (yes/no) | APIGuid elin es Pha se 1 Com plia ncy |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| # | Component | Sync APIs | Async APIs | Mon itori ng Inte grati on (yes/no) | APIGuid elin es Pha se 1 Com plia ncy |  |  |
 |  |  | Name | Technical definition | Name | Technical definition |  |  |
 |  |  | GET /mtls/credentials - Get participant credentialsMtls Ephemeral Proofs - API for managing Mtls Ephemeral ProofsPOST /mtls/token - Generate ephemeral proof |  |  |  |  |  |
-
-| # | Component | Sync APIs | Async APIs | Mon itori ng Inte grati on (yes/no) | APIGuid elin es Pha se 1 Com plia ncy |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| # | Component | Sync APIs | Async APIs | Mon itori ng Inte grati on (yes/no) | APIGuid elin es Pha se 1 Com plia ncy |  |  |
 |  |  | Name | Technical definition | Name | Technical definition |  |  |
 |  |  | EJBCA REST Interface APIGET /ejbca/publicweb/status/ ocsp - checks the status and availability of the OCSP (Online Certificate Status Protocol) service provided by EJBCA;GET /ejbca/publicweb/webdist/ certdist - distributes certificate- related files, such as Certificate Authority (CA) certificates and Certificate Revocation Lists (CRLs). | https:// docs.keyfact or.com/ ejbca/latest/ ejbca-rest- interface |  |  |  |  |
-
-| # | Component | Sync APIs | Async APIs | Mon itori ng Inte grati on (yes/no) | APIGuid elin es Pha se 1 Com plia ncy |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| # | Component | Sync APIs | Async APIs | Mon itori ng Inte grati on (yes/no) | APIGuid elin es Pha se 1 Com plia ncy |  |  |
 |  |  | Name | Technical definition | Name | Technical definition |  |  |
 | 18 | Onboarding | Onboarding APIOnboarding Validation Rules - API for managing Onboarding Validation RulesGET / onboardingProcedureTem plates/{onboardingProcedureTe mplateId}/ validationRules - Retrieve onboarding validation rules | https:// code.europa. eu/simpl/ simpl-open/ development/iaa/ onboarding/-/blob/ develop/ openapi/ onboarding- v1.yaml? ref_type=hea ds |  |  |  |  |
-
-| # | Component | Sync APIs | Async APIs | Mon itori ng Inte grati on (yes/no) | APIGuid elin es Pha se 1 Com plia ncy |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| # | Component | Sync APIs | Async APIs | Mon itori ng Inte grati on (yes/no) | APIGuid elin es Pha se 1 Com plia ncy |  |  |
 |  |  | Name | Technical definition | Name | Technical definition |  |  |
 |  |  | POST / onboardingProcedureTem plates/{onboardingProcedureTe mplateId}/validationRules - Create an onboarding validation rulePUT / onboardingProcedureTem plates/{onboardingProcedureTe mplateId}/validationRules - Replaces the validation rules for the given onboardingprocedure template |  |  |  |  |  |
-
-| # | Component | Sync APIs | Async APIs | Mon itori ng Inte grati on (yes/no) | APIGuid elin es Pha se 1 Com plia ncy |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| # | Component | Sync APIs | Async APIs | Mon itori ng Inte grati on (yes/no) | APIGuid elin es Pha se 1 Com plia ncy |  |  |
 |  |  | Name | Technical definition | Name | Technical definition |  |  |
 |  |  | DELETE /onboardingProcedureTem plates/{onboardingProcedureTe mplateId}/validationRules/{validationRuleId} - Delete an onboarding validation ruleGET / onboardingProcedureTem plates/{onboardingProcedureTe mplateId}/validationRules/{validationRuleId} - Retrieve an onboardingvalidation rule by id |  |  |  |  |  |
-
-| # | Component | Sync APIs | Async APIs | Mon itori ng Inte grati on (yes/no) | APIGuid elin es Pha se 1 Com plia ncy |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| # | Component | Sync APIs | Async APIs | Mon itori ng Inte grati on (yes/no) | APIGuid elin es Pha se 1 Com plia ncy |  |  |
 |  |  | Name | Technical definition | Name | Technical definition |  |  |
 |  |  | PUT / onboardingProcedureTem plates/{onboardingProcedureTe mplateId}/validationRules/{validationRuleId} - Update an onboarding validation ruleOnboarding Templates - API for managing Onboarding TemplatesDELETE /onboardingProcedureTem plates/{onboardingProcedureTemplateId} - Delete Onboarding Template |  |  |  |  |  |
-
-| # | Component | Sync APIs | Async APIs | Mon itori ng Inte grati on (yes/no) | APIGuid elin es Pha se 1 Com plia ncy |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| # | Component | Sync APIs | Async APIs | Mon itori ng Inte grati on (yes/no) | APIGuid elin es Pha se 1 Com plia ncy |  |  |
 |  |  | Name | Technical definition | Name | Technical definition |  |  |
 |  |  | GET / onboardingProcedureTem plates/{onboardingProcedureTe mplateId} - Get Onboarding Template by idPUT / onboardingProcedureTem plates/{onboardingProcedureTe mplateId} - UpdateOnboarding Template |  |  |  |  |  |
-
-| # | Component | Sync APIs | Async APIs | Mon itori ng Inte grati on (yes/no) | APIGuid elin es Pha se 1 Com plia ncy |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| # | Component | Sync APIs | Async APIs | Mon itori ng Inte grati on (yes/no) | APIGuid elin es Pha se 1 Com plia ncy |  |  |
 |  |  | Name | Technical definition | Name | Technical definition |  |  |
 |  |  | GET / onboardingProcedureTem plates/{onboardingProcedureTe mplateId}/ identityAttributes - Retrieve identity attributes for an onboardingprocedure template |  |  |  |  |  |
-
-| # | Component | Sync APIs | Async APIs | Mon itori ng Inte grati on (yes/no) | APIGuid elin es Pha se 1 Com plia ncy |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| # | Component | Sync APIs | Async APIs | Mon itori ng Inte grati on (yes/no) | APIGuid elin es Pha se 1 Com plia ncy |  |  |
 |  |  | Name | Technical definition | Name | Technical definition |  |  |
 |  |  | PUT / onboardingProcedureTem plates/{onboardingProcedureTe mplateId}/ identityAttributes - Update identity attributes for an onboarding procedure templateGET / onboardingProcedureTem plates - Get Onboarding TemplatesPOST / onboardingProcedureTem plates - Create Onboarding Template |  |  |  |  |  |
-
-| # | Component | Sync APIs | Async APIs | Mon itori ng Inte grati on (yes/no) | APIGuid elin es Pha se 1 Com plia ncy |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| # | Component | Sync APIs | Async APIs | Mon itori ng Inte grati on (yes/no) | APIGuid elin es Pha se 1 Com plia ncy |  |  |
 |  |  | Name | Technical definition | Name | Technical definition |  |  |
 |  |  | Mime Types - API for managing Mime TypesDELETE /mimeTypes/{mimeTypeId} - Delete MIME type by IDGET /mimeTypes/{mimeTypeId} - Get MIME type by IDPUT /mimeTypes/{mimeTypeId} - Update MIME type by IDGET /mimeTypes - Get all MIME typesPOST /mimeTypes - Create a new MIME type |  |  |  |  |  |
-
-| # | Component | Sync APIs | Async APIs | Mon itori ng Inte grati on (yes/no) | APIGuid elin es Pha se 1 Com plia ncy |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| # | Component | Sync APIs | Async APIs | Mon itori ng Inte grati on (yes/no) | APIGuid elin es Pha se 1 Com plia ncy |  |  |
 |  |  | Name | Technical definition | Name | Technical definition |  |  |
 |  |  | GET /mimeTypes/ supported - Get all supported MIME typesOnboarding Requests Management - API for managing Onboarding Requests ManagementGET / onboardingRequests - Search Onboarding RequestsPOST / onboardingRequests - Create Onboarding Request |  |  |  |  |  |
-
-| # | Component | Sync APIs | Async APIs | Mon itori ng Inte grati on (yes/no) | APIGuid elin es Pha se 1 Com plia ncy |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| # | Component | Sync APIs | Async APIs | Mon itori ng Inte grati on (yes/no) | APIGuid elin es Pha se 1 Com plia ncy |  |  |
 |  |  | Name | Technical definition | Name | Technical definition |  |  |
 |  |  | POST / onboardingRequests/{onboardingRequestId}/ submit - Submits the onboarding requestPOST / onboardingRequests/{onboardingRequestId}/ requestRevision - Notary requires a revision of the onboarding request from the applicantPOST / onboardingRequests/{onboardingRequestId}/reject - Rejects the onboarding request |  |  |  |  |  |
-
-| # | Component | Sync APIs | Async APIs | Mon itori ng Inte grati on (yes/no) | APIGuid elin es Pha se 1 Com plia ncy |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| # | Component | Sync APIs | Async APIs | Mon itori ng Inte grati on (yes/no) | APIGuid elin es Pha se 1 Com plia ncy |  |  |
 |  |  | Name | Technical definition | Name | Technical definition |  |  |
 |  |  | PATCH /onboardingRequests/{onboardingRequestId}/ documents - Set Document for Onboarding RequestPOST / onboardingRequests/{onboardingRequestId}/ documents - Add Document to Onboarding RequestPOST / onboardingRequests/{onboardingRequestId}/approve - Approve the onboarding request |  |  |  |  |  |
-
-| # | Component | Sync APIs | Async APIs | Mon itori ng Inte grati on (yes/no) | APIGuid elin es Pha se 1 Com plia ncy |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| # | Component | Sync APIs | Async APIs | Mon itori ng Inte grati on (yes/no) | APIGuid elin es Pha se 1 Com plia ncy |  |  |
 |  |  | Name | Technical definition | Name | Technical definition |  |  |
 |  |  | GET / onboardingRequests/{onboardingRequestId}/ identityAttributes - Retrieve identity attributes for an onboarding requestPUT / onboardingRequests/{onboardingRequestId}/ identityAttributes - Update identity attributes for anonboarding request |  |  |  |  |  |
-
-| # | Component | Sync APIs | Async APIs | Mon itori ng Inte grati on (yes/no) | APIGuid elin es Pha se 1 Com plia ncy |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| # | Component | Sync APIs | Async APIs | Mon itori ng Inte grati on (yes/no) | APIGuid elin es Pha se 1 Com plia ncy |  |  |
 |  |  | Name | Technical definition | Name | Technical definition |  |  |
 |  |  | PATCH /onboardingRequests/{onboardingRequestId}/ expirationTimeframe - Set Expiration Timeframe for Onboarding RequestPOST / onboardingRequests/{onboardingRequestId}/ comments - Add Comment to OnboardingRequest |  |  |  |  |  |
-
-| # | Component | Sync APIs | Async APIs | Mon itori ng Inte grati on (yes/no) | APIGuid elin es Pha se 1 Com plia ncy |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| # | Component | Sync APIs | Async APIs | Mon itori ng Inte grati on (yes/no) | APIGuid elin es Pha se 1 Com plia ncy |  |  |
 |  |  | Name | Technical definition | Name | Technical definition |  |  |
 |  |  | POST / onboardingRequests/{onboardingRequestId}/ evaluateFaultRules - Evaluate rules in FAULT status of the onboarding requestGET / onboardingRequests/{onboardingRequestId} - Get Onboarding RequestDELETE /onboardingRequests/{onboardingRequestId}/ documents/{documentId} - Deletes adocument by id |  |  |  |  |  |
-
-| # | Component | Sync APIs | Async APIs | Mon itori ng Inte grati on (yes/no) | APIGuid elin es Pha se 1 Com plia ncy |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| # | Component | Sync APIs | Async APIs | Mon itori ng Inte grati on (yes/no) | APIGuid elin es Pha se 1 Com plia ncy |  |  |
 |  |  | Name | Technical definition | Name | Technical definition |  |  |
 |  |  | GET / onboardingRequests/{onboardingRequestId}/ documents/{documentId} - Get Document from Onboarding RequestOnboarding Statuses - API for managing Onboarding StatusesPATCH /onboardingStatus/{onboardingStatusId} - Set Onboarding Status LabelGET /onboardingStatus - Get Onboarding Status |  |  |  |  |  |
-
-| # | Component | Sync APIs | Async APIs | Mon itori ng Inte grati on (yes/no) | APIGuid elin es Pha se 1 Com plia ncy |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| # | Component | Sync APIs | Async APIs | Mon itori ng Inte grati on (yes/no) | APIGuid elin es Pha se 1 Com plia ncy |  |  |
 |  |  | Name | Technical definition | Name | Technical definition |  |  |
 |  |  | Participant Types - API for managing Participant TypesGET /participantTypes - Get all participant types |  |  |  |  |  |
-
-| # | Component | Sync APIs | Async APIs | Mon itori ng Inte grati on (yes/no) | APIGuid elin es Pha se 1 Com plia ncy |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| # | Component | Sync APIs | Async APIs | Mon itori ng Inte grati on (yes/no) | APIGuid elin es Pha se 1 Com plia ncy |  |  |
 |  |  | Name | Technical definition | Name | Technical definition |  |  |
 |  |  |  |  | Onboarding Async APIConsumed EventsNoneProduced EventsonboardingRequestDelet edEvent: An onboarding request has been deleted. | https:// code.europa. eu/simpl/ simpl-open/ development/iaa/ common/-/ blob/ develop/ simpl-api- iaa/src/ main/ resources/ asyncapi/ onboarding/ v1/ asyncapi.ya ml? ref_type=hea ds |  |  |
-
-| # | Component | Sync APIs | Async APIs | Mon itori ng Inte grati on (yes/no) | APIGuid elin es Pha se 1 Com plia ncy |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| # | Component | Sync APIs | Async APIs | Mon itori ng Inte grati on (yes/no) | APIGuid elin es Pha se 1 Com plia ncy |  |  |
 |  |  | Name | Technical definition | Name | Technical definition |  |  |
 | 20 | Connector Management API | management-apiConfiguring and managing Assets (Any kind of resources);Assign Policies;Assign Contract Templates. | https:// app.swagger hub.com/ apis/eclipse- edc-bot/ management-api/0.7.0 |  |  |  |  |
 | 21 | Connector Control Plane | control-apiStart Contract negotiation | https:// app.swagger hub.com/ apis/eclipse- edc-bot/ control-api/ 0.7.0 |  |  |  |  |
-
-| # | Component | Sync APIs | Async APIs | Mon itori ng Inte grati on (yes/no) | APIGuid elin es Pha se 1 Com plia ncy |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- |
 | # | Component | Sync APIs | Async APIs | Mon itori ng Inte grati on (yes/no) | APIGuid elin es Pha se 1 Com plia ncy |  |  |
 |  |  | Name | Technical definition | Name | Technical definition |  |  |
 | 22 | Connector Data Plane | public-apiData Transfer, CRUD | https:// app.swagger hub.com/ apis/eclipse- edc-bot/ public-api/ 0.7.0 |  |  |  |  |
-
-| # | Component | Sync APIs | Async APIs | Mon itori ng Inte grati on (yes/no) | APIGuid elin es Pha se 1 Com plia ncy |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| # | Component | Sync APIs | Async APIs | Mon itori ng Inte grati on (yes/no) | APIGuid elin es Pha se 1 Com plia ncy |  |  |
 |  |  | Name | Technical definition | Name | Technical definition |  |  |
 | 23 | Triggering Module | Infrastructure Provisioning OpenApiScript Controller – API for managing deployment scripts and post-configurationGET /scripts – Returns alist of deployment scriptsPOST /scripts – Uploadsa new deployment scriptPOST /scripts/trigger – Triggers a deployment script | https:// code.europa. eu/simpl/ simpl-open/ development/ infrastructur e/ infrastructur e-be/-/blob/ develop/ openapi/ infrastructur e- provisioning- api.yaml |  |  |  |  |
-
-| # | Component | Sync APIs | Async APIs | Mon itori ng Inte grati on (yes/no) | APIGuid elin es Pha se 1 Com plia ncy |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| # | Component | Sync APIs | Async APIs | Mon itori ng Inte grati on (yes/no) | APIGuid elin es Pha se 1 Com plia ncy |  |  |
 |  |  | Name | Technical definition | Name | Technical definition |  |  |
 |  |  | POST /scripts/{deploymentScriptId}/ configFiles – Uploads a new post-configuration file associated with a specific deployment scriptGET /scripts/{deploymentScriptId} – Returns a specific deployment scriptGET /scripts/triggerList – Returns a list of deployment scripts triggered |  |  |  |  |  |
-
-| # | Component | Sync APIs | Async APIs | Mon itori ng Inte grati on (yes/no) | APIGuid elin es Pha se 1 Com plia ncy |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| # | Component | Sync APIs | Async APIs | Mon itori ng Inte grati on (yes/no) | APIGuid elin es Pha se 1 Com plia ncy |  |  |
 |  |  | Name | Technical definition | Name | Technical definition |  |  |
 |  |  | DELETE /scripts/{deploymentScriptId} – Removes a specific deployment scriptStatus Controller – API to get thestatus of the endpointGET /status – Retrievesthe current API statusProvider Controller – API to get alist of Cloud ProvidersGET /providers – Returnsa list of Cloud Providers |  |  |  |  |  |
-
-| # | Component | Sync APIs | Async APIs | Mon itori ng Inte grati on (yes/no) | APIGuid elin es Pha se 1 Com plia ncy |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| # | Component | Sync APIs | Async APIs | Mon itori ng Inte grati on (yes/no) | APIGuid elin es Pha se 1 Com plia ncy |  |  |
 |  |  | Name | Technical definition | Name | Technical definition |  |  |
 |  |  | Resources Controller – API tomanage provisioned resourcesDELETE /resources/ deactivation/{requestUniqueId} – Removes a specific provisioned resource |  |  |  |  |  |
-
-| # | Component | Sync APIs | Async APIs | Mon itori ng Inte grati on (yes/no) | APIGuid elin es Pha se 1 Com plia ncy |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| # | Component | Sync APIs | Async APIs | Mon itori ng Inte grati on (yes/no) | APIGuid elin es Pha se 1 Com plia ncy |  |  |
 |  |  | Name | Technical definition | Name | Technical definition |  |  |
 | 24 | Contract Manager Orchestrator | Contract ManagerPOST /credentials/agreements/{contractAgreementId}/ definitions/{contractDefinitionId}- Issue Verifiable credentialPOST /agreements/{contractAgreementId}/ definitions/{contractDefinitionId}/ status - Confirm signing of the Contract Agreement (setup status)GET /agreements/{contractAgreementId} - Get Contract AgreementGET /agreements/file/{contractAgreementId} - Get Contract Agreement File | code.europa. eu/simpl/ simpl-open/ development/contract- billing/ contract/-/ raw/develop/ openapi/ openapi3- v1.yaml? ref_type=hea ds21 | Issue Verifiable credential ResponseContractAgreementRespo nseEventp | src/main/ java/eu/ europa/ec/ simpl/ contracts/ kafka/events· main · Simpl / Simpl-Open / Development/ Contract- Billing / contract · GitLab22 |  |  |
-
-1. <https://code.europa.eu/simpl/simpl-open/development/contract-billing/contract/-/tree/main/src/main/java/eu/europa/ec/simpl/contracts/kafka/events>
-
-| # | Component | Sync APIs | Async APIs | Mon itori ng Inte grati on (yes/no) | APIGuid elin es Pha se 1 Com plia ncy |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| # | Component | Sync APIs | Async APIs | Mon itori ng Inte grati on (yes/no) | APIGuid elin es Pha se 1 Com plia ncy |  |  |
 |  |  | Name | Technical definition | Name | Technical definition |  |  |
 | 25 | Contract Manager Backend |  |  | Issue Verifiable credential RequestContractAgreementReque stEventConfirm signing of the Contract AgreementStatusUpdateRequestEve nt | src/main/ java/eu/ europa/ec/ simpl/ contracts/ kafka/events· main · Simpl / Simpl-Open / Development/ Contract- Billing / contract · GitLab23 |  |  |
 
 1. <https://code.europa.eu/simpl/simpl-open/development/contract-billing/contract/-/tree/main/src/main/java/eu/europa/ec/simpl/contracts/kafka/events>
 
-Simpl-Open Application Architecture – 171
-
-| # | Component | Sync APIs | Async APIs | Mon itori ng Inte grati on (yes/no) | APIGuid elin es Pha se 1 Com plia ncy |  |  |
+| # | Component | Sync APIs | Async APIs | | | Monitoring Integration (yes/no) | APIGuidelines Phase 1 Compliancy |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| # | Component | Sync APIs | Async APIs | Mon itori ng Inte grati on (yes/no) | APIGuid elin es Pha se 1 Com plia ncy |  |  |
 |  |  | Name | Technical definition | Name | Technical definition |  |  |
-| 27 | VC Issuer | Issue Verifiable Credential. |  C urr e n tl y u n d e r i n v e s ti g a ti o n |  |  |  |  |
-
-| # | Component | Sync APIs | Async APIs | Mon itori ng Inte grati on (yes/no) | APIGuid elin es Pha se 1 Com plia ncy |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| # | Component | Sync APIs | Async APIs | Mon itori ng Inte grati on (yes/no) | APIGuid elin es Pha se 1 Com plia ncy |  |  |
-|  |  | Name | Technical definition | Name | Technical definition |  |  |
-|  |  |  |  |  |  |  |  |
+| 27 | VC Issuer | Issue Verifiable Credential. | Currently underinvestigation |  |  |  |  |
 | 28 | Contract Consumption Service | Contract Consumption APIPOST /contract/offers/search - Request an offering from a providerPOST /contract/negotiation/start- Request contract negotiation for a specific assetGET /contract/negotiation/ status/{id} - Receive the Status of contract negotiationGET /transfer/status/{id} - Get the transfer process statusPOST /transfer/start - Initiate a new transfer process | https:// code.europa. eu/simpl/ simpl-open/ development/data1/ contract- consumption-be/-/blob/ develop/ openapi/ openapi- v1.yaml |  |  | yes | yes |
-
-| # | Component | Sync APIs | Async APIs | Mon itori ng Inte grati on (yes/no) | APIGuid elin es Pha se 1 Com plia ncy |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| # | Component | Sync APIs | Async APIs | Mon itori ng Inte grati on (yes/no) | APIGuid elin es Pha se 1 Com plia ncy |  |  |
 |  |  | Name | Technical definition | Name | Technical definition |  |  |
 | 29 | Notification Service |  |  | Notification Service APINotificationMessage | https:// code.europa. eu/simpl/ simpl-open/ development/contract- billing/ notification- service/-/ blob/ develop/ docs/ asyncApi/ asyncapi.ya ml? ref_type=hea ds |  |  |
-
-| # | Component | Sync APIs | Async APIs | Mon itori ng Inte grati on (yes/no) | APIGuid elin es Pha se 1 Com plia ncy |  |  |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| # | Component | Sync APIs | Async APIs | Mon itori ng Inte grati on (yes/no) | APIGuid elin es Pha se 1 Com plia ncy |  |  |
 |  |  | Name | Technical definition | Name | Technical definition |  |  |
 | 30 | Tier 2 Gateway | NA/ - this is an API gateway and does not implement any API. |  | Tier 2 Gateway Async APIConsumed EventscredentialUpdatedEvent: The agent's credential has been updated or removedProduced EventsNone | https:// code.europa. eu/simpl/ simpl-open/ development/iaa/ common/-/ blob/ develop/ simpl-api- iaa/src/ main/ resources/ asyncapi/ tier2gateway/v1/ asyncapi.ya ml? ref_type=hea ds |  |  |
 
@@ -3165,7 +2990,7 @@ Handles the onboarding of a new participant in the Data Space.
 - **Description:** Represent the allowed MIME types for onboarding
     request documents.
 
-- ######## Attributes
+- Attributes
 
   - **id:** the identifier of the MIME type.
 
@@ -3180,7 +3005,7 @@ Handles the onboarding of a new participant in the Data Space.
 - **Description:** The participant type is related to an onboarding
     procedure template.
 
-- ######## Attributes
+- Attributes
 
   - **id:** The identifier of the participant type.
 
@@ -3194,7 +3019,7 @@ Handles the onboarding of a new participant in the Data Space.
     the document template, it defines the information that has to be
     filled out by the applicant.
 
-- ######## Attributes
+- Attributes
 
   - **id:** The template identifier
 
@@ -3222,7 +3047,7 @@ Handles the onboarding of a new participant in the Data Space.
 - **Description:** The mapping between the onboarding procedure
     template and the dataspace identity attributes.
 
-- ######## Attributes:
+- Attributes:
 
   - **onboarding\_procedure\_template\_id**: the identifier of the
         onboarding procedure template. References to
@@ -3236,7 +3061,7 @@ Handles the onboarding of a new participant in the Data Space.
 - **Description:** The information related to a document that has to
     be uploaded.
 
-- ######## Attributes:
+- Attributes:
 
   - **id**: The template identifier.
 
@@ -3256,7 +3081,7 @@ Handles the onboarding of a new participant in the Data Space.
 - **Description:** The information regarding the applicant who opens
     an onboarding request.
 
-- ######## Attributes:
+- Attributes:
 
   - **id:** The identifier of the applicant
 
@@ -3590,7 +3415,7 @@ TierOnePublicKey
 - **Description:** Contains the tier 1 public key (Keycloak public
     key) used by the participant Keycloak to sign user tier1 JWTs.
 
-- ######## Attributes:
+- Attributes:
 
   - **id**: The id of the participant. References the
         **Participant** entity.
