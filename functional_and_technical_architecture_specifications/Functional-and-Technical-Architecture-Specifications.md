@@ -950,20 +950,9 @@ Simpl-Open is designed using a combination of the following architecture pattern
 
 | Pattern | Short Description |
 | --- | --- |
-| Pattern | Short Description |
-| Microser | Breaks down applications into small, independently deployable services. Each service |
-| vices | focuses on a specific business capability and communicates via APIs, enhancing flexibility |
-| architect | and scalability. |
-| ure |  |
-| Event- | Components communicate by producing and reacting to events, promoting loose coupling |
-| driven | and scalability. This pattern enhances responsiveness and supports real-time processing. |
-| architect |  |
-| ure |  |
-
-| Pattern | Short Description |
-| --- | --- |
-| Pattern | Short Description |
-| Asynchro unous communi cation | Allows components to interact without waiting for immediate responses. Improves system performance, decoupling, and scalability by enabling non-blocking interactions, typically using queues or background workers. |
+| Microservices architecture | Breaks down applications into small, independently deployable services. Each service focuses on a specific business capability and communicates via APIs, enhancing flexibility and scalability. |
+| Event-driven architecture | Components communicate by producing and reacting to events, promoting loose coupling and scalability. This pattern enhances responsiveness and supports real-time processing. |
+| Asynchrounous communication | Allows components to interact without waiting for immediate responses. Improves system performance, decoupling, and scalability by enabling non-blocking interactions, typically using queues or background workers. |
 | Statelessdesign | Ensures each request is independent and self-contained, avoiding reliance on stored session data. Improves scalability, simplifies fault tolerance, and supports load balancing. |
 | Least privilege | Grants each user or service only the minimum level of access required to perform its tasks. This limits potential damage in the event of a breach and reduces the attack surface. |
 | Defence in depth | Applies multiple layers of security controls throughout the system. If one layer is compromised, others still provide protection, improving the overall resilience of the system. |
@@ -976,36 +965,26 @@ Simpl-Open is designed using a combination of the following architecture pattern
 
 ####  6.4.1. <a name='Assumptions'></a>Assumptions
 
-| I D | Topic | Assumptions |
+| ID | Topic | Assumptions |
 | --- | --- | --- |
-| I D | Topic | Assumptions |
-| A S M-01 | Data Space data management (downloading data vs using it) | Infrastructure provider is a mandatory intermediary to enable security of data processing.It is the responsibility of the infrastructure provider to setup access control on the provisioned infrastructure tenant for the consumer.It is the responsibility of the data provider to setup policy enforcement measures (e.g. restricting download) on the infrastructure tenant for the consumer.In the case where data from the data provider is downloaded directly by the consumer (without an infrastructure provider involved), then the "technical enforcement" is replaced by a "legal enforcement". |
-| A S M-02 | Possible data sharing scenarios | The following scenarios to share data exist:Simple Data Download:Data Provider is willing to offer the possibility of downloading the dataset tothe consumer.The contract will create some legally binding usage policies. → supported by Simpl-Open.The data/app provider offers one, or a bundle of infrastructure instances that host both the data, and the application that can process the data. The consumer still has the possibility of downloading the data, but the contract may prevent it or put limitations/usage policies on it. → currently not in scope (but could be implemented in the future).The data/app provider offers a bundle of infrastructure instances that host the data and the application that process the data separately. The access will be provided only to the application (or the infra instance that hosts the application). The consumer cannot access the data, and as part of the contract they shouldn't even try. → supported by Simpl-Open.Compute to Data or loading the data in confidential memory enclaves (such as Intel SGX). An advanced version of Scenario 3, with more technical complexities. → currently not in scope (but could be implemented in the future). |
-| A S M-03 | Actors with multiple participant roles | One agent per participant role (i.e. multiple agents required if a participant plays multiple roles in the Data Space).One standard deployment script per type of participant will be provided. |
-
-| I D | Topic | Assumptions |
-| --- | --- | --- |
-| I D | Topic | Assumptions |
-| A S M-04 | Distinction between Certificate/ Credentials | There is a clear distinction between credentials for securing the Data Space (Tier 1 and 2 IAA) and the credentials for signing SDs and contracts (legally binding signature). |
-| A S M-05 | Data sharing connector | A connector agnostic "Asset Manager" will be developed, which can access different storage types and handle the data transfer. Currently, existing plugins of the EDC connector are used (such as the S3 object storage extension, that can handle access management and data transfer, in case of contracting). The asset manager will be a module of the agents.The combination of the connector (any) and the asset manager will be a partof the agents, for example the consumer and the provider agent. |
-| A S M-06 | Contract signature | Currently, only a simple signature is used (not a legally valid one). |
-| A S M-07 | Usage of a Data Space connector | Any communication/transfer between agents will be done via Data Space connectors. They are responsible to implement the 3 aspects of the Data Space Protocol (DSP):registering and requesting service offerings in/from the catalogue;negotiation of a contract;enabling consumption of service offerings. |
-| A S M-08 | Storage attached to VMs and containers | It is assumed that VMs and containers always have an attached storage. |
-| A S M-09 | Type of storage supported | It is assumed that Simpl-Open only supports natively S3-compliant storage but is extensible to support other storages (offering an API). |
-
-| I D | Topic | Assumptions |
-| --- | --- | --- |
-| I D | Topic | Assumptions |
-| A S M-10 | Deployment and termination of built-in applications | It is assumed that the application is always deployed and terminated together with the infrastructure resource as part of deployment script. |
-| A S M-11 | Type of built-in application deployment supported | It is assumed that Simpl-Open only supports natively applications deployed on Kubernetes but is extensible to support other platforms (offering an API). |
-| A S M-12 | Supported infrastructure resources | It is assumed that Simpl-Open only supports natively:S3-compliant storageKubernetes containers platformVMWare virtual machinesbut is extensible to support other platforms (offering an API). |
+| AS M-01 | Data Space data management (downloading data vs using it) | Infrastructure provider is a mandatory intermediary to enable security of data processing.It is the responsibility of the infrastructure provider to setup access control on the provisioned infrastructure tenant for the consumer.It is the responsibility of the data provider to setup policy enforcement measures (e.g. restricting download) on the infrastructure tenant for the consumer.In the case where data from the data provider is downloaded directly by the consumer (without an infrastructure provider involved), then the "technical enforcement" is replaced by a "legal enforcement". |
+| AS M-02 | Possible data sharing scenarios | The following scenarios to share data exist:Simple Data Download:Data Provider is willing to offer the possibility of downloading the dataset tothe consumer.The contract will create some legally binding usage policies. → supported by Simpl-Open.The data/app provider offers one, or a bundle of infrastructure instances that host both the data, and the application that can process the data. The consumer still has the possibility of downloading the data, but the contract may prevent it or put limitations/usage policies on it. → currently not in scope (but could be implemented in the future).The data/app provider offers a bundle of infrastructure instances that host the data and the application that process the data separately. The access will be provided only to the application (or the infra instance that hosts the application). The consumer cannot access the data, and as part of the contract they shouldn't even try. → supported by Simpl-Open.Compute to Data or loading the data in confidential memory enclaves (such as Intel SGX). An advanced version of Scenario 3, with more technical complexities. → currently not in scope (but could be implemented in the future). |
+| AS M-03 | Actors with multiple participant roles | One agent per participant role (i.e. multiple agents required if a participant plays multiple roles in the Data Space).One standard deployment script per type of participant will be provided. |
+| AS M-04 | Distinction between Certificate/ Credentials | There is a clear distinction between credentials for securing the Data Space (Tier 1 and 2 IAA) and the credentials for signing SDs and contracts (legally binding signature). |
+| AS M-05 | Data sharing connector | A connector agnostic "Asset Manager" will be developed, which can access different storage types and handle the data transfer. Currently, existing plugins of the EDC connector are used (such as the S3 object storage extension, that can handle access management and data transfer, in case of contracting). The asset manager will be a module of the agents.The combination of the connector (any) and the asset manager will be a partof the agents, for example the consumer and the provider agent. |
+| AS M-06 | Contract signature | Currently, only a simple signature is used (not a legally valid one). |
+| AS M-07 | Usage of a Data Space connector | Any communication/transfer between agents will be done via Data Space connectors. They are responsible to implement the 3 aspects of the Data Space Protocol (DSP):registering and requesting service offerings in/from the catalogue;negotiation of a contract;enabling consumption of service offerings. |
+| AS M-08 | Storage attached to VMs and containers | It is assumed that VMs and containers always have an attached storage. |
+| AS M-09 | Type of storage supported | It is assumed that Simpl-Open only supports natively S3-compliant storage but is extensible to support other storages (offering an API). |
+| AS M-10 | Deployment and termination of built-in applications | It is assumed that the application is always deployed and terminated together with the infrastructure resource as part of deployment script. |
+| AS M-11 | Type of built-in application deployment supported | It is assumed that Simpl-Open only supports natively applications deployed on Kubernetes but is extensible to support other platforms (offering an API). |
+| AS M-12 | Supported infrastructure resources | It is assumed that Simpl-Open only supports natively:S3-compliant storageKubernetes containers platformVMWare virtual machinesbut is extensible to support other platforms (offering an API). |
 
 ####  6.4.2. <a name='ArchitectureDecisionsRecordADR'></a>Architecture Decisions Record (ADR)
 
-| I D | Ti tle | Context | Decision | Consequence | Date | Dec isi on Mak er |
+| ID | Title | Context | Decision | Consequence | Date | Decision Maker |
 | --- | --- | --- | --- | --- | --- | --- |
-| I D | Ti tle | Context | Decision | Consequence | Date | Dec isi on Mak er |
-| A D R-01 | AP IGu ide lin es | One of the base principles of Simpl is interoperability, and in this respect, REST API guidelines should be established. | The decision is to use :the BelgIF API Guidelines10 but be pragmatic about it and only address the most important guidelines which have been documented in the APIs section of this document. | The guidelines should be implemented for each custom- built component in Simpl-Open. | 29Nov 2024 | DGCo nn ect |
+| AD R-01 | AP IGu ide lin es | One of the base principles of Simpl is interoperability, and in this respect, REST API guidelines should be established. | The decision is to use :the BelgIF API Guidelines10 but be pragmatic about it and only address the most important guidelines which have been documented in the APIs section of this document. | The guidelines should be implemented for each custom- built component in Simpl-Open. | 29Nov 2024 | DGCo nn ect |
 |  |  |  | these guidelines are compliant with the European Interoperability Framework (EIF), which promotes Interoperability (one of the core Simpl- Open principles). |  |  |  |
 |  |  |  | OWASP Security cheat sheet11 and the OWASP API Security project12 |  |  |  |
 |  |  |  | these additional guidelines will promote Security (another of the core Simpl-Open principles). |  |  |  |
