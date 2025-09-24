@@ -2726,62 +2726,23 @@ The '***Monitoring Integration***' column indicted if an API endpoint emits busi
 
 The Simpl-Open UX/UI Style Guide can be found in the Simpl Contributions Code of Conduct & Guidelines.
 
-| # | Compo nent | StaticView | Description | Functionalities |
-| --- | --- | --- | --- | --- |
-| # | Compo nent | StaticView | Description | Functionalities |
-| A | User &amp; Roles | ACV -Domain 1 -Onboard ing &amp; IAA2425 | IAA frontend that allows to manage participant local users, assign roles to user and assign identity attributes to roles. | See the list of the users in the agent;List the roles defined for the agent (both Participant and Governance Authority);List the local copy of identity attributes of the Data Space. |
-| B | Onboar ding | ACV -Domain 1 -Onboard ing &amp; IAA2627 | IAA frontend that allows Participant and Governance Authority representatives to manage the onboarding requests of new participants in the Governance Authority agent. | Governance Authority RepresentativeManage onboarding procedure templates along with document templates;Approve or reject an onboarding request;Request new documents on an open onboarding request;Add comments to an Onboarding Request.Participant RepresentativeCreating temporary credentials for a dataspace applicant;Open a new onboarding request;Add comments to an onboarding request;Upload documents along with an onboarding request;Submit an onboarding request for review; Upload a participant public key; Download participant credentials. |
-
-| # | Compo nent | StaticView | Description | Functionalities |
-| --- | --- | --- | --- | --- |
-| # | Compo nent | StaticView | Description | Functionalities |
-| C | Security Attribut es Provide r | ACV -Domain 1 -Onboard ing &amp; IAA2829 | IAA frontend component that allows a Governance Authority representative to manage the security attributes of a data space. | Create identity attributes for the Data Space; Assign identity attributes to a participant type (Consumer or Producer);Unassign identity attributes to a participant type. |
-| D | Identity Provide r | ACV -Domain 1 -Onboard ing &amp; IAA3031 | N/A - not part of the current release. |  |
-| E | Particip ant Utility | ACV -Domain 1 -Onboard ing &amp; IAA3233 | IAA frontend that allows the management of credentials Participant Agent. It allows a Participant Representative to generate Keypairs and install credentials to complete the onboarding process. | Create a Keypair;Upload a locally generated Keypair;Upload the credential provided by the Governance Authority at the end of the onboarding process. |
-
 | # | Component | StaticView | Description | Functionalities |
 | --- | --- | --- | --- | --- |
-| # | Compo nent | StaticView | Description | Functionalities |
-| F | Catalog ue Client Applica tion | ACV -Domain 2 -Publish and consum e resource s3435 | The Catalogue Client Application is the primary interface through which users interact with the Catalogue. It presents searchfields and options to users, which in case of advanced search are defined by the schema. | Quick Search:put a number of search terms into the barclick on "Search" to receive the resultsAdvanced SearchSelect the Schema to search forFill out the properties that you want to search on |
-
-| # | Compo nent | StaticView | Description | Functionalities |
-| --- | --- | --- | --- | --- |
-| # | Compo nent | StaticView | Description | Functionalities |
+| A | User &amp; Roles | ACV -Domain 1 -Onboard ing &amp; IAA2425 | IAA frontend that allows to manage participant local users, assign roles to user and assign identity attributes to roles. | See the list of the users in the agent;List the roles defined for the agent (both Participant and Governance Authority);List the local copy of identity attributes of the Data Space. |
+| B | Onboar ding | ACV -Domain 1 -Onboard ing &amp; IAA2627 | IAA frontend that allows Participant and Governance Authority representatives to manage the onboarding requests of new participants in the Governance Authority agent. | Governance Authority RepresentativeManage onboarding procedure templates along with document templates;Approve or reject an onboarding request;Request new documents on an open onboarding request;Add comments to an Onboarding Request.Participant RepresentativeCreating temporary credentials for a dataspace applicant;Open a new onboarding request;Add comments to an onboarding request;Upload documents along with an onboarding request;Submit an onboarding request for review; Upload a participant public key; Download participant credentials. |
+| C | Security Attributes Provider | ACV-Domain 1-Onboard ing &amp; IAA2829 | IAA frontend component that allows a Governance Authority representative to manage the security attributes of a data space. | Create identity attributes for the Data Space; Assign identity attributes to a participant type (Consumer or Producer);Unassign identity attributes to a participant type. |
+| D | Identity Provider | ACV-Domain 1-Onboarding &amp; IAA3031 | N/A - not part of the current release. |  |
+| E | Participant Utility | ACV-Domain 1-Onboard ing &amp; IAA3233 | IAA frontend that allows the management of credentials Participant Agent. It allows a Participant Representative to generate Keypairs and install credentials to complete the onboarding process. | Create a Keypair;Upload a locally generated Keypair;Upload the credential provided by the Governance Authority at the end of the onboarding process. |
+| F | Catalogue ClientApplication | ACV-Domain 2-Publish and consumeresource s3435 | The Catalogue Client Application is the primary interface through which users interact with the Catalogue. It presents searchfields and options to users, which in case of advanced search are defined by the schema. | Quick Search:put a number of search terms into the barclick on "Search" to receive the resultsAdvanced SearchSelect the Schema to search forFill out the properties that you want to search on |
 |  |  |  |  | Click on "Search" to receive the resultsData ConsumptionSearch for a valid document (see above)Click on the "More details" button to enable the "Request resource" buttonClick on the "Request resource" buttonA contract offer will appear after a short loading period |
-
-| # | Compo nent | StaticView | Description | Functionalities |
-| --- | --- | --- | --- | --- |
-| # | Compo nent | StaticView | Description | Functionalities |
 |  |  |  |  | Clicking "Decline" will close the modalClicking "Accept" will start the contract negotiation and will redirect to the contract negotiation status pageThe page refreshes every 3 seconds automatically to retrieve a new status until the status is "FINALIZED". It stops auto-refresh after that. You can also manually refresh the page to refresh the status.When the status is "FINALIZED" the "Start Transfer" button will appear.Clicking "Start transfer" will open a modal and it'll display the required data destination fields depending on resource type. For data offerings, this form will pop-up:Fill out the fields one-by-one, then scroll down to the bottom of the form and click the "Start Transfer" button:You'll be redirected to the transfer process status page: |
-
-| # | Compo nent | StaticView | Description | Functionalities |
-| --- | --- | --- | --- | --- |
 | # | Compo nent | StaticView | Description | Functionalities |
 |  |  |  |  | The page refreshes every 3 seconds automatically until the "DEPROVISIONED" or "TERMINATED" state is reached. The page can also be manually refreshed. |
-
-| # | Compo nent | StaticView | Description | Functionalities |
-| --- | --- | --- | --- | --- |
-| # | Compo nent | StaticView | Description | Functionalities |
 | G | SDTooling | ACV -Domain 2 -Publish and consum e resource s3637 | Frontend with the forms for the provider to create Self-Descriptions. Written in Angular and NodeJS. The result is a SD in the form of a JSON-LDdocument that can be uploaded to the catalogue. | Select Schema for the SD to createFill out the generated form with all mandatory propertiesPublish the SD to the catalogue on the Governance Authority |
-
-| # | Compo nent | StaticView | Description | Functionalities |
-| --- | --- | --- | --- | --- |
-| # | Compo nent | StaticView | Description | Functionalities |
 | H | Schem a Manag ement UI | ACV -Domain 2 -Publish and consum e resource s3839 | N/A - not part of the current release. |  |
 | I | Vocabu lary Manag ement UI | ACV -Domain 2 -Publish and consum e resource s4041 | N/A - not part of the current release. |  |
-
-| # | Compo nent | StaticView | Description | Functionalities |
-| --- | --- | --- | --- | --- |
-| # | Compo nent | StaticView | Description | Functionalities |
 | J | Infrastr ucture Deploy ment Script Manag ement UI | ACV -Domain 2 -Publish and consum e resource s4243 | User Interface for adding and removing (invalidating) the Deployment Scripts, that can provision infrastructure resources and/or deploy applications. The UI also allows the addition of Post- Configuration script associated with a Deployment Script. | List Deployment Scripts, by accessing the "Deployment Scripts" menuAdd/Upload a Deployment Script, by clicking the "+ Add Script +" button |
-
-| # | Compo nent | StaticView | Description | Functionalities |
-| --- | --- | --- | --- | --- |
-| # | Compo nent | StaticView | Description | Functionalities |
 |  |  |  |  | Deployment Script details, by clicking the "Properties" iconDownload Script, by clicking the "Download" iconInactivate a Deployment Script, by clicking the "Trash" icon |
-
-| # | Compo nent | StaticView | Description | Functionalities |
-| --- | --- | --- | --- | --- |
 | # | Compo nent | StaticView | Description | Functionalities |
 |  |  |  |  | Adding a Post Configuration, by clicking on "Add Config File" buttonList of Decommissioned resources, by accessing the "Contracts" menuDecommissioning a cloud resource, by clicking the "Decommission" button |
 
