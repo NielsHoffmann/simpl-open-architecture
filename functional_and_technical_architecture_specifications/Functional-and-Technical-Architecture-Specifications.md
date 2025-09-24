@@ -4904,7 +4904,7 @@ The tier 1 credential consists of an OpenID Connect (OAuth 2.0) [AccessToken](ht
 
 The client roles is an array containing the list of roles assigned to the end user through the functionalities of the **User & Roles** component:
 
-: \[ "NOTARY", "ONBOARDER\_M"\]
+client-roles: \[ "NOTARY", "ONBOARDER\_M"\]
 
 this will also be included in every tier 1 access token with the claim name "**client-roles**" of the JWT ([rfc7519](https://datatracker.ietf.org/doc/html/rfc7519)<sup>91</sup>)
 
@@ -4932,9 +4932,7 @@ this will also be included in every tier 1 access token with the claim name "**c
 
 Participant identity attributes are used to enable the specification of access to a subset of functionalities for a participant. In the context of Tier 2 communication, the presence of Identity Attributes ensures ABAC compliance. Specifically, services provided by dataspace participants to other participants can be protected by one or more Attributes.
 
-A subset of those attributes can be assigned to Tier 1 roles (see Tier 1 User Roles) meaning that every end
-
-user belonging to this role owns it and is represented as in the following example;
+A subset of those attributes can be assigned to Tier 1 roles (see Tier 1 User Roles) meaning that every end user belonging to this role owns it and is represented as in the following example;
 
 1. <https://datatracker.ietf.org/doc/html/rfc7519>
 
@@ -5051,23 +5049,21 @@ Two important properties can be used in the definition of Identity attributes:
 
 **IsRight**: if **true** means that the identity attribute should be considered as a special centralised right. Here is the updated list of Identity Attributes that are used inside Simpl-Open:
 
-| Human Readable Attribute Name | Identity Attribute Value | Descripti on | Built- in | Assig nable | IsRi ght | Id Compo nent | Compone nt &amp; Endpoint | Location of configurati on |
+| Human Readable Attribute Name | Identity Attribute Value | Description | Built-in | Assignable | IsRight | Id Component | Component &amp; Endpoint | Location of configuration |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Human Readable Attribute Name | Identity Attribute Value | Descripti on | Built- in | Assig nable | IsRi ght | Id Compo nent | Compone nt &amp; Endpoint | Location of configurati on |
-| Consumer | CONSUMER | Identity attribute used for tagging an end user able to act as a user of a data consume r participa nt (can start contract and transfer process) | true | true | fals e |  | Should be put intier2-gateway configurati on within GA agentas ABAC configurati on | tier1- gateway→ spring- configmap.y aml |
-| Data Provider | DATA_PROVIDER | Identity attribute used to tag the data provider | true | false | fals e |  | Should be put intier2-gateway configurati on within GA agentas ABAC configurati on | tier1- gateway→ spring- configmap.y aml |
-| Applicati on Provider | APP_PROVIDER | Identity attribute used to tag the applicatio n provider | true | false | fals e |  | Should be put intier2-gateway configurati on within GA agentas ABAC configurati on | tier1- gateway→ spring- configmap.y aml |
-| Infrastruc ture Provider | INFRA_PROVIDER | Identity attribute used to tag the infrastruc ture provider | true | false | fals e |  | Should be put intier2-gateway configurati on within GA agentas ABAC configurati on | tier1- gateway→ spring- configmap.y aml |
-| Data Provider Publisher | DATA_PROVIDER_PUB LISHER | Identity attribute needed for publishin g Data Catalogu e | true | true | true |  | Should be put intier2-gateway configurati on within GA agentas ABAC configurati on | tier1- gateway→ spring- configmap.y aml |
-| Applicati on Provider Publisher | APP_PROVIDER_PUBLI SHER | Identity attribute needed for publishin g Applicati on Catalogu e | true | true | true |  | Should be put intier2-gateway configurati on within GA agentas ABAC configurati on | tier1- gateway→ spring- configmap.y aml |
-| Infrastruc ture Provider Publisher | INFRA_PROVIDER_PUB LISHER | Identity attribute needed for publishin g Infrastruc ture | true | true | true |  | Should be put intier2-gateway configurati on within GA agentas ABAC configurati on | tier1- gateway→ spring- configmap.y aml |
-| Data searcher | DATA_SEARCHER | Identity Attribute s used for tagging an end user able to act only as a searcher in the catalogu e, but he can't start a contract negotiati on or transfer process | true | true | true |  | Should be put intier2-gateway configurati on within GA agentas ABAC configurati on | tier1- gateway→ spring- configmap.y aml |
+| Consumer | CONSUMER | Identity attribute used for tagging an end user able to act as a user of a data consumer participant (can start contract and transfer process) | true | true | false |  | Should be put intier2-gateway configuration within GA agentas ABAC configuration | tier1- gateway→ spring- configmap.y aml |
+| Data Provider | DATA_PROVIDER | Identity attribute used to tag the data provider | true | false | false |  | Should be put intier2-gateway configuration within GA agentas ABAC configuration | tier1- gateway→ spring- configmap.yaml |
+| Application Provider | APP_PROVIDER | Identity attribute used to tag the application provider | true | false | false |  | Should be put intier2-gateway configuration within GA agentas ABAC configuration | tier1- gateway→ spring- configmap.yaml |
+| Infrastructure Provider | INFRA_PROVIDER | Identity attribute used to tag the infrastructure provider | true | false | false |  | Should be put intier2-gateway configuration within GA agentas ABAC configuration | tier1- gateway→ spring- configmap.yaml |
+| Data Provider Publisher | DATA_PROVIDER_PUBLISHER | Identity attribute needed for publishing Data Catalogue | true | true | true |  | Should be put intier2-gateway configurati on within GA agentas ABAC configuration | tier1- gateway→ spring- configmap.yaml |
+| Application Provider Publisher | APP_PROVIDER_PUBLISHER | Identity attribute needed for publishing Application Catalogue | true | true | true |  | Should be put intier2-gateway configuration within GA agentas ABAC configuration | tier1- gateway→ spring- configmap.yaml |
+| Infrastructure Provider Publisher | INFRA_PROVIDER_PUBLISHER | Identity attribute needed for publishing Infrastructure | true | true | true |  | Should be put intier2-gateway configuration within GA agentas ABAC configuration | tier1- gateway→ spring- configmap.yaml |
+| Data searcher | DATA_SEARCHER | Identity Attributes used for tagging an end user able to act only as a searcher in the catalogue, but he can't start a contract negotiation or transfer process | true | true | true |  | Should be put intier2-gateway configuration within GA agentas ABAC configuration | tier1- gateway→ spring- configmap.yaml |
 
 Built-in identity attributes will be available by default in every Simpl-Open dataspace and cannot be modified by the Governance Authority. The Governance Authority can add custom (not built-in) identity attributes based on specific needs. For **example**, if a Governance Authority needs to define access levels to resources, they could introduce three new identity attributes such as:
 
 | Human Readable Attribute Name | Identity Attribute Value | Description | Built-in | Assignable | IsRight |
 | --- | --- | --- | --- | --- | --- |
-| Human Readable Attribute Name | Identity Attribute Value | Description | Built-in | Assignable | IsRight |
 | Basic Access Level | ACCESS_LEVEL_BAS IC | Basic Access Level | false | true | true |
 | Medium Access Level | ACCESS_LEVEL_ME DIUM | Medium AccessLevel | false | true | true |
 | Full Access Level | ACCESS_LEVEL_FUL L | Full Access Level | false | true | true |
