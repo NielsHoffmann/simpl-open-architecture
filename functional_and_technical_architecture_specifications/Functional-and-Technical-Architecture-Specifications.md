@@ -4096,8 +4096,6 @@ This perspective illustrates the interactions and the flows between all the tech
 
 ##### Applicant Onboarding Request Submission
 
-![](./media/image94.png)
-
 ```mermaid
 sequenceDiagram
 actor applicant as Applicant
@@ -4149,8 +4147,6 @@ end
 ```
 
 ##### Governance Authority Onboarding Review
-
-![](./media/image95.png)
 
 ```mermaid
 sequenceDiagram
@@ -4207,8 +4203,6 @@ end
 ```
 
 ##### Applicant installs credentials
-
-![](./media/image96.png)
 
 ```mermaid
 sequenceDiagram
