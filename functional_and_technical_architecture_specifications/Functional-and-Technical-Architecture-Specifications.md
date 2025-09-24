@@ -38,156 +38,157 @@
 		* 6.4.2. [Architecture Decisions Record (ADR)](#ArchitectureDecisionsRecordADR)
 * 7. [Actors](#Actors)
 * 8. [Simpl-Open Functional Architecture](#Simpl-OpenFunctionalArchitecture)
-	* 8.1. [ACV - Domain 1 - Onboarding & IAA](#ACV-Domain1-OnboardingIAA)
-		* 8.1.1. [Onboarding](#Onboarding)
-		* 8.1.2. [Identity Provider](#IdentityProvider)
-		* 8.1.3. [Security Attributes Provider](#SecurityAttributesProvider)
-		* 8.1.4. [User & Roles](#UserRoles)
-		* 8.1.5. [Tier 1 Authentication Provider](#Tier1AuthenticationProvider)
-		* 8.1.6. [Tier 2 Authentication Provider](#Tier2AuthenticationProvider)
-		* 8.1.7. [Credentials Database/Vault](#CredentialsDatabaseVault)
-		* 8.1.8. [Authorisation](#Authorisation)
-		* 8.1.9. [Document Validation Service](#DocumentValidationService)
-		* 8.1.10. [ACV Dynamic - BP 03A – Onboarding of a new data space Participant - Providers (data - application - infrastructure) & Consumers](#ACVDynamic-BP03AOnboardingofanewdataspaceParticipant-Providersdata-application-infrastructureConsumers)
-		* 8.1.11. [ACV Dynamic - BP 03B – Onboarding of a new data space - Participant End-User](#ACVDynamic-BP03BOnboardingofanewdataspace-ParticipantEnd-User)
-	* 8.2. [ACV - Domain 2 - Publish and consume resources](#ACV-Domain2-Publishandconsumeresources)
-		* 8.2.1. [Schema Management](#SchemaManagement)
-		* 8.2.2. [Schema Registry](#SchemaRegistry)
-		* 8.2.3. [Catalogue](#Catalogue)
-		* 8.2.4. [Query Mapper Adapter](#QueryMapperAdapter)
-		* 8.2.5. [Policy Filter Service](#PolicyFilterService)
-		* 8.2.6. [Message Broker](#MessageBroker)
-		* 8.2.7. [SD Tooling](#SDTooling)
-		* 8.2.8. [Validation BE](#ValidationBE)
-		* 8.2.9. [Policy Template Datastore](#PolicyTemplateDatastore)
-		* 8.2.10. [Contract Template Datastore](#ContractTemplateDatastore)
-		* 8.2.11. [Signer Service](#SignerService)
-		* 8.2.12. [Contract Consumption Adapter](#ContractConsumptionAdapter)
-		* 8.2.13. [EDC Connector Adapter](#EDCConnectorAdapter)
-		* 8.2.14. [Connector](#Connector-1)
-		* 8.2.15. [Contract Manager (Orchestrator and Backend)](#ContractManagerOrchestratorandBackend)
-		* 8.2.16. [Verifiable Credentials Issuer (VC Issuer)](#VerifiableCredentialsIssuerVCIssuer)
-		* 8.2.17. [Wallet](#Wallet)
-		* 8.2.18. [Triggering Module](#TriggeringModule)
-		* 8.2.19. [Infrastructure Provisioner](#InfrastructureProvisioner)
-		* 8.2.20. [Infrastructure Provider Storage](#InfrastructureProviderStorage)
-		* 8.2.21. [ACV Dynamic - BP 05B - Provider manages resource descriptions](#ACVDynamic-BP05B-Providermanagesresourcedescriptions)
-		* 8.2.22. [ACV Dynamic - BP 06 – Consumer searches resources in data space catalogues](#ACVDynamic-BP06Consumersearchesresourcesindataspacecatalogues)
-		* 8.2.23. [ACV Dynamic - BP 07 - Consumer and Provider establish a usage contract for selected catalogue items](#ACVDynamic-BP07-ConsumerandProviderestablishausagecontractforselectedcatalogueitems)
-		* 8.2.24. [ACV Dynamic - BP 08 - Consumer consumes an infrastructure resource from a Provider](#ACVDynamic-BP08-ConsumerconsumesaninfrastructureresourcefromaProvider)
-		* 8.2.25. [ACV Dynamic - BP 09A - Consumer consumes a data resource from a Provider](#ACVDynamic-BP09A-ConsumerconsumesadataresourcefromaProvider)
-		* 8.2.26. [ACV Dynamic - BP 09B - Consumer receives a data processing service on a data resource via an application](#ACVDynamic-BP09B-Consumerreceivesadataprocessingserviceonadataresourceviaanapplication)
-	* 8.3. [ACV - Domain 3 - Management/Operation of Data Space](#ACV-Domain3-ManagementOperationofDataSpace)
-		* 8.3.1. [Simpl-Open Application Component](#Simpl-OpenApplicationComponent)
-		* 8.3.2. [Platform API](#PlatformAPI)
-		* 8.3.3. [Monitoring Service](#MonitoringService)
-		* 8.3.4. [Log Collection Agent](#LogCollectionAgent)
-		* 8.3.5. [Log Ingestion Pipeline](#LogIngestionPipeline)
-		* 8.3.6. [Infrastructure Metrics Collection Agent](#InfrastructureMetricsCollectionAgent)
-		* 8.3.7. [Logs Repository](#LogsRepository)
-		* 8.3.8. [Monitoring Space](#MonitoringSpace)
-		* 8.3.9. [Logs Visualisation](#LogsVisualisation)
-		* 8.3.10. [Reporting](#Reporting)
-		* 8.3.11. [Alert Manager](#AlertManager)
-		* 8.3.12. [Health Checks](#HealthChecks)
-		* 8.3.13. [Application Tracing](#ApplicationTracing)
-	* 8.4. [ACV Dynamic - WF 12B - Local Node Logging and Monitoring](#ACVDynamic-WF12B-LocalNodeLoggingandMonitoring)
-* 9. [Interfaces](#Interfaces)
-	* 9.1. [APIs](#APIs)
-		* 9.1.1. [User Interfaces](#UserInterfaces)
-* 10. [Traceability from the functional architecture](#Traceabilityfromthefunctionalarchitecture)
-* 11. [Open-Source Components Data Model](#Open-SourceComponentsDataModel)
-* 12. [Custom Components Data Model](#CustomComponentsDataModel)
-	* 12.1. [Conceptual Data Model](#ConceptualDataModel)
-		* 12.1.1. [CDM - Domain 1 - Onboarding & IAA](#CDM-Domain1-OnboardingIAA)
-		* 12.1.2. [CDM - Domain 2 - Publish and consume resources](#CDM-Domain2-Publishandconsumeresources)
-	* 12.2. [Logical Data Model](#LogicalDataModel)
-		* 12.2.1. [LDM - Domain 1 - Onboarding & IAA](#LDM-Domain1-OnboardingIAA)
-		* 12.2.2. [LDM - Domain 2 - Publish and consume resources](#LDM-Domain2-Publishandconsumeresources)
-	* 12.3. [Physical Data Model](#PhysicalDataModel)
-		* 12.3.1. [PDM - Domain 1 - Onboarding & IAA](#PDM-Domain1-OnboardingIAA)
-		* 12.3.2. [PDM - Domain 2 - Publish and consume resources](#PDM-Domain2-Publishandconsumeresources)
-* 13. [Technology Components Views](#TechnologyComponentsViews)
-	* 13.1. [TCV - Domain 1 - Onboarding & IAA](#TCV-Domain1-OnboardingIAA)
-		* 13.1.1. [TCV Dynamic - BP 03A - Onboarding of a new data space Participant - Providers (data - application - infrastructure) & Consumers](#TCVDynamic-BP03A-OnboardingofanewdataspaceParticipant-Providersdata-application-infrastructureConsumers)
-		* 13.1.2. [TCV Dynamic - BP 03B - Onboarding of a new data space - Participant End- User](#TCVDynamic-BP03B-Onboardingofanewdataspace-ParticipantEnd-User)
-	* 13.2. [TCV - Domain 2 - Publish and consume resources](#TCV-Domain2-Publishandconsumeresources)
-		* 13.2.1. [TCV Dynamic - BP 05B - Provider manages resource descriptions](#TCVDynamic-BP05B-Providermanagesresourcedescriptions)
-		* 13.2.2. [TCV Dynamic - BP 06 - Consumer searches resources in data space catalogues](#TCVDynamic-BP06-Consumersearchesresourcesindataspacecatalogues)
-		* 13.2.3. [TCV Dynamic - BP 07 - Consumer and Provider establish a usage contract for selected catalogue items](#TCVDynamic-BP07-ConsumerandProviderestablishausagecontractforselectedcatalogueitems)
-		* 13.2.4. [TCV Dynamic - BP 08 - Consumer consumes an infrastructure resource from a Provider](#TCVDynamic-BP08-ConsumerconsumesaninfrastructureresourcefromaProvider)
-		* 13.2.5. [TCV Dynamic - BP 09A - Consumer consumes a data resource from a Provider](#TCVDynamic-BP09A-ConsumerconsumesadataresourcefromaProvider)
-		* 13.2.6. [TCV Dynamic - BP 09B - Consumer receives a data processing service on a data resource via an application](#TCVDynamic-BP09B-Consumerreceivesadataprocessingserviceonadataresourceviaanapplication)
-	* 13.3. [TCV - Domain 3 - Management/Operation of Data Space](#TCV-Domain3-ManagementOperationofDataSpace)
-* 14. [Technology Deployment View](#TechnologyDeploymentView)
-* 15. [Technology Open-Source Products](#TechnologyOpen-SourceProducts)
-	* 15.1. [Simpl-Open Technology Roadmap](#Simpl-OpenTechnologyRoadmap)
-	* 15.2. [Simpl-Open Technology Choices](#Simpl-OpenTechnologyChoices)
-* 16. [Detailed Technical Specifications](#DetailedTechnicalSpecifications)
-	* 16.1. [Identification, Authentication & Authorisation](#IdentificationAuthenticationAuthorisation)
-		* 16.1.1. [Tier 1 IAA Components](#Tier1IAAComponents)
-		* 16.1.2. [Tier 1 Credential](#Tier1Credential)
-		* 16.1.3. [Tier 1 User Roles](#Tier1UserRoles)
-		* 16.1.4. [Tier 2 IAA Components](#Tier2IAAComponents)
-		* 16.1.5. [Tier 2 Credential](#Tier2Credential)
-	* 16.2. [Self-Descriptions](#Self-Descriptions)
-		* 16.2.1. [Quality Rules](#QualityRules)
-		* 16.2.2. [Self-Description Tooling](#Self-DescriptionTooling)
-	* 16.3. [Policies](#Policies)
-	* 16.4. [Federated Catalogue](#FederatedCatalogue)
-		* 16.4.1. [Authentication](#Authentication)
-		* 16.4.2. [Graph database](#Graphdatabase)
-		* 16.4.3. [File Store](#FileStore)
-		* 16.4.4. [Metadata Store](#MetadataStore)
-	* 16.5. [Contract](#Contract)
-	* 16.6. [Infrastructure Provisioning](#InfrastructureProvisioning)
-	* 16.7. [Data Sharing](#DataSharing)
-		* 16.7.1. [Consumer pull <sup>151</sup>](#Consumerpullsup151sup)
-		* 16.7.2. [Provider push <sup>152</sup>](#Providerpushsup152sup)
-	* 16.8. [Logging, Monitoring & Reporting](#LoggingMonitoringReporting)
-		* 16.8.1. [Types of logs - Reference model](#Typesoflogs-Referencemodel)
-		* 16.8.2. [Use Cases and Types of Logs](#UseCasesandTypesofLogs)
-		* 16.8.3. [Business Logging & Monitoring](#BusinessLoggingMonitoring)
-		* 16.8.4. [Resource Consumption Logging & Monitoring](#ResourceConsumptionLoggingMonitoring)
-		* 16.8.5. [Reporting](#Reporting-1)
-* 17. [Introduction and Perimeter of Intervention](#IntroductionandPerimeterofIntervention)
-* 18. [DevSecOps Security Architecture related aspects](#DevSecOpsSecurityArchitecturerelatedaspects)
-* 19. [Simpl-Open (Product) Security Architecture](#Simpl-OpenProductSecurityArchitecture)
-	* 19.1. [Functional Security](#FunctionalSecurity)
-	* 19.2. [Technical Security](#TechnicalSecurity)
-		* 19.2.1. [Deployment Consideration](#DeploymentConsideration)
-		* 19.2.2. [Agent-to-Agent Communication - Details](#Agent-to-AgentCommunication-Details)
-		* 19.2.3. [Principles of Operations Security: Technical Accounts for Administration](#PrinciplesofOperationsSecurity:TechnicalAccountsforAdministration)
-* 20. [Overview](#Overview)
-* 21. [Planning and Design of Clusters](#PlanningandDesignofClusters)
-* 22. [Cluster Provisioning and Setup](#ClusterProvisioningandSetup)
-	* 22.1. [Environment Onboarding Process](#EnvironmentOnboardingProcess)
-* 23. [Security and Access Control](#SecurityandAccessControl)
-	* 23.1. [Access Management](#AccessManagement)
-	* 23.2. [Mapping of basic roles](#Mappingofbasicroles)
-	* 23.3. [Security Checks](#SecurityChecks)
-	* 23.4. [Kubernetes best practices](#Kubernetesbestpractices)
-* 24. [Continuous Deployment and GitOps](#ContinuousDeploymentandGitOps)
-	* 24.1. [Architecture](#Architecture)
-	* 24.2. [GitFlow](#GitFlow)
-	* 24.3. [CI/CD Pipeline](#CICDPipeline)
-	* 24.4. [Release Management](#ReleaseManagement)
-	* 24.5. [Helm Charts](#HelmCharts)
-	* 24.6. [Argo CD](#ArgoCD)
-* 25. [Testing](#Testing)
-* 26. [Monitoring and Logging](#MonitoringandLogging)
-* 27. [Backup and restore](#Backupandrestore)
-* 28. [Deprovision of Environments](#DeprovisionofEnvironments)
-	* 28.1. [Step 1: Application Deprovisioning](#Step1:ApplicationDeprovisioning)
-	* 28.2. [Step 2: Infrastructure Deprovisioning](#Step2:InfrastructureDeprovisioning)
-* 29. [Annex 1 - Architecture building blocks](#Annex1-Architecturebuildingblocks)
-	* 29.1. [Integration layer architecture](#Integrationlayerarchitecture-1)
-	* 29.2. [Data layer architecture](#Datalayerarchitecture-1)
-	* 29.3. [Infrastructure layer architecture](#Infrastructurelayerarchitecture-1)
-	* 29.4. [Administration layer architecture](#Administrationlayerarchitecture-1)
-	* 29.5. [Governance layer architecture](#Governancelayerarchitecture-1)
-* 30. [Annex 2 - Mapping between functional requirements and components](#Annex2-Mappingbetweenfunctionalrequirementsandcomponents)
-* 31. [Annex 3 - Non-Functional Requirements](#Annex3-Non-FunctionalRequirements)
+* 9. [Application Components Views](#ApplicationComponentsViews)
+	* 9.1. [ACV - Domain 1 - Onboarding & IAA](#ACV-Domain1-OnboardingIAA)
+		* 9.1.1. [Onboarding](#Onboarding)
+		* 9.1.2. [Identity Provider](#IdentityProvider)
+		* 9.1.3. [Security Attributes Provider](#SecurityAttributesProvider)
+		* 9.1.4. [User & Roles](#UserRoles)
+		* 9.1.5. [Tier 1 Authentication Provider](#Tier1AuthenticationProvider)
+		* 9.1.6. [Tier 2 Authentication Provider](#Tier2AuthenticationProvider)
+		* 9.1.7. [Credentials Database/Vault](#CredentialsDatabaseVault)
+		* 9.1.8. [Authorisation](#Authorisation)
+		* 9.1.9. [Document Validation Service](#DocumentValidationService)
+		* 9.1.10. [ACV Dynamic - BP 03A – Onboarding of a new data space Participant - Providers (data - application - infrastructure) & Consumers](#ACVDynamic-BP03AOnboardingofanewdataspaceParticipant-Providersdata-application-infrastructureConsumers)
+		* 9.1.11. [ACV Dynamic - BP 03B – Onboarding of a new data space - Participant End-User](#ACVDynamic-BP03BOnboardingofanewdataspace-ParticipantEnd-User)
+	* 9.2. [ACV - Domain 2 - Publish and consume resources](#ACV-Domain2-Publishandconsumeresources)
+		* 9.2.1. [Schema Management](#SchemaManagement)
+		* 9.2.2. [Schema Registry](#SchemaRegistry)
+		* 9.2.3. [Catalogue](#Catalogue)
+		* 9.2.4. [Query Mapper Adapter](#QueryMapperAdapter)
+		* 9.2.5. [Policy Filter Service](#PolicyFilterService)
+		* 9.2.6. [Message Broker](#MessageBroker)
+		* 9.2.7. [SD Tooling](#SDTooling)
+		* 9.2.8. [Validation BE](#ValidationBE)
+		* 9.2.9. [Policy Template Datastore](#PolicyTemplateDatastore)
+		* 9.2.10. [Contract Template Datastore](#ContractTemplateDatastore)
+		* 9.2.11. [Signer Service](#SignerService)
+		* 9.2.12. [Contract Consumption Adapter](#ContractConsumptionAdapter)
+		* 9.2.13. [EDC Connector Adapter](#EDCConnectorAdapter)
+		* 9.2.14. [Connector](#Connector-1)
+		* 9.2.15. [Contract Manager (Orchestrator and Backend)](#ContractManagerOrchestratorandBackend)
+		* 9.2.16. [Verifiable Credentials Issuer (VC Issuer)](#VerifiableCredentialsIssuerVCIssuer)
+		* 9.2.17. [Wallet](#Wallet)
+		* 9.2.18. [Triggering Module](#TriggeringModule)
+		* 9.2.19. [Infrastructure Provisioner](#InfrastructureProvisioner)
+		* 9.2.20. [Infrastructure Provider Storage](#InfrastructureProviderStorage)
+		* 9.2.21. [ACV Dynamic - BP 05B - Provider manages resource descriptions](#ACVDynamic-BP05B-Providermanagesresourcedescriptions)
+		* 9.2.22. [ACV Dynamic - BP 06 – Consumer searches resources in data space catalogues](#ACVDynamic-BP06Consumersearchesresourcesindataspacecatalogues)
+		* 9.2.23. [ACV Dynamic - BP 07 - Consumer and Provider establish a usage contract for selected catalogue items](#ACVDynamic-BP07-ConsumerandProviderestablishausagecontractforselectedcatalogueitems)
+		* 9.2.24. [ACV Dynamic - BP 08 - Consumer consumes an infrastructure resource from a Provider](#ACVDynamic-BP08-ConsumerconsumesaninfrastructureresourcefromaProvider)
+		* 9.2.25. [ACV Dynamic - BP 09A - Consumer consumes a data resource from a Provider](#ACVDynamic-BP09A-ConsumerconsumesadataresourcefromaProvider)
+		* 9.2.26. [ACV Dynamic - BP 09B - Consumer receives a data processing service on a data resource via an application](#ACVDynamic-BP09B-Consumerreceivesadataprocessingserviceonadataresourceviaanapplication)
+	* 9.3. [ACV - Domain 3 - Management/Operation of Data Space](#ACV-Domain3-ManagementOperationofDataSpace)
+		* 9.3.1. [Simpl-Open Application Component](#Simpl-OpenApplicationComponent)
+		* 9.3.2. [Platform API](#PlatformAPI)
+		* 9.3.3. [Monitoring Service](#MonitoringService)
+		* 9.3.4. [Log Collection Agent](#LogCollectionAgent)
+		* 9.3.5. [Log Ingestion Pipeline](#LogIngestionPipeline)
+		* 9.3.6. [Infrastructure Metrics Collection Agent](#InfrastructureMetricsCollectionAgent)
+		* 9.3.7. [Logs Repository](#LogsRepository)
+		* 9.3.8. [Monitoring Space](#MonitoringSpace)
+		* 9.3.9. [Logs Visualisation](#LogsVisualisation)
+		* 9.3.10. [Reporting](#Reporting)
+		* 9.3.11. [Alert Manager](#AlertManager)
+		* 9.3.12. [Health Checks](#HealthChecks)
+		* 9.3.13. [Application Tracing](#ApplicationTracing)
+	* 9.4. [ACV Dynamic - WF 12B - Local Node Logging and Monitoring](#ACVDynamic-WF12B-LocalNodeLoggingandMonitoring)
+* 10. [Interfaces](#Interfaces)
+	* 10.1. [APIs](#APIs)
+		* 10.1.1. [User Interfaces](#UserInterfaces)
+* 11. [Traceability from the functional architecture](#Traceabilityfromthefunctionalarchitecture)
+* 12. [Open-Source Components Data Model](#Open-SourceComponentsDataModel)
+* 13. [Custom Components Data Model](#CustomComponentsDataModel)
+	* 13.1. [Conceptual Data Model](#ConceptualDataModel)
+		* 13.1.1. [CDM - Domain 1 - Onboarding & IAA](#CDM-Domain1-OnboardingIAA)
+		* 13.1.2. [CDM - Domain 2 - Publish and consume resources](#CDM-Domain2-Publishandconsumeresources)
+	* 13.2. [Logical Data Model](#LogicalDataModel)
+		* 13.2.1. [LDM - Domain 1 - Onboarding & IAA](#LDM-Domain1-OnboardingIAA)
+		* 13.2.2. [LDM - Domain 2 - Publish and consume resources](#LDM-Domain2-Publishandconsumeresources)
+	* 13.3. [Physical Data Model](#PhysicalDataModel)
+		* 13.3.1. [PDM - Domain 1 - Onboarding & IAA](#PDM-Domain1-OnboardingIAA)
+		* 13.3.2. [PDM - Domain 2 - Publish and consume resources](#PDM-Domain2-Publishandconsumeresources)
+* 14. [Technology Components Views](#TechnologyComponentsViews)
+	* 14.1. [TCV - Domain 1 - Onboarding & IAA](#TCV-Domain1-OnboardingIAA)
+		* 14.1.1. [TCV Dynamic - BP 03A - Onboarding of a new data space Participant - Providers (data - application - infrastructure) & Consumers](#TCVDynamic-BP03A-OnboardingofanewdataspaceParticipant-Providersdata-application-infrastructureConsumers)
+		* 14.1.2. [TCV Dynamic - BP 03B - Onboarding of a new data space - Participant End- User](#TCVDynamic-BP03B-Onboardingofanewdataspace-ParticipantEnd-User)
+	* 14.2. [TCV - Domain 2 - Publish and consume resources](#TCV-Domain2-Publishandconsumeresources)
+		* 14.2.1. [TCV Dynamic - BP 05B - Provider manages resource descriptions](#TCVDynamic-BP05B-Providermanagesresourcedescriptions)
+		* 14.2.2. [TCV Dynamic - BP 06 - Consumer searches resources in data space catalogues](#TCVDynamic-BP06-Consumersearchesresourcesindataspacecatalogues)
+		* 14.2.3. [TCV Dynamic - BP 07 - Consumer and Provider establish a usage contract for selected catalogue items](#TCVDynamic-BP07-ConsumerandProviderestablishausagecontractforselectedcatalogueitems)
+		* 14.2.4. [TCV Dynamic - BP 08 - Consumer consumes an infrastructure resource from a Provider](#TCVDynamic-BP08-ConsumerconsumesaninfrastructureresourcefromaProvider)
+		* 14.2.5. [TCV Dynamic - BP 09A - Consumer consumes a data resource from a Provider](#TCVDynamic-BP09A-ConsumerconsumesadataresourcefromaProvider)
+		* 14.2.6. [TCV Dynamic - BP 09B - Consumer receives a data processing service on a data resource via an application](#TCVDynamic-BP09B-Consumerreceivesadataprocessingserviceonadataresourceviaanapplication)
+	* 14.3. [TCV - Domain 3 - Management/Operation of Data Space](#TCV-Domain3-ManagementOperationofDataSpace)
+* 15. [Technology Deployment View](#TechnologyDeploymentView)
+* 16. [Technology Open-Source Products](#TechnologyOpen-SourceProducts)
+	* 16.1. [Simpl-Open Technology Roadmap](#Simpl-OpenTechnologyRoadmap)
+	* 16.2. [Simpl-Open Technology Choices](#Simpl-OpenTechnologyChoices)
+* 17. [Detailed Technical Specifications](#DetailedTechnicalSpecifications)
+	* 17.1. [Identification, Authentication & Authorisation](#IdentificationAuthenticationAuthorisation)
+		* 17.1.1. [Tier 1 IAA Components](#Tier1IAAComponents)
+		* 17.1.2. [Tier 1 Credential](#Tier1Credential)
+		* 17.1.3. [Tier 1 User Roles](#Tier1UserRoles)
+		* 17.1.4. [Tier 2 IAA Components](#Tier2IAAComponents)
+		* 17.1.5. [Tier 2 Credential](#Tier2Credential)
+	* 17.2. [Self-Descriptions](#Self-Descriptions)
+		* 17.2.1. [Quality Rules](#QualityRules)
+		* 17.2.2. [Self-Description Tooling](#Self-DescriptionTooling)
+	* 17.3. [Policies](#Policies)
+	* 17.4. [Federated Catalogue](#FederatedCatalogue)
+		* 17.4.1. [Authentication](#Authentication)
+		* 17.4.2. [Graph database](#Graphdatabase)
+		* 17.4.3. [File Store](#FileStore)
+		* 17.4.4. [Metadata Store](#MetadataStore)
+	* 17.5. [Contract](#Contract)
+	* 17.6. [Infrastructure Provisioning](#InfrastructureProvisioning)
+	* 17.7. [Data Sharing](#DataSharing)
+		* 17.7.1. [Consumer pull <sup>151</sup>](#Consumerpullsup151sup)
+		* 17.7.2. [Provider push <sup>152</sup>](#Providerpushsup152sup)
+	* 17.8. [Logging, Monitoring & Reporting](#LoggingMonitoringReporting)
+		* 17.8.1. [Types of logs - Reference model](#Typesoflogs-Referencemodel)
+		* 17.8.2. [Use Cases and Types of Logs](#UseCasesandTypesofLogs)
+		* 17.8.3. [Business Logging & Monitoring](#BusinessLoggingMonitoring)
+		* 17.8.4. [Resource Consumption Logging & Monitoring](#ResourceConsumptionLoggingMonitoring)
+		* 17.8.5. [Reporting](#Reporting-1)
+* 18. [Introduction and Perimeter of Intervention](#IntroductionandPerimeterofIntervention)
+* 19. [DevSecOps Security Architecture related aspects](#DevSecOpsSecurityArchitecturerelatedaspects)
+* 20. [Simpl-Open (Product) Security Architecture](#Simpl-OpenProductSecurityArchitecture)
+	* 20.1. [Functional Security](#FunctionalSecurity)
+	* 20.2. [Technical Security](#TechnicalSecurity)
+		* 20.2.1. [Deployment Consideration](#DeploymentConsideration)
+		* 20.2.2. [Agent-to-Agent Communication - Details](#Agent-to-AgentCommunication-Details)
+		* 20.2.3. [Principles of Operations Security: Technical Accounts for Administration](#PrinciplesofOperationsSecurity:TechnicalAccountsforAdministration)
+* 21. [Overview](#Overview)
+* 22. [Planning and Design of Clusters](#PlanningandDesignofClusters)
+* 23. [Cluster Provisioning and Setup](#ClusterProvisioningandSetup)
+	* 23.1. [Environment Onboarding Process](#EnvironmentOnboardingProcess)
+* 24. [Security and Access Control](#SecurityandAccessControl)
+	* 24.1. [Access Management](#AccessManagement)
+	* 24.2. [Mapping of basic roles](#Mappingofbasicroles)
+	* 24.3. [Security Checks](#SecurityChecks)
+	* 24.4. [Kubernetes best practices](#Kubernetesbestpractices)
+* 25. [Continuous Deployment and GitOps](#ContinuousDeploymentandGitOps)
+	* 25.1. [Architecture](#Architecture)
+	* 25.2. [GitFlow](#GitFlow)
+	* 25.3. [CI/CD Pipeline](#CICDPipeline)
+	* 25.4. [Release Management](#ReleaseManagement)
+	* 25.5. [Helm Charts](#HelmCharts)
+	* 25.6. [Argo CD](#ArgoCD)
+* 26. [Testing](#Testing)
+* 27. [Monitoring and Logging](#MonitoringandLogging)
+* 28. [Backup and restore](#Backupandrestore)
+* 29. [Deprovision of Environments](#DeprovisionofEnvironments)
+	* 29.1. [Step 1: Application Deprovisioning](#Step1:ApplicationDeprovisioning)
+	* 29.2. [Step 2: Infrastructure Deprovisioning](#Step2:InfrastructureDeprovisioning)
+* 30. [Annex 1 - Architecture building blocks](#Annex1-Architecturebuildingblocks)
+	* 30.1. [Integration layer architecture](#Integrationlayerarchitecture-1)
+	* 30.2. [Data layer architecture](#Datalayerarchitecture-1)
+	* 30.3. [Infrastructure layer architecture](#Infrastructurelayerarchitecture-1)
+	* 30.4. [Administration layer architecture](#Administrationlayerarchitecture-1)
+	* 30.5. [Governance layer architecture](#Governancelayerarchitecture-1)
+* 31. [Annex 2 - Mapping between functional requirements and components](#Annex2-Mappingbetweenfunctionalrequirementsandcomponents)
+* 32. [Annex 3 - Non-Functional Requirements](#Annex3-Non-FunctionalRequirements)
 
 <!-- vscode-markdown-toc-config
 	numbering=true
@@ -1188,7 +1189,7 @@ Domain of the business architecture:
 
 ![](./media/image28.jpeg)
 
-Application Components Views ----------------------------
+##  9. <a name='ApplicationComponentsViews'></a>Application Components Views
 
 Application components views are presented per functional domain in following sub-sections. For each functional domain, are presented:
 
@@ -1200,7 +1201,7 @@ Application components views are presented per functional domain in following su
     components is used to satisfy different (parts of) business
     processes.
 
-###  8.1. <a name='ACV-Domain1-OnboardingIAA'></a>ACV - Domain 1 - Onboarding & IAA
+###  9.1. <a name='ACV-Domain1-OnboardingIAA'></a>ACV - Domain 1 - Onboarding & IAA
 
 The static view diagram illustrates the structural organisation of components involved in the domain, segmented into two types of agents (Governance Authority and a generic applicant/participant which can
 
@@ -1212,21 +1213,21 @@ The red numbers on the diagram help to correlate APIs with their definition whic
 
 ![](./media/image29.jpeg)
 
-####  8.1.1. <a name='Onboarding'></a>Onboarding
+####  9.1.1. <a name='Onboarding'></a>Onboarding
 
 The **Onboarding** component is deployed inside the Governance Authority Agent and it's the core for managing onboarding requests by applicants (applicants can be both providers and consumers). This is where the applicant requests new Tier 1 credentials and initialises its onboarding request. The Governance Authority Tier 2 authorisation operator can approve, reject, or require new documents to fulfil the request. After the request has been approved, the applicant must create its keypair to be associated with the credential and can submit the public key to the governance authority which triggers the creation of a Tier 2 credential by the Identity Provider component.
 
 Refer to ACV Dynamic - BP 03A - Onboard a Participant for a full description of a Participant Onboarding.
 
-####  8.1.2. <a name='IdentityProvider'></a>Identity Provider
+####  9.1.2. <a name='IdentityProvider'></a>Identity Provider
 
 This component is deployed inside the Governance Authority Agent. It generates the credentials for a newly onboarded participant and stores them along with the participant's information. This component also allows the applicant participant to download the generated security credentials that can then be installed in the Tier 2 Authentication provider of the participant agent.
 
-####  8.1.3. <a name='SecurityAttributesProvider'></a>Security Attributes Provider
+####  9.1.3. <a name='SecurityAttributesProvider'></a>Security Attributes Provider
 
 The Security Attributes Provider component is deployed in the Governance Authority Agent and registers the participant's security identity attributes. Upon approval of an onboarding request, the onboarding component calls the Security Attributes Provider to associate the security identity attributes to the participant.
 
-####  8.1.4. <a name='UserRoles'></a>User & Roles
+####  9.1.4. <a name='UserRoles'></a>User & Roles
 
 This component works as an interface in front of the tier 1 authentication provider. Its responsibilities are:
 
@@ -1239,13 +1240,13 @@ This component works as an interface in front of the tier 1 authentication provi
     tier 1 authentication provider at the beginning of the onboarding
     process.
 
-####  8.1.5. <a name='Tier1AuthenticationProvider'></a>Tier 1 Authentication Provider
+####  9.1.5. <a name='Tier1AuthenticationProvider'></a>Tier 1 Authentication Provider
 
 The Tier 1 authentication provider contains the participant users, roles and allows IdP Federation.
 
 Refer to ACV Dynamic - BP 03B - Connect/map Organisation Local IDP (Directory) for a full description of IdP federation.
 
-####  8.1.6. <a name='Tier2AuthenticationProvider'></a>Tier 2 Authentication Provider
+####  9.1.6. <a name='Tier2AuthenticationProvider'></a>Tier 2 Authentication Provider
 
 The tier 2 authentication provider is the component that:
 
@@ -1259,19 +1260,19 @@ The tier 2 authentication provider is the component that:
 
 - in the communication between participants, helps the Authorisation Tier 2 components to validate Tier 2 credentials (Ephemeral Proof and Security Credentials).
 
-####  8.1.7. <a name='CredentialsDatabaseVault'></a>Credentials Database/Vault
+####  9.1.7. <a name='CredentialsDatabaseVault'></a>Credentials Database/Vault
 
 Component that handles the physical storage of the participant credentials
 
-####  8.1.8. <a name='Authorisation'></a>Authorisation
+####  9.1.8. <a name='Authorisation'></a>Authorisation
 
 The authorisation component processes all Tier 1 and Tier 2 inbound traffic originating from external sources and enforces RBAC and ABAC rules.
 
-####  8.1.9. <a name='DocumentValidationService'></a>Document Validation Service
+####  9.1.9. <a name='DocumentValidationService'></a>Document Validation Service
 
 An external validation service where custom document validation logic can be implemented and exposed through a well-established API contract.
 
-####  8.1.10. <a name='ACVDynamic-BP03AOnboardingofanewdataspaceParticipant-Providersdata-application-infrastructureConsumers'></a>ACV Dynamic - BP 03A – Onboarding of a new data space Participant - Providers (data - application - infrastructure) & Consumers
+####  9.1.10. <a name='ACVDynamic-BP03AOnboardingofanewdataspaceParticipant-Providersdata-application-infrastructureConsumers'></a>ACV Dynamic - BP 03A – Onboarding of a new data space Participant - Providers (data - application - infrastructure) & Consumers
 
 A new participant in a Data Space – whether a data provider, application provider, infrastructure provider, or consumer – begins by registering itself and obtaining a temporary Tier 1 credential.
 
@@ -1314,7 +1315,7 @@ As soon as the onboarding request has been approved, the onboarding component cr
 
 **(1) The integration with the Simpl Open notification service has not yet been included in the latest release.**
 
-####  8.1.11. <a name='ACVDynamic-BP03BOnboardingofanewdataspace-ParticipantEnd-User'></a>ACV Dynamic - BP 03B – Onboarding of a new data space - Participant End-User
+####  9.1.11. <a name='ACVDynamic-BP03BOnboardingofanewdataspace-ParticipantEnd-User'></a>ACV Dynamic - BP 03B – Onboarding of a new data space - Participant End-User
 
 The participant must federate the local identity provider to the Authentication provider module of the Simpl- Open Agent.
 
@@ -1341,7 +1342,7 @@ This assignment ensures that each user has the appropriate access and permission
 
 1. **Assign and Map User & Roles:** the user with administrative roles can now list the list of federated users (\*) and assign roles to users according to the role they have to play inside the participant agent.
 
-###  8.2. <a name='ACV-Domain2-Publishandconsumeresources'></a>ACV - Domain 2 - Publish and consume resources
+###  9.2. <a name='ACV-Domain2-Publishandconsumeresources'></a>ACV - Domain 2 - Publish and consume resources
 
 To share the provider of the data, application or infrastructure offering needs to make its offering available and findable for the interested consumers. To this end, the provider needs to describe its offering in the form of metadata (called Self-Description) and make it available in a central catalogue. This catalogue needs to provide appropriate functionality for the consumer to find his desired data, application or infrastructure offerings. For the consumption of the offerings are provided functionalities to negotiate a binding contract with validation of the access policy (control plane) as well as the technical consumption, e.g., the file transfer for data or the triggering of infrastructure deployment in the case of infrastructure.
 
@@ -1381,7 +1382,7 @@ To keep the diagram lighter, following components (and their relations) have onl
 
 ![](./media/image37.jpeg)
 
-####  8.2.1. <a name='SchemaManagement'></a>Schema Management
+####  9.2.1. <a name='SchemaManagement'></a>Schema Management
 
 - The **Schema Management** component represents the Metadata
     Description building block, enabling the Governance Authority to
@@ -1394,7 +1395,7 @@ To keep the diagram lighter, following components (and their relations) have onl
     access to the most current schema standards for generating
     self-descriptions in compliance with governance protocols.
 
-####  8.2.2. <a name='SchemaRegistry'></a>Schema Registry
+####  9.2.2. <a name='SchemaRegistry'></a>Schema Registry
 
 - The **Schema Registry** functions as a central repository and
     management interface for schemas created by the Governance
@@ -1414,7 +1415,7 @@ To keep the diagram lighter, following components (and their relations) have onl
     ensures users can only search for terms recognised within the Data
     Space.
 
-####  8.2.3. <a name='Catalogue'></a>Catalogue
+####  9.2.3. <a name='Catalogue'></a>Catalogue
 
 - Operating on the Governance Authority node, the **Catalogue**
     component functions as the central publication point for signed
@@ -1466,7 +1467,7 @@ To keep the diagram lighter, following components (and their relations) have onl
         fulfilled and uses the recommended quality rules to calculate
         the quality score for the Self-Description.
 
-####  8.2.4. <a name='QueryMapperAdapter'></a>Query Mapper Adapter
+####  9.2.4. <a name='QueryMapperAdapter'></a>Query Mapper Adapter
 
 - The **Query Mapper Adapter** component functions as an intermediary,
     translating user-defined search
@@ -1475,7 +1476,7 @@ parameters into a format compatible with the Catalogue’s database query langua
 
 These translation capabilities allow users to perform complex searches without needing to know the technical specifics of the database’s query language, making it easier for users to interact with the Catalogue in a secure and user-friendly manner.
 
-####  8.2.5. <a name='PolicyFilterService'></a>Policy Filter Service
+####  9.2.5. <a name='PolicyFilterService'></a>Policy Filter Service
 
 - The **Policy Filter service** dynamically enforces access policies
     on search queries. It applies the access control rules defined
@@ -1491,14 +1492,14 @@ These translation capabilities allow users to perform complex searches without n
     security that ensures compliance while providing authorised access
     to the appropriate search results.
 
-####  8.2.6. <a name='MessageBroker'></a>Message Broker
+####  9.2.6. <a name='MessageBroker'></a>Message Broker
 
 - Certain processes (e.g. publishing to catalogue, provisioning the
     infrastructure resources) are designed to be asynchronous. The role
     of the **Message Broker** is to facilitate these asynchronous
     processes.
 
-####  8.2.7. <a name='SDTooling'></a>SD Tooling
+####  9.2.7. <a name='SDTooling'></a>SD Tooling
 
 - Located on the Provider Node, the **SD Tooling** component enables
     providers to define self- descriptions for their resources by
@@ -1527,9 +1528,7 @@ These translation capabilities allow users to perform complex searches without n
         monitor the extent of usage to support billing based on
         consumption. These policies are serialised into a standardised
 
-  -
-
-####  8.2.8. <a name='ValidationBE'></a>Validation BE
+####  9.2.8. <a name='ValidationBE'></a>Validation BE
 
 format to ensure consistent application and interpretation across components. Integrated into the Self-Description, they contribute to a governed, comprehensive resource description.
 
@@ -1538,20 +1537,20 @@ format to ensure consistent application and interpretation across components. In
 The Validation BE performs syntax validation for the Self-Description on the provider side before they are published to the catalogue.
 Furthermore, it validated the resource source address, which is used for registering service offerings in the Connector.
 
-####  8.2.9. <a name='PolicyTemplateDatastore'></a>Policy Template Datastore
+####  9.2.9. <a name='PolicyTemplateDatastore'></a>Policy Template Datastore
 
 - The datastore contains templates of the policies that can be used as
     a blueprint to describe the access and usage policies for a
     resource.
 
-####  8.2.10. <a name='ContractTemplateDatastore'></a>Contract Template Datastore
+####  9.2.10. <a name='ContractTemplateDatastore'></a>Contract Template Datastore
 
 - The **Contract Template Datastore** stores Contract Templates to
     ensure consistent application of contract terms, which are later
     accessible to consumers during resource negotiation and access
     stages.
 
-####  8.2.11. <a name='SignerService'></a>Signer Service
+####  9.2.11. <a name='SignerService'></a>Signer Service
 
 - The **Signer Service** component manages the digital signing of
     self-descriptions, ensuring their authenticity and integrity. Upon
@@ -1592,7 +1591,7 @@ Furthermore, it validated the resource source address, which is used for registe
   - **Advanced UI -** This UI allows the consumer/provider to
         perform an Advanced Search on the respective Catalogue.
 
-####  8.2.12. <a name='ContractConsumptionAdapter'></a>Contract Consumption Adapter
+####  9.2.12. <a name='ContractConsumptionAdapter'></a>Contract Consumption Adapter
 
 - The **Contract Negotiation Adapter** component is requesting an
     Offering from the Provider. This Offering is returned with the
@@ -1603,13 +1602,13 @@ Furthermore, it validated the resource source address, which is used for registe
     Contract Negotiation via the **EDC Connector Adapter** and retrieves
     the Status of the Contract Negotiation.
 
-####  8.2.13. <a name='EDCConnectorAdapter'></a>EDC Connector Adapter
+####  9.2.13. <a name='EDCConnectorAdapter'></a>EDC Connector Adapter
 
 - The **EDC Connector Adapter** handles interaction with the EDC Connector. This includes
   - the registration of the resource offering together with the associated policies in the connector during the creation of the resource description
   - well as providing the Connector references of the asset for the resource descriptions during the request of a resource and the consumption
 
-####  8.2.14. <a name='Connector-1'></a>Connector
+####  9.2.14. <a name='Connector-1'></a>Connector
 
 - The **Connector** component registers each resource (dataset,
     application, or infrastructure) as an asset within the Data Space,
@@ -1687,7 +1686,7 @@ interact with the control plane.
     Object Storage of the Data Provider to the S3 Object Storage of the
     Data Consumer, at the time of finalising a Data Transfer Contract.
 
-####  8.2.15. <a name='ContractManagerOrchestratorandBackend'></a>Contract Manager (Orchestrator and Backend)
+####  9.2.15. <a name='ContractManagerOrchestratorandBackend'></a>Contract Manager (Orchestrator and Backend)
 
 - The **Contract Manager** coordinates with the **Verifiable
     Credentials Issuer (VC Issuer)**
@@ -1701,17 +1700,17 @@ It also stores contracts for billing and record-keeping purposes, centralising k
     emulation are consolidated into a single database, simplifying the
     initial implementation.
 
-####  8.2.16. <a name='VerifiableCredentialsIssuerVCIssuer'></a>Verifiable Credentials Issuer (VC Issuer)
+####  9.2.16. <a name='VerifiableCredentialsIssuerVCIssuer'></a>Verifiable Credentials Issuer (VC Issuer)
 
 - The **VC Issuer** component securely issues and manages verifiable credentials, providing transparent and reliable validation of usage contracts. It relies on the **Signer** component to apply cryptographic signatures to contracts, ensuring data integrity.
 
 - Signed usage contracts are stored in the **Wallet** component for secure access, facilitating a robust and trustworthy credential management process.
 
-####  8.2.17. <a name='Wallet'></a>Wallet
+####  9.2.17. <a name='Wallet'></a>Wallet
 
 The **Wallet** component serves as a secure digital repository for storing, managing and presenting verifiable credentials (VCs). This "digital wallet" enables providers to securely manage and share their credentials, ensuring compliance with contractual requirements while facilitating efficient access to validated information.
 
-####  8.2.18. <a name='TriggeringModule'></a>Triggering Module
+####  9.2.18. <a name='TriggeringModule'></a>Triggering Module
 
 - The **Triggering Module** component is responsible for adding, managing and executing the deployment scripts and finally sharing the access data. The triggering module is made of three submodules:
 
@@ -1735,7 +1734,7 @@ The **Wallet** component serves as a secure digital repository for storing, mana
 
 - The **Triggering Module** exposes its functionality via an API, enabling other Simpl-Open Agent modules to interact with it as needed. After triggering the execution of the deployment script, the triggering module listens for provisioning completion events from the Infrastructure Provisioner to confirm successful deployment and share the access data.
 
-####  8.2.19. <a name='InfrastructureProvisioner'></a>Infrastructure Provisioner
+####  9.2.19. <a name='InfrastructureProvisioner'></a>Infrastructure Provisioner
 
 - The **Infrastructure Provisioner** component is an asynchronous service that orchestrates the actual provisioning of infrastructure resources and potential deployment of the applications and datasets (in case they are a part of the deployment script). Upon receiving a deployment trigger from the Triggering Module, this component follows several steps to ensure resources are provisioned, configured and made accessible. This module contains two submodules for provisioning and decommissioning:
 
@@ -1759,7 +1758,7 @@ The **Wallet** component serves as a secure digital repository for storing, mana
 
 - This **infrastructure provisioner** is not directly exposed via the public API but through the processes of the triggering module.
 
-####  8.2.20. <a name='InfrastructureProviderStorage'></a>Infrastructure Provider Storage
+####  9.2.20. <a name='InfrastructureProviderStorage'></a>Infrastructure Provider Storage
 
 - The **Infrastructure Provider Storage** component houses both a **Database** and a **Repository** to store deployment scripts. The Storage component can support versioning, audit trails and controlled access, thus facilitating compliance and security in deployment operations.
 
@@ -1817,7 +1816,7 @@ shares them with the consumer.
 
   - The consumer gets (restricted) access to this infrastructure.
 
-####  8.2.21. <a name='ACVDynamic-BP05B-Providermanagesresourcedescriptions'></a>ACV Dynamic - BP 05B - Provider manages resource descriptions
+####  9.2.21. <a name='ACVDynamic-BP05B-Providermanagesresourcedescriptions'></a>ACV Dynamic - BP 05B - Provider manages resource descriptions
 
 ##### Define and Publish Self-Description
 
@@ -1889,7 +1888,7 @@ This process outlines how a provider can revoke an SD in the system, with possib
 
 3. **Response and Display**: The **Management Service** confirms the status update by returning the new status to the **SD Manager**. If the user interface (UI) is used, the updated status is displayed to the provider end user.
 
-####  8.2.22. <a name='ACVDynamic-BP06Consumersearchesresourcesindataspacecatalogues'></a>ACV Dynamic - BP 06 – Consumer searches resources in data space catalogues
+####  9.2.22. <a name='ACVDynamic-BP06Consumersearchesresourcesindataspacecatalogues'></a>ACV Dynamic - BP 06 – Consumer searches resources in data space catalogues
 
 The process describes the end user searching for a resource in the catalogue. The end user can either use the quick search or the advanced search. For the advanced search, it is a prerequisite that the local schema registry of the provider/consumer is synced manually with the central schema registry of the governance authority. The search request is sent to the catalogue. The query mapper translates the query input to the related database query language and adds the filters based on the access policies related to the user performing the request. The search engine executes the search queries and returns the results. The result is then displayed in the end User's search Client.
 
@@ -1925,7 +1924,7 @@ The Catalogue ensures that each self-description or metadata entry returned alig
 
 After processing the query, the **Catalogue Component** sends the authorised results back through the **Adapter Component**, which re-formats them for the Search Client’s display needs. The Search Client then presents these results to the user in a structured format, along with relevant metadata to provide a comprehensive view of each item.
 
-####  8.2.23. <a name='ACVDynamic-BP07-ConsumerandProviderestablishausagecontractforselectedcatalogueitems'></a>ACV Dynamic - BP 07 - Consumer and Provider establish a usage contract for selected catalogue items
+####  9.2.23. <a name='ACVDynamic-BP07-ConsumerandProviderestablishausagecontractforselectedcatalogueitems'></a>ACV Dynamic - BP 07 - Consumer and Provider establish a usage contract for selected catalogue items
 
 This dynamic view for the "**Establish Usage Contract Agreement**" process captures the flow of interactions between various components involved in initiating, negotiating, validating and finalising a contract agreement between a Consumer and Provider. The view is structured into four primary sections representing different roles: Consumer, Connector, Provider and Governance Authority.
 
@@ -1946,7 +1945,7 @@ This dynamic view for the "**Establish Usage Contract Agreement**" process captu
 4. **Verification and Issue of Usage Contract VC**: The Provider invokes the VC Issuer to issue a Verifiable Credential (VC) for the Usage Contract Agreement. This credential is signed by a signer and service subsequently returned and stored securely within the VC storage of the Wallet for regulated access to usage terms. This is then repeated on the Consumer's side to issue, sign and securely store VC for the Usage Contract Agreement on the customer’s side.
 5. **Persisting Agreement (Wallet & Storage)**: After the VC Usage Contract is signed and securely stored in the digital wallets of both the consumer and the provider, a copy of the contract (in a format to be determined, potentially a third VC or a traditional record) will be stored by the provider for future reference, such as billing and auditing purposes.
 
-####  8.2.24. <a name='ACVDynamic-BP08-ConsumerconsumesaninfrastructureresourcefromaProvider'></a>ACV Dynamic - BP 08 - Consumer consumes an infrastructure resource from a Provider
+####  9.2.24. <a name='ACVDynamic-BP08-ConsumerconsumesaninfrastructureresourcefromaProvider'></a>ACV Dynamic - BP 08 - Consumer consumes an infrastructure resource from a Provider
 
 The dynamic view diagram illustrates the orchestrated interactions required to provision infrastructure resources and to deploy applications on the provisioned infrastructure asset. This view focuses on the coordinated roles of the **Triggering Module**, **Broker**, **Storage** and **Infrastructure Provisioner.**
 
@@ -2082,7 +2081,7 @@ configuration.
 
 **Cloud Provider:** Consists of the **Cloud Provider Infrastructure** where the resources are created.
 
-####  8.2.25. <a name='ACVDynamic-BP09A-ConsumerconsumesadataresourcefromaProvider'></a>ACV Dynamic - BP 09A - Consumer consumes a data resource from a Provider
+####  9.2.25. <a name='ACVDynamic-BP09A-ConsumerconsumesadataresourcefromaProvider'></a>ACV Dynamic - BP 09A - Consumer consumes a data resource from a Provider
 
 The Data Provider is open to offering straightforward access to the dataset for the consumer. This access can be facilitated through a direct download, making the process simple and efficient. To ensure proper governance, a formal contract will be established between both parties. Since the data is downloaded, Simpl no longer has control over its usage, and therefore this contract will define and enforce legally binding usage policies as well as access policies. These measures will provide clarity and security for both the Data Provider and the consumer, safeguarding proper usage of the data.
 
@@ -2195,7 +2194,7 @@ components, which, at the moment, are implemented as extensions of the EDC conne
 - Once validated, the dataset is securely transferred to the
     consumer, completing the process.
 
-####  8.2.26. <a name='ACVDynamic-BP09B-Consumerreceivesadataprocessingserviceonadataresourceviaanapplication'></a>ACV Dynamic - BP 09B - Consumer receives a data processing service on a data resource via an application
+####  9.2.26. <a name='ACVDynamic-BP09B-Consumerreceivesadataprocessingserviceonadataresourceviaanapplication'></a>ACV Dynamic - BP 09B - Consumer receives a data processing service on a data resource via an application
 
 The consumer seeks to perform actions such as visualisation or processing on a dataset owned by a data provider but does not have direct access to the data itself. Instead, the consumer selects and enters into a contract for an offering from the data provider, which includes the provisioning of an infrastructure resource. An application is then deployed on this infrastructure, enabling the necessary processing of the dataset.
 
@@ -2236,16 +2235,11 @@ Once this step is completed, the access information is passed to the user,
 
 ##### Resource Selection:
 
-    - The **Catalogue Client Application** on the Consumer side
-        initiates a request for consuming a bundled resource (dataset,
-        application and infrastructure) by selecting it from a search
-        result. This request is sent to the **Contract Negotiation
-        Adapter** to begin the process.
+- The **Catalogue Client Application** on the Consumer side initiates a request for consuming a bundled resource (dataset, application and infrastructure) by selecting it from a search result. This request is sent to the **Contract Negotiation Adapter** to begin the process.
 
 ##### Request Offering:
 
-    - The **Contract Negotiation Adapter** processes the Consumer's
-        request by forwarding it to the
+- The **Contract Negotiation Adapter** processes the Consumer's request by forwarding it to the
 
 **Connector (Control Plane)** on the Data Provider’s side.
 
@@ -2321,7 +2315,7 @@ This scenario follows the one above. Once the login credentials are received, th
 
 ![](./media/image47.png)
 
-###  8.3. <a name='ACV-Domain3-ManagementOperationofDataSpace'></a>ACV - Domain 3 - Management/Operation of Data Space
+###  9.3. <a name='ACV-Domain3-ManagementOperationofDataSpace'></a>ACV - Domain 3 - Management/Operation of Data Space
 
 This section describes the architecture for Monitoring and Logging, within a single node (Simpl-Open agent) and does not (yet) consider inter-nodes setup.
 
@@ -2329,7 +2323,7 @@ The diagram presents a static application view of the domain.
 
 ![](./media/image48.jpeg)
 
-####  8.3.1. <a name='Simpl-OpenApplicationComponent'></a>Simpl-Open Application Component
+####  9.3.1. <a name='Simpl-OpenApplicationComponent'></a>Simpl-Open Application Component
 
 - This component represents an abstraction of any Simpl-Open
     application component which are being monitored. These components
@@ -2341,84 +2335,83 @@ The diagram presents a static application view of the domain.
 
 - Infrastructure metrics - e.g. CPU utilisation, RAM utilisation, etc. ;
 
-_ Health checks which are APIs implemented by the application components of the Simpl-Open agent to report on the status of the service - e.g.
-HTTP 200 "OK".
+- Health checks which are APIs implemented by the application components of the Simpl-Open agent to report on the status of the service - e.g.  HTTP 200 "OK".
 
 - Tracing data to discover potential bottlenecks in the request processing.
 
-####  8.3.2. <a name='PlatformAPI'></a>Platform API
+####  9.3.2. <a name='PlatformAPI'></a>Platform API
 
 - The platform API is an API provided by the platform on which
     Simp-Open application components are deployed, which allows to
     collect enriched logs and metrics.
 
-####  8.3.3. <a name='MonitoringService'></a>Monitoring Service
+####  9.3.3. <a name='MonitoringService'></a>Monitoring Service
 
 - The **monitoring service** is modelled as a service which is offered
     to all the Simpl-Open Application Components. It is implemented
     through the set of components described below.
 
-####  8.3.4. <a name='LogCollectionAgent'></a>Log Collection Agent
+####  9.3.4. <a name='LogCollectionAgent'></a>Log Collection Agent
 
 - The **log collection agent** collects Technical and business logs
     from each **Simpl-Open application component** and forwards them to
     the **log ingestion pipeline**.
 
-####  8.3.5. <a name='LogIngestionPipeline'></a>Log Ingestion Pipeline
+####  9.3.5. <a name='LogIngestionPipeline'></a>Log Ingestion Pipeline
 
 - The **log ingestion pipeline** receives the logs from the **log
     collection agent** and standardises their format before storing them
     in the **logs repository**.
 
-####  8.3.6. <a name='InfrastructureMetricsCollectionAgent'></a>Infrastructure Metrics Collection Agent
+####  9.3.6. <a name='InfrastructureMetricsCollectionAgent'></a>Infrastructure Metrics Collection Agent
 
 - The **infrastructure metrics collection agent** collects
     infrastructure metrics from each **Simpl-Open application
     component** and stores them directly in the **log's repository**.
 
-####  8.3.7. <a name='LogsRepository'></a>Logs Repository
+####  9.3.7. <a name='LogsRepository'></a>Logs Repository
 
 - The **logs repository** serves as a central hub to store all types
     of logs and metrics. It then feeds the
 
 **monitoring space**, the **logs visualisation** component and the **reporting** component.
 
-####  8.3.8. <a name='MonitoringSpace'></a>Monitoring Space
+####  9.3.8. <a name='MonitoringSpace'></a>Monitoring Space
 
 - The **monitoring space** displays dashboards built on top of the
     different logs but can also directly query health endpoints to
     display their status.
 
-####  8.3.9. <a name='LogsVisualisation'></a>Logs Visualisation
+####  9.3.9. <a name='LogsVisualisation'></a>Logs Visualisation
 
 - The **logs visualisation** component allows to run queries on the
     logs and visualise them in a user interface. Logs visualisation and
     monitoring space share a common UI with distinct tab for each
     functionality.
 
-####  8.3.10. <a name='Reporting'></a>Reporting
+####  9.3.10. <a name='Reporting'></a>Reporting
 
 - The **reporting** component includes both a user interface from
     which exports can also be
 
 performed and an API to query logs for other purposes such as monitoring federation or billing.
 
-####  8.3.11. <a name='AlertManager'></a>Alert Manager
+####  9.3.11. <a name='AlertManager'></a>Alert Manager
 
 - The **monitoring space** is connected with an **alert manager** to
     trigger alerts based on predefined thresholds.
 
-####  8.3.12. <a name='HealthChecks'></a>Health Checks
+####  9.3.12. <a name='HealthChecks'></a>Health Checks
 
 - An internal scheduler is querying for health statuses of Simpl-Open
     components and store it in Elastic for further visualizations.
 
-####  8.3.13. <a name='ApplicationTracing'></a>Application Tracing
+####  9.3.13. <a name='ApplicationTracing'></a>Application Tracing
 
 - Provides a mechanism to follow API requests '*journey*' though
     components of Simpl-Open agent.
 
-###  8.4. <a name='ACVDynamic-WF12B-LocalNodeLoggingandMonitoring'></a>ACV Dynamic - WF 12B - Local Node Logging and Monitoring
+###  9.4. <a name='ACVDynamic-WF12B-LocalNodeLoggingandMonitoring'></a>ACV Dynamic - WF 12B - Local Node Logging and Monitoring
 
 Below diagram describes how the components presented above interact with each other to rend the functionalities.
 
@@ -2463,9 +2456,9 @@ The Simpl-Open Application Component generates various types of data, including 
     user-friendly interface, providing actionable insights for
     decision-making.
 
-##  9. <a name='Interfaces'></a>Interfaces
+##  10. <a name='Interfaces'></a>Interfaces
 
-###  9.1. <a name='APIs'></a>APIs
+###  10.1. <a name='APIs'></a>APIs
 
 The table below presents the APIs of all the components depicted on the application deployment views. These APIs can be correlated to the Application Components Views static diagrams (per domain) through the numbering appearing on both the diagrams and the first column of this table.
 
@@ -2616,7 +2609,7 @@ The '***Monitoring Integration***' column indicted if an API endpoint emits busi
 |  |  | Name | Technical definition | Name | Technical definition |  |  |
 | 30 | Tier 2 Gateway | NA/ - this is an API gateway and does not implement any API. |  | Tier 2 Gateway Async APIConsumed EventscredentialUpdatedEvent: The agent's credential has been updated or removedProduced EventsNone | https:// code.europa. eu/simpl/ simpl-open/ development/iaa/ common/-/ blob/ develop/ simpl-api- iaa/src/ main/ resources/ asyncapi/ tier2gateway/v1/ asyncapi.ya ml? ref_type=hea ds |  |  |
 
-####  9.1.1. <a name='UserInterfaces'></a>User Interfaces
+####  10.1.1. <a name='UserInterfaces'></a>User Interfaces
 
 The Simpl-Open UX/UI Style Guide can be found in the Simpl Contributions Code of Conduct & Guidelines.
 
@@ -2639,7 +2632,7 @@ The Simpl-Open UX/UI Style Guide can be found in the Simpl Contributions Code of
 | # | Compo nent | StaticView | Description | Functionalities |
 |  |  |  |  | Adding a Post Configuration, by clicking on "Add Config File" buttonList of Decommissioned resources, by accessing the "Contracts" menuDecommissioning a cloud resource, by clicking the "Decommission" button |
 
-##  10. <a name='Traceabilityfromthefunctionalarchitecture'></a>Traceability from the functional architecture
+##  11. <a name='Traceabilityfromthefunctionalarchitecture'></a>Traceability from the functional architecture
 
 The following table presents a mapping between the components from the functional architecture and the ones from the application architecture.
 
@@ -2700,7 +2693,7 @@ Given that Simpl-Open combines existing/reusable open-source components and cust
 | Logical | The logical data model (LDM) contains representations that fully defines relationships in data, adding the details and structure of essential entities. The LDM remains data platform agnostic because it focuses on business needs, flexibility and portability.The LDM includes the specific attributes of each entity, the relationships between entities and the cardinality of those relationships. |
 | Physical | The physical data model (PDM) is a data model that represents relational data objects. It describes the technology-specific and database-specific implementation of the data model and is the last step in transforming from the logical data model to a working database. The physical data model includes all the needed physical details to build the database. |
 
-##  11. <a name='Open-SourceComponentsDataModel'></a>Open-Source Components Data Model
+##  12. <a name='Open-SourceComponentsDataModel'></a>Open-Source Components Data Model
 
 | OSS | Data Model |
 | --- | --- |
@@ -2720,11 +2713,11 @@ Given that Simpl-Open combines existing/reusable open-source components and cust
 | Ansible | Ansible Data Manipulation:<https://docs.ansible.com/ansible/latest/playbook_guide/> complex_data_manipulation.html |
 | ArgoCD | RBAC Modelhttps://argo-cd.readthedocs.io/en/stable/operator-manual/rbac/ #rbac-model-structure |
 
-##  12. <a name='CustomComponentsDataModel'></a>Custom Components Data Model
+##  13. <a name='CustomComponentsDataModel'></a>Custom Components Data Model
 
-###  12.1. <a name='ConceptualDataModel'></a>Conceptual Data Model
+###  13.1. <a name='ConceptualDataModel'></a>Conceptual Data Model
 
-####  12.1.1. <a name='CDM-Domain1-OnboardingIAA'></a>CDM - Domain 1 - Onboarding & IAA
+####  13.1.1. <a name='CDM-Domain1-OnboardingIAA'></a>CDM - Domain 1 - Onboarding & IAA
 
 Conceptual data model of components from domain 1. Please refer to Domain 1 Logical Data Model for a complete description of entities and their fields.
 
@@ -2802,7 +2795,7 @@ Microservice that handles the credentials for each Data Space participant. Deplo
 | KeyPair | A KeyPair (public and private) linked to the participant's credential. |
 | Credential | A credential issued by the Governance Authority to the participant. The participant uses it to communicate with other participants. |
 
-####  12.1.2. <a name='CDM-Domain2-Publishandconsumeresources'></a>CDM - Domain 2 - Publish and consume resources
+####  13.1.2. <a name='CDM-Domain2-Publishandconsumeresources'></a>CDM - Domain 2 - Publish and consume resources
 
 ##### CDM - Contract Manager
 
@@ -2829,9 +2822,9 @@ Handles the storage and management of deployment scripts by infrastructure provi
 | Script Trigger | Represents a provisioning request for a deployment script. |
 | Script Identify | Represents metadata about deployment scripts, including their hash for integrity checks. |
 
-###  12.2. <a name='LogicalDataModel'></a>Logical Data Model
+###  13.2. <a name='LogicalDataModel'></a>Logical Data Model
 
-####  12.2.1. <a name='LDM-Domain1-OnboardingIAA'></a>LDM - Domain 1 - Onboarding & IAA
+####  13.2.1. <a name='LDM-Domain1-OnboardingIAA'></a>LDM - Domain 1 - Onboarding & IAA
 
 ##### LDM - Onboarding
 
@@ -3336,7 +3329,7 @@ Identity Attribute
 
   - **update\_timestamp**: The update timestamp
 
-####  12.2.2. <a name='LDM-Domain2-Publishandconsumeresources'></a>LDM - Domain 2 - Publish and consume resources
+####  13.2.2. <a name='LDM-Domain2-Publishandconsumeresources'></a>LDM - Domain 2 - Publish and consume resources
 
 ##### LDM - Contract Manager
 
@@ -3461,11 +3454,11 @@ Script Identify
 
   - **hash**: Hash of the deployment script.
 
-###  12.3. <a name='PhysicalDataModel'></a>Physical Data Model
+###  13.3. <a name='PhysicalDataModel'></a>Physical Data Model
 
 Attributes labelled with "NN" are Not Null.
 
-####  12.3.1. <a name='PDM-Domain1-OnboardingIAA'></a>PDM - Domain 1 - Onboarding & IAA
+####  13.3.1. <a name='PDM-Domain1-OnboardingIAA'></a>PDM - Domain 1 - Onboarding & IAA
 
 Contains the export of the physical data model of IAA Microservice.
 Please refer to the LDM - Domain 1 - Onboarding & IAA for a description of entities and fields.
@@ -3900,7 +3893,7 @@ identity\_attribute
 
 - **update\_timestamp**: The update timestamp.
 
-####  12.3.2. <a name='PDM-Domain2-Publishandconsumeresources'></a>PDM - Domain 2 - Publish and consume resources
+####  13.3.2. <a name='PDM-Domain2-Publishandconsumeresources'></a>PDM - Domain 2 - Publish and consume resources
 
 ##### PDM - Contract Manager
 
@@ -3945,7 +3938,7 @@ Next to these architecture views, the following are provided:
 - Detailed technical specification that are particularly relevant for
     contributing to Simpl-Open and/or implementing it in a data space.
 
-##  13. <a name='TechnologyComponentsViews'></a>Technology Components Views
+##  14. <a name='TechnologyComponentsViews'></a>Technology Components Views
 
 Technology components views are presented per functional domain in following sub-sections. For each functional domain, are presented:
 
@@ -3957,7 +3950,7 @@ Technology components views are presented per functional domain in following sub
     of the technology components are used to satisfy different (parts
     of) business processes.
 
-###  13.1. <a name='TCV-Domain1-OnboardingIAA'></a>TCV - Domain 1 - Onboarding & IAA
+###  14.1. <a name='TCV-Domain1-OnboardingIAA'></a>TCV - Domain 1 - Onboarding & IAA
 
 This perspective illustrates the correlation between the architectural elements and the technologies, components, and interfaces intended for use in implementing the application components.
 
@@ -4049,7 +4042,7 @@ Document Validation
     API must be exposed through a well-established OpenAPI contract
     (Document Validation API).
 
-####  13.1.1. <a name='TCVDynamic-BP03A-OnboardingofanewdataspaceParticipant-Providersdata-application-infrastructureConsumers'></a>TCV Dynamic - BP 03A - Onboarding of a new data space Participant - Providers (data - application - infrastructure) & Consumers
+####  14.1.1. <a name='TCVDynamic-BP03A-OnboardingofanewdataspaceParticipant-Providersdata-application-infrastructureConsumers'></a>TCV Dynamic - BP 03A - Onboarding of a new data space Participant - Providers (data - application - infrastructure) & Consumers
 
 This perspective illustrates the interactions and the flows between all the technological components.
 
@@ -4267,7 +4260,7 @@ participant kcp
 end
 ```
 
-####  13.1.2. <a name='TCVDynamic-BP03B-Onboardingofanewdataspace-ParticipantEnd-User'></a>TCV Dynamic - BP 03B - Onboarding of a new data space - Participant End- User
+####  14.1.2. <a name='TCVDynamic-BP03B-Onboardingofanewdataspace-ParticipantEnd-User'></a>TCV Dynamic - BP 03B - Onboarding of a new data space - Participant End- User
 
 This perspective illustrates the interactions and the flows between all the technological components.
 
@@ -4308,7 +4301,7 @@ t1 --> u: ok, role assigned
 end
 ```
 
-###  13.2. <a name='TCV-Domain2-Publishandconsumeresources'></a>TCV - Domain 2 - Publish and consume resources
+###  14.2. <a name='TCV-Domain2-Publishandconsumeresources'></a>TCV - Domain 2 - Publish and consume resources
 
 This perspective illustrates the correlation between the architectural elements and the technologies, components, and interfaces intended for use in implementing the application components.
 
@@ -4468,13 +4461,13 @@ Catalogue
 
 - The **Syntax Validation** service is implemented with RDFLib pySHACL.
 
-####  13.2.1. <a name='TCVDynamic-BP05B-Providermanagesresourcedescriptions'></a>TCV Dynamic - BP 05B - Provider manages resource descriptions
+####  14.2.1. <a name='TCVDynamic-BP05B-Providermanagesresourcedescriptions'></a>TCV Dynamic - BP 05B - Provider manages resource descriptions
 
 This perspective illustrates the interactions and the flows between all the technological components.
 
 ![](./media/image100.png)
 
-####  13.2.2. <a name='TCVDynamic-BP06-Consumersearchesresourcesindataspacecatalogues'></a>TCV Dynamic - BP 06 - Consumer searches resources in data space catalogues
+####  14.2.2. <a name='TCVDynamic-BP06-Consumersearchesresourcesindataspacecatalogues'></a>TCV Dynamic - BP 06 - Consumer searches resources in data space catalogues
 
 This perspective illustrates the interactions and the flows between all the technologies.
 
@@ -4486,19 +4479,19 @@ The first one includes a client that offers a UI to the end user. The frontend a
 
 In the Governance Authority instance, apart from the already mentioned components, there is the Query Mapper & Filter Adapter which is in charge of translating the incoming query to the required query language and applying the filtering based on access policies. Then this last component redirects the resulting query to the API of the catalogue. The XFSC catalogue includes an internal search engine that will be used to perform the query on the Self-description present underneath Neo4J DB. The catalogue has behind also a Postgres DB for managing metadata and ensuring efficient file identification and data consistency.
 
-####  13.2.3. <a name='TCVDynamic-BP07-ConsumerandProviderestablishausagecontractforselectedcatalogueitems'></a>TCV Dynamic - BP 07 - Consumer and Provider establish a usage contract for selected catalogue items
+####  14.2.3. <a name='TCVDynamic-BP07-ConsumerandProviderestablishausagecontractforselectedcatalogueitems'></a>TCV Dynamic - BP 07 - Consumer and Provider establish a usage contract for selected catalogue items
 
 This perspective illustrates the interactions and the flows between all the technological components.
 
 ![](./media/image102.png)
 
-####  13.2.4. <a name='TCVDynamic-BP08-ConsumerconsumesaninfrastructureresourcefromaProvider'></a>TCV Dynamic - BP 08 - Consumer consumes an infrastructure resource from a Provider
+####  14.2.4. <a name='TCVDynamic-BP08-ConsumerconsumesaninfrastructureresourcefromaProvider'></a>TCV Dynamic - BP 08 - Consumer consumes an infrastructure resource from a Provider
 
 This perspective illustrates the interactions and the flows between all the technological components.
 
 ![](./media/image103.png)
 
-####  13.2.5. <a name='TCVDynamic-BP09A-ConsumerconsumesadataresourcefromaProvider'></a>TCV Dynamic - BP 09A - Consumer consumes a data resource from a Provider
+####  14.2.5. <a name='TCVDynamic-BP09A-ConsumerconsumesadataresourcefromaProvider'></a>TCV Dynamic - BP 09A - Consumer consumes a data resource from a Provider
 
 This perspective illustrates the interactions and the flows between all the technologies.
 
@@ -4512,7 +4505,7 @@ The EDC connector is in charge of various steps of the Dataspace protocol. In pa
 
 In the consumption process policies should be checked and this action is performed by the Policy Module present in the EDC connector Java backend.
 
-####  13.2.6. <a name='TCVDynamic-BP09B-Consumerreceivesadataprocessingserviceonadataresourceviaanapplication'></a>TCV Dynamic - BP 09B - Consumer receives a data processing service on a data resource via an application
+####  14.2.6. <a name='TCVDynamic-BP09B-Consumerreceivesadataprocessingserviceonadataresourceviaanapplication'></a>TCV Dynamic - BP 09B - Consumer receives a data processing service on a data resource via an application
 
 This perspective illustrates the interactions and the flows between all the technologies.
 
@@ -4524,7 +4517,7 @@ The data consumption BP which encompasses also the infrastructure provider is ad
 
 The request from the user is directed to the Data provider EDC connector Java backend which forwards the request to the custom EDC extension connector that is capable of interacting with infrastructure Provider APIs.
 
-###  13.3. <a name='TCV-Domain3-ManagementOperationofDataSpace'></a>TCV - Domain 3 - Management/Operation of Data Space
+###  14.3. <a name='TCV-Domain3-ManagementOperationofDataSpace'></a>TCV - Domain 3 - Management/Operation of Data Space
 
 This section describes the architecture for Monitoring and Logging, within a single node (Simpl-Open agent) and does not (yet) consider inter-nodes setup.
 
@@ -4550,7 +4543,7 @@ Health check component query and collects health data from components across Sim
 
 Tracing captures detailed information about requests flow across Simpl-Open components to help to discover potential bottlenecks.
 
-##  14. <a name='TechnologyDeploymentView'></a>Technology Deployment View
+##  15. <a name='TechnologyDeploymentView'></a>Technology Deployment View
 
 The following Technology Deployment View describes how the different technology components are deployed for all Simpl-Open agent types (Governance Authority, Data Provider, Infrastructure Provider, Application Provider, Consumer):
 
@@ -4577,7 +4570,7 @@ Each agent is deployed inside its own **Kubernetes Namespace**. Three types of w
 
 **Kubernetes Services** are used to expose certain components, running as one or more pods, behind a single outward-facing endpoint, even when the workload is split across multiple nodes.
 
-##  15. <a name='TechnologyOpen-SourceProducts'></a>Technology Open-Source Products
+##  16. <a name='TechnologyOpen-SourceProducts'></a>Technology Open-Source Products
 
 The present section is divided into 2 parts:
 
@@ -4585,7 +4578,7 @@ Roadmap of 3 Years with draft consideration about Open-Source Software product s
 
 The Roadmap OSS selection is assumed to be valid until the respective capabilities are confirmed or amended by the Decisions that will happen in Agile fashion quarter by quarter.
 
-###  15.1. <a name='Simpl-OpenTechnologyRoadmap'></a>Simpl-Open Technology Roadmap
+###  16.1. <a name='Simpl-OpenTechnologyRoadmap'></a>Simpl-Open Technology Roadmap
 
 The following illustration presents the Draft 3 Years Roadmap of the Open-Source Software product selection to implement the functional capabilities required by Simpl-Open.
 
@@ -4649,7 +4642,7 @@ The draft table below provide a first rationale of selection identified as preli
 | Rule Manager (Eng opensource) | The Digital Enabler Rule Manager is a powerful tool designed for managing trigger rules and automated responses based on specific data values within your platform. This tool offers a user-friendly guided wizard for defining and implementing rules for data processing within the platform. | The Rule Manager was chosen as one of the tools for ata processing building block and data sharing building block due to its capability to create rules of varying complexity based on the data within the system and this gives the possibility of adding a monitoring layer in the processing steps. It integrates seamlessly with the Data Mashup Editor, providing a comprehensive solution for data manipulation. Its internal architecture is well-suited for cloud deployment, ensuring excellent performance and distributed executions. Furthermore, its graphical interface provides users with an intuitive experience, simplifying the process of effectively utilising the tool. |
 | Airflow | Apache Airflow is an open-source platform for developing, scheduling, and monitoring batch-oriented workflows.<https://airflow.apache.org/> | Airflow was chosen as the data orchestration component, in the supporting data services building block, due to its exceptional flexibility, allowing the installation of plugins as needed.Moreover, it seamlessly integrates with cloud architectures, providing excellent support for distributed execution in a microservices environment. |
 
-###  15.2. <a name='Simpl-OpenTechnologyChoices'></a>Simpl-Open Technology Choices
+###  16.2. <a name='Simpl-OpenTechnologyChoices'></a>Simpl-Open Technology Choices
 
 The table below presents the list of Open-Source Software currently used by Simpl-Open.
 
@@ -4821,17 +4814,17 @@ The following table links the OSS components to their architecture documentation
 | PostgreSQL | <https://www.postgresql.org/docs/> current/tutorial-arch.html | <https://www.postgresql.org/docs/> current/install-binaries.html |
 | Spring Cloud Gateway | <https://cloud.spring.io/spring-cloud-> gateway/reference/html/#gateway- how-it-works | <https://cloud.spring.io/spring-> cloud-gateway/reference/html/ |
 
-##  16. <a name='DetailedTechnicalSpecifications'></a>Detailed Technical Specifications
+##  17. <a name='DetailedTechnicalSpecifications'></a>Detailed Technical Specifications
 
 This section presents technical implementation details that are particularly relevant for contributing to Simpl- Open and/or implementing it in a Data Space.
 
-###  16.1. <a name='IdentificationAuthenticationAuthorisation'></a>Identification, Authentication & Authorisation
+###  17.1. <a name='IdentificationAuthenticationAuthorisation'></a>Identification, Authentication & Authorisation
 
 The IAA 2-Tier approach in Simpl-Open is already described in the **Data Spaces Concepts section of the Simpl-Open High-Level Overview.**
 
 Because of the 2-Tier approach, the components are grouped into Tier 1 and Tier 2.
 
-####  16.1.1. <a name='Tier1IAAComponents'></a>Tier 1 IAA Components
+####  17.1.1. <a name='Tier1IAAComponents'></a>Tier 1 IAA Components
 
 Tier 1 is meant to be under the control of the governance of the organisation that became a Participant of a Dataspace, its components are local to the participant agent and are dedicated to enabling and controlling the access of the organisation's end users to the resources/functionalities offered by the Simpl-Open agent and are:
 
@@ -4849,7 +4842,7 @@ This component manages permissions, determining what actions each end user is au
 
 **RBAC** policies will be applied to check if the end user has the authorisation to access the requested agent resource/functionality based upon its assigned roles.
 
-####  16.1.2. <a name='Tier1Credential'></a>Tier 1 Credential
+####  17.1.2. <a name='Tier1Credential'></a>Tier 1 Credential
 
 The tier 1 credential consists of an OpenID Connect (OAuth 2.0) [AccessToken](https://oauth.net/2/access-tokens/)<sup>88</sup> issued by the **Tier 1 Authentication Provider**, in the form of a JWT ([rfc7519](https://datatracker.ietf.org/doc/html/rfc7519)<sup>89</sup>) that contains standard [claims](https://openid.net/specs/openid-connect-core-1_0.html#Claims)<sup>90</sup> extended with the following four custom claims:
 
@@ -4908,7 +4901,7 @@ user belonging to this role owns it and is represented as in the following examp
 this will also be included in every tier 1 access token with the claim name "**identity\_attributes**" of the JWT <span id="_bookmark91"
 class="anchor"></span>([rfc7519](https://datatracker.ietf.org/doc/html/rfc7519)<sup>95</sup>)
 
-####  16.1.3. <a name='Tier1UserRoles'></a>Tier 1 User Roles
+####  17.1.3. <a name='Tier1UserRoles'></a>Tier 1 User Roles
 
 Tier 1 roles are the core elements on which the RBAC policies are enforced and are also used by the participant governance to assign a subset of Participant Identity Attributes (see Identity Attributes) to its end users.
 
@@ -4939,7 +4932,7 @@ Here is the updated list of Roles that are used inside Simpl-Open:
 | Kibana Business User | KIBANA_BUSINESS_USER | Role for accessing Kibana as a business user (binded to local Kibana user) | true | All Participan t |  |  |
 | Kibana Admin | KIBANA_ADMIN | Role for accessing Kibana as an admin (binded to local Kibana user) | true | All Participan t |  |  |
 
-####  16.1.4. <a name='Tier2IAAComponents'></a>Tier 2 IAA Components
+####  17.1.4. <a name='Tier2IAAComponents'></a>Tier 2 IAA Components
 
 Tier 2 is meant to be under the control of the Dataspace Governance Authority and is used by all participant agents to ensure secured and encrypted communications (see *Encryption* and *Guaranteed Authenticity/ Integrity* sections below), its components are both centralised (in the Authority Agent) and decentralised (local to all agents)
 
@@ -4996,7 +4989,7 @@ This component is realised through an **API Gateway,** more specifically **Sprin
 
 ABAC policies will be enforced in any agent-to-agent communication, by verifying whether the requestor's attributes are permitted to access the requested resource and if needed the enforcement of ABAC policies can be done also in both Tier 1 and Tier 2 credentials (to check if the identity attribute is also present in the Tier 1 credential used by the end user of the caller participant agent)
 
-####  16.1.5. <a name='Tier2Credential'></a>Tier 2 Credential
+####  17.1.5. <a name='Tier2Credential'></a>Tier 2 Credential
 
 The Tier 2 credential has the form of an X509 Certificate and is issued by a Certificate Authority embedded in the **Identity Provider Federation**.
 
@@ -5083,7 +5076,7 @@ This section is dedicated to listing all components divided by Frontend FE and B
 |  | Infra. Deployment Script Management BE | YES | NO |
 |  |  |  |  |
 
-###  16.2. <a name='Self-Descriptions'></a>Self-Descriptions
+###  17.2. <a name='Self-Descriptions'></a>Self-Descriptions
 
 The metadata will be described as self-descriptions. These are described in this section.
 
@@ -5180,7 +5173,7 @@ This export shall cover account data e.g., account holder’s billing informatio
 | accessType | 1 | xsd:string | type of data support: digital , ph ysical |
 | formatType | 1 | xsd:string | type of Media Types (formerly known as MIME types) as defined bythe IANA102. |
 
-####  16.2.1. <a name='QualityRules'></a>Quality Rules
+####  17.2.1. <a name='QualityRules'></a>Quality Rules
 
 Currently, only *mandatory quality rules* are supported. A Quality Score can only be calculated for recommended quality rules thus this will also not be supported.
 
@@ -5249,7 +5242,7 @@ Next, it is checked whether all the mandatory rules are fulfilled and if the sco
 
 ![](./media/image128.png)
 
-####  16.2.2. <a name='Self-DescriptionTooling'></a>Self-Description Tooling
+####  17.2.2. <a name='Self-DescriptionTooling'></a>Self-Description Tooling
 
 The self-description tooling consists of four different components that are all in their respective repositories:
 
@@ -5422,7 +5415,7 @@ Examples:
 
 <span id="Policies" class="anchor"></span>Constraints can be defined according to [Shapes Constraint Language](https://www.w3.org/TR/shacl/#property-shapes)<sup>109</sup>
 
-###  16.3. <a name='Policies'></a>Policies
+###  17.3. <a name='Policies'></a>Policies
 
 For this context, both access and usage policies for resources (Data, Application, or Infrastructure) are defined.
 
@@ -5847,7 +5840,7 @@ A dataset contains sensitive health research data. The data provider wants to en
 
 ![](./media/image137.png)
 
-###  16.4. <a name='FederatedCatalogue'></a>Federated Catalogue
+###  17.4. <a name='FederatedCatalogue'></a>Federated Catalogue
 
 Simpl is using the [XFSC Federated Catalogue](https://gitlab.eclipse.org/eclipse/xfsc/cat)<sup>110</sup> as a Catalogue for Data, Apps and Infrastructure (see [architecture document of XFSC Federated Catalogue](https://gaia-x.gitlab.io/data-infrastructure-federation-services/cat/architecture-document/architecture/catalogue-architecture.html)<sup>111</sup>).
 
@@ -5867,7 +5860,7 @@ The components are:
 
 The architecture of the core component is described in the next sections.
 
-####  16.4.1. <a name='Authentication'></a>Authentication
+####  17.4.1. <a name='Authentication'></a>Authentication
 
 The authentication component is responsible for authenticating users.
 This is not a central component of the catalogue, as it will be implemented by Lot 1 "Authentication & Authorisation" of the GXFS-DE project. For the catalogue implementation, a mock integration is shown, using common, off the shelf software that implements the OpenID Connect standard\[[14](https://gaia-x.gitlab.io/data-infrastructure-federation-services/cat/architecture-document/architecture/catalogue-architecture.html#_footnotedef_14)112\].
@@ -5891,7 +5884,7 @@ For the implementation, Keycloak will be used. It is widely used and also part o
 An alternative implementation would be Lissi\[[16](https://gaia-x.gitlab.io/data-infrastructure-federation-services/cat/architecture-document/architecture/catalogue-architecture.html#_footnotedef_16)114\].
 It is not further considered, as it is not as mature as Keycloak.
 
-####  16.4.2. <a name='Graphdatabase'></a>Graph database
+####  17.4.2. <a name='Graphdatabase'></a>Graph database
 
 The graph database holds the claims of verified, active Self-Descriptions. Claims of Self-Descriptions that fail the verification are not added to the graph database. Claims of Deprecated, Expired or Revoked Self- Descriptions will be deleted from the Graph database.
 
@@ -5920,13 +5913,13 @@ Neo4j is used as implementation of the Graph database.
 
 3. [https://gaia-x.gitlab.io/data-infrastructure-federation-services/cat/architecture-document/architecture/catalogue-architecture.html\#\_footnotedef\_17](<https://gaia-x.gitlab.io/data-infrastructure-federation-services/cat/architecture-document/architecture/catalogue-architecture.html#_footnotedef_17>)
 
-####  16.4.3. <a name='FileStore'></a>File Store
+####  17.4.3. <a name='FileStore'></a>File Store
 
 The File Store is responsible to persist all file-based content submitted to the catalogue. These are Self- Descriptions and Schemas.
 
 For the sake of simplicity, a folder in the file system is used as a file store. For future scalability the file store can be simply realised using an Object Storage or Database.
 
-####  16.4.4. <a name='MetadataStore'></a>Metadata Store
+####  17.4.4. <a name='MetadataStore'></a>Metadata Store
 
 In the Metadata Store persists the metadata for the elements (Self-Descriptions, Schemas and Trust Anchors). It allows to efficiently identify the relevant files in the file storage, to process the incoming requests.
 
@@ -5938,7 +5931,7 @@ Todo: include the sections in our Wiki
 - Federated Catalogue - Verification of self-description \[WiP\]
 - Architecture Decisions
 
-###  16.5. <a name='Contract'></a>Contract
+###  17.5. <a name='Contract'></a>Contract
 
 The state machine for a Contract Negotiation is visualised in the figure below:
 
@@ -5988,7 +5981,7 @@ These steps are described in [Transfer-01-negotation](https://github.com/eclipse
 
 After successful negotiation process the transfer process can be started.
 
-###  16.6. <a name='InfrastructureProvisioning'></a>Infrastructure Provisioning
+###  17.6. <a name='InfrastructureProvisioning'></a>Infrastructure Provisioning
 
 In the first step, the Infrastructure Provider (or APP/Data Providers, upon their need) can use the Deployment
 
@@ -6024,7 +6017,7 @@ The communication between the triggering module and the infrastructure provision
 
 1. <https://github.com/eclipse-edc/Samples/tree/main/transfer/transfer-01-negotiation>
 
-###  16.7. <a name='DataSharing'></a>Data Sharing
+###  17.7. <a name='DataSharing'></a>Data Sharing
 
 [The data sharing between two participant agents is done via two connectors based on Eclipse Dataspace Protocol<sup>126</sup> relying on the](https://projects.eclipse.org/proposals/eclipse-dataspace-protocol) [IDSA Dataspace Protocol](https://github.com/International-Data-Spaces-Association/ids-specification)[<sup>127</sup>).
 Dataspace protocol is divided into two parts: First](https://projects.eclipse.org/proposals/eclipse-dataspace-protocol) Contract Negotiation has to be invoked and after successful negotiation the Transfer process can be invoked. Contract Negotiation is done via [contract negotiation protocol](https://docs.internationaldataspaces.org/ids-knowledgebase/v/dataspace-protocol/contract-negotiation/contract.negotiation.protocol) <sup>128</sup>for the data exchange service based on the trust protocol defined by Gaia-x.
@@ -6117,7 +6110,7 @@ Either pull or push pattern can be used for transfer process:
 
 Description according to SAMPLES from EDC: <https://github.com/eclipse-edc/Samples/tree/main/transfer>
 
-####  16.7.1. <a name='Consumerpullsup151sup'></a>Consumer pull <sup>151</sup>
+####  17.7.1. <a name='Consumerpullsup151sup'></a>Consumer pull <sup>151</sup>
 
 Following diagram presents the state machine for this case:
 
@@ -6161,7 +6154,7 @@ Once this process is completed, the consumer backend applications can use the re
 
 1. [https://eclipse-edc.github.io/docs/\#/submodule/Connector/docs/developer/transfer-process?id=consumer-pull](https://eclipse-edc.github.io/docs/%23/submodule/Connector/docs/developer/transfer-process?id=consumer-pull)
 
-####  16.7.2. <a name='Providerpushsup152sup'></a>Provider push <sup>152</sup>
+####  17.7.2. <a name='Providerpushsup152sup'></a>Provider push <sup>152</sup>
 
 Following diagram presents the state machine for this case:
 
@@ -6222,9 +6215,9 @@ The community also provides [automatic builds](https://superset.apache.org/docs/
 6. <https://hub.docker.com/r/apache/superset>
 
 
-###  16.8. <a name='LoggingMonitoringReporting'></a>Logging, Monitoring & Reporting
+###  17.8. <a name='LoggingMonitoringReporting'></a>Logging, Monitoring & Reporting
 
-####  16.8.1. <a name='Typesoflogs-Referencemodel'></a>Types of logs - Reference model
+####  17.8.1. <a name='Typesoflogs-Referencemodel'></a>Types of logs - Reference model
 
 The following table identifies the different types of logs that can be generated by an IT system together with their definition/description:
 
@@ -6243,7 +6236,7 @@ Submission of a contract offer by a provider to a consumer.
 
 For the sake of simplicity, application, database, system, network and security logs are grouped under the more generic term of **Technical Logs**.
 
-####  16.8.2. <a name='UseCasesandTypesofLogs'></a>Use Cases and Types of Logs
+####  17.8.2. <a name='UseCasesandTypesofLogs'></a>Use Cases and Types of Logs
 
 | Use case | Type of logs required | Type of metrics required | Description |
 | --- | --- | --- | --- |
@@ -6255,7 +6248,7 @@ For the sake of simplicity, application, database, system, network and security 
 |  |  | Infrastruct ure metrics | Infrastructure metrics generated by the deployed components of the agent (CPU, RAM, Disk, ...). |
 | Monitor the health of the Simpl-Open agent. |  | Health check | Health is not logged but only monitored (the monitoring queries each technical component in real time to get its health status). |
 
-####  16.8.3. <a name='BusinessLoggingMonitoring'></a>Business Logging & Monitoring
+####  17.8.3. <a name='BusinessLoggingMonitoring'></a>Business Logging & Monitoring
 
 Business logs are generated for each type of operation on the Simpl-Open agent:
 
@@ -6328,7 +6321,7 @@ Routes and ABAC/RBAC rules are loaded in the API Gateways through YAML files.
 
 A separate configuration YAML file that maps routes and specific parameters (e.g. HTTP 200 response code) will be created. Currently, only a static configuration is supported. In a future release, it is aimed to support hot config changes.
 
-####  16.8.4. <a name='ResourceConsumptionLoggingMonitoring'></a>Resource Consumption Logging & Monitoring
+####  17.8.4. <a name='ResourceConsumptionLoggingMonitoring'></a>Resource Consumption Logging & Monitoring
 
 Consumption of a resource (infrastructure/data/application) is logged and monitored for 2 main use cases :
 
@@ -6415,11 +6408,11 @@ Both the status of the resource and infrastructure metrics can be collected thro
 
 - VMWare API for VMs.
 
-####  16.8.5. <a name='Reporting-1'></a>Reporting
+####  17.8.5. <a name='Reporting-1'></a>Reporting
 
 * Simpl-Open Security Architecture
 
-##  17. <a name='IntroductionandPerimeterofIntervention'></a>Introduction and Perimeter of Intervention
+##  18. <a name='IntroductionandPerimeterofIntervention'></a>Introduction and Perimeter of Intervention
 
 The scope of Simpl-Open's security is limited to its role as an agent that facilitates communication between participants (nodes).
 
@@ -6482,7 +6475,7 @@ This section focuses exclusively on the architecture of Simpl-Open as a product.
 
 Separate architecture documents will be created for each deployment of Simpl-Open, including IT security plans tailored to specific Data Spaces and detailing the responsibilities assigned to each participant.
 
-##  18. <a name='DevSecOpsSecurityArchitecturerelatedaspects'></a>DevSecOps Security Architecture related aspects
+##  19. <a name='DevSecOpsSecurityArchitecturerelatedaspects'></a>DevSecOps Security Architecture related aspects
 
 Several aspects of Security have been implemented specifically into the DevSecOps Approach section of the Architecture document, on those areas:
 
@@ -6501,13 +6494,13 @@ as SW product.
 
 2. <https://velero.io/>
 
-##  19. <a name='Simpl-OpenProductSecurityArchitecture'></a>Simpl-Open (Product) Security Architecture
+##  20. <a name='Simpl-OpenProductSecurityArchitecture'></a>Simpl-Open (Product) Security Architecture
 
 The following tables present the features that have already been introduced as part of the security architecture of Simpl-Open.
 
 These features were identified consequently to other business features described in SC1 Annex 1 or were implemented based on standard best practices in application architecture.
 
-###  19.1. <a name='FunctionalSecurity'></a>Functional Security
+###  20.1. <a name='FunctionalSecurity'></a>Functional Security
 
 The following table presents the features that have been analysed and designed to address the security aspects listed below.
 
@@ -6524,7 +6517,7 @@ The following table presents the features that have been analysed and designed t
 | 9 | Communication | All | Encryption Integrity Authentication | Simpl-Open High Level Overview &gt; Data Space Concepts (see "Data Space Participant: Tier I and Tier II") |
 | 10 | Logging | All | Logging Monitoring Reporting | Simpl-Open Technology Architecture &gt; Detailed Technical Specifications &gt; Logging, Monitoring &amp; Reporting |
 
-###  19.2. <a name='TechnicalSecurity'></a>Technical Security
+###  20.2. <a name='TechnicalSecurity'></a>Technical Security
 
 Technical security includes deployment aspects of the open-source technology components, which are outlined below. These have been implemented based on general secure development guidelines and standard security architecture patterns.
 
@@ -6538,7 +6531,7 @@ Technical security includes deployment aspects of the open-source technology com
 | 6 | Tier 2 Authentication | All | Tier 2 AuthenticationProvider microservice | Simpl-Open Technology Architecture &gt; Technology Components Views &gt; TCV - Domain 1 - Onboarding &amp; IAA |
 | 7 | Logging | All | Monitoring Service (ELK) | Simpl-Open Technology Architecture &gt; Technology Components Views &gt; TCV - Domain 3 - Management/ Operation of Data Space |
 
-####  19.2.1. <a name='DeploymentConsideration'></a>Deployment Consideration
+####  20.2.1. <a name='DeploymentConsideration'></a>Deployment Consideration
 
 Next to the above features implemented as part of the Simpl-Open product, every participant should consider the following typical infrastructure deployment practices (outside of Simpl-Open scope), including technical security / hardening features, such as:
 
@@ -6556,7 +6549,7 @@ These recommended measures are depicted on the following figure:
 
 ![](./media/image146.png)
 
-####  19.2.2. <a name='Agent-to-AgentCommunication-Details'></a>Agent-to-Agent Communication - Details
+####  20.2.2. <a name='Agent-to-AgentCommunication-Details'></a>Agent-to-Agent Communication - Details
 
 This section describes the handshake process to establish a secured mTLS connection with another agent.
 
@@ -6646,7 +6639,7 @@ Handshake process steps:
 
 ![](./media/image148.png)
 
-####  19.2.3. <a name='PrinciplesofOperationsSecurity:TechnicalAccountsforAdministration'></a>Principles of Operations Security: Technical Accounts for Administration
+####  20.2.3. <a name='PrinciplesofOperationsSecurity:TechnicalAccountsforAdministration'></a>Principles of Operations Security: Technical Accounts for Administration
 
 The administration of the Simpl-Open agent requires technical accounts that are allowed to:
 
@@ -6660,7 +6653,7 @@ This section gives an overview of the architecture for the DevSecOps tools and e
 
 ![](./media/image149.png)
 
-##  20. <a name='Overview'></a>Overview
+##  21. <a name='Overview'></a>Overview
 
 This architecture diagram below shows the main components of the DevSecOps toolchain used to comply with the above-mentioned approach for the development of Simpl-Open.
 
@@ -6680,7 +6673,7 @@ Tickets, test cases and test reports are found in Jira, which is set up along wi
 
 ![](./media/image150.png)
 
-##  21. <a name='PlanningandDesignofClusters'></a>Planning and Design of Clusters
+##  22. <a name='PlanningandDesignofClusters'></a>Planning and Design of Clusters
 
 The DevSecOps team provides the infrastructure resources to the development teams. It is responsible for the setup of the Kubernetes clusters on OVH and the management of those.
 
@@ -6700,9 +6693,9 @@ The table below shows the different stages and what they are used for.
 | Int | The int stage is dedicated to comprehensive testing of features and fixes before they are promoted to release branch;Used for functional testing of API endpoints and correct interaction between different components. | Synthetic, manually created data per dev test to conduct functional testing of individual product;May use sanitised production data. The sanitisation process will ensure no sensitive information will be used. | n/a | QA engin eers for testin g | rele ase can did ate ver sio ns | Manual sync for release candidate s |
 | Pre- Prod | The pre-prod stage serves as a pre-production environment where the validation of the system's end-to- end workflows (End-to end testing) are taking place from user scenario point of view;Also, this stage is responsible for all non-functional testing (load/ stress testing, security testing by DAST). | Subset of production data or representati ve data to simulate the production environmen t accurately;Data will be sanitised or anonymise d to protect sensitive information while preserving the integrity of the dataset. | n/a | E2Etestin g team | sta ble rele ase ver sio ns | manual sync for released versionsAimed to automate as much as feasible as maturity grows |
 
-##  22. <a name='ClusterProvisioningandSetup'></a>Cluster Provisioning and Setup
+##  23. <a name='ClusterProvisioningandSetup'></a>Cluster Provisioning and Setup
 
-###  22.1. <a name='EnvironmentOnboardingProcess'></a>Environment Onboarding Process
+###  23.1. <a name='EnvironmentOnboardingProcess'></a>Environment Onboarding Process
 
 If a Dev-Team needs a new environment for any stage, they need to create an issue in the following GitLab repo: Simpl/Operations/Environment-onboarding.
 
@@ -6718,11 +6711,11 @@ Process Description:
 
 4. Grant access to Rancher project and Argo CD project.
 
-##  23. <a name='SecurityandAccessControl'></a>Security and Access Control
+##  24. <a name='SecurityandAccessControl'></a>Security and Access Control
 
 The following best practices are used to secure the environments.
 
-###  23.1. <a name='AccessManagement'></a>Access Management
+###  24.1. <a name='AccessManagement'></a>Access Management
 
 Access is granted / revoked based on the process described below.
 
@@ -6740,7 +6733,7 @@ Access is granted / revoked based on the process described below.
 | LEAD DEVELOPER OPS | Developers with code ownership and elevated security + infrastructure privileges |
 | TESTER | Testers who will take part in the testing of developed code |
 
-###  23.2. <a name='Mappingofbasicroles'></a>Mapping of basic roles
+###  24.2. <a name='Mappingofbasicroles'></a>Mapping of basic roles
 
 This table shows the mapping between the basic roles and the internal roles within each tool.
 
@@ -6758,7 +6751,7 @@ Keycloak is used as a central instance for user management and providing the log
 
 ![](./media/image152.png)
 
-###  23.3. <a name='SecurityChecks'></a>Security Checks
+###  24.3. <a name='SecurityChecks'></a>Security Checks
 
 Application security scans will be done by Fortify on Demand (FoD). The scope is the following:
 
@@ -6847,7 +6840,7 @@ While SAST, SCA and Container Scanning are integrated into the component pipelin
 This testing type may require a runtime of up to 2-3 days by Fortify.
 Once the testing is complete the Fortify dashboard will provide an overview of the results. Similarly to SAST and SCA developers can review the identified issues and act on them as necessary.
 
-###  23.4. <a name='Kubernetesbestpractices'></a>Kubernetes best practices
+###  24.4. <a name='Kubernetesbestpractices'></a>Kubernetes best practices
 
 In order to set up a flexible and scalable environment for managing our containerised applications, Kubernetes has been identified as the best fit technology. The primary reasons for the choice are:
 
@@ -6878,13 +6871,13 @@ Main features of Kubernetes:
 
 - **Regular Updates and Patching**: To keep the Kubernetes distribution and components up-to-date with the latest security patches regular updates are done. Since Kubernetes is a managed service, updates are made available by OVH. Admins regularly check update options and decide to stay with the current version or update.
 
-##  24. <a name='ContinuousDeploymentandGitOps'></a>Continuous Deployment and GitOps
+##  25. <a name='ContinuousDeploymentandGitOps'></a>Continuous Deployment and GitOps
 
 This section outlines the implementation of continuous deployment (CD) and GitOps in Simpl-Open using GitLab CI/CD, Helm Charts, Argo CD and multiple environments.
 
 The goal is to automate the release management process, ensuring consistent and reliable deployments across various environments.
 
-###  24.1. <a name='Architecture'></a>Architecture
+###  25.1. <a name='Architecture'></a>Architecture
 
 The architecture consists of:
 
@@ -6906,7 +6899,7 @@ The architecture consists of:
 
 2. **Multiple Environments**: The deployment is done in multiple environments.
 
-###  24.2. <a name='GitFlow'></a>GitFlow
+###  25.2. <a name='GitFlow'></a>GitFlow
 
 The project uses GitFlow, as a branching strategy for Git repositories designed to streamline collaboration and manage releases in software projects. GitFlow has become widely adopted in software development workflows, especially for projects with regular release cycles.
 
@@ -6938,7 +6931,7 @@ In GitLab (code.europa.eu) the main and develop branches are set up as protected
 
 SIMPL-1234). Developers remove the feature branch after merging to develop.
 
-###  24.3. <a name='CICDPipeline'></a>CI/CD Pipeline
+###  25.3. <a name='CICDPipeline'></a>CI/CD Pipeline
 
 The pipeline is implemented using GitLab CI/CD. The are multiple steps included to ensure proper testing and security before the deployment:
 
@@ -6966,7 +6959,7 @@ Pipeline features:
 
 Pipeline runs can be tracked on the UI of GitLab. Issues are indicated by the progress diagrams on the UI, details are provided by GitLab based on the logs of the failing jobs.
 
-###  24.4. <a name='ReleaseManagement'></a>Release Management
+###  25.4. <a name='ReleaseManagement'></a>Release Management
 
 The release management process will be carried out on two distinct levels (App of Apps concept):
 
@@ -6997,7 +6990,7 @@ As an overall concept, the release management process is automated using GitLab 
 
 4. **Verify**: Verify the deployment by running tests and monitoring application logs.
 
-###  24.5. <a name='HelmCharts'></a>Helm Charts
+###  25.5. <a name='HelmCharts'></a>Helm Charts
 
 Helm Charts are used to manage components and Kubernetes applications.  Similarly, Helm Charts define the application on Agent level.
 
@@ -7024,7 +7017,7 @@ Benefits of the App of Apps Concept
 - **GitOps Alignment**: Integrates seamlessly with GitOps workflows
     for declarative management.
 
-###  24.6. <a name='ArgoCD'></a>Argo CD
+###  25.6. <a name='ArgoCD'></a>Argo CD
 
 Argo CD is used to automate the deployment process. It is deployed in each environment to support the release process.
 
@@ -7034,13 +7027,13 @@ Argo CD is used to automate the deployment process. It is deployed in each envir
 
 3. **Deployment Strategies**: Choose deployment strategies for each application, such as rolling updates or blue-green deployments.
 
-##  25. <a name='Testing'></a>Testing
+##  26. <a name='Testing'></a>Testing
 
 The testing process is separated into different phases which are shown in the diagram below. The full test process is described in the testing document.
 
 ![](./media/image156.png)
 
-##  26. <a name='MonitoringandLogging'></a>Monitoring and Logging
+##  27. <a name='MonitoringandLogging'></a>Monitoring and Logging
 
 Monitoring and logging tools are used to track application performance and detect issues:
 
@@ -7060,7 +7053,7 @@ Currently, email based alerting mechanism is set up in Grafana to notify the ope
 
 Further extension of the infrastructure will be done with the deployment of Promtail and Loki.
 
-##  27. <a name='Backupandrestore'></a>Backup and restore
+##  28. <a name='Backupandrestore'></a>Backup and restore
 
 On the Kubernetes clusters Velero is used for backing up and restoring persistent volumes. The tool is deployed on the following clusters:
 
@@ -7077,19 +7070,19 @@ On the Kubernetes clusters Velero is used for backing up and restoring persisten
 Backup is done for the specific Namespaces configured for the process.
 Data restoration is carried out with the same tool.
 
-##  28. <a name='DeprovisionofEnvironments'></a>Deprovision of Environments
+##  29. <a name='DeprovisionofEnvironments'></a>Deprovision of Environments
 
 Deprovisioning refers to the process of removing or deleting resources that were initially provisioned. In this context, it involves removing the application from the Kubernetes clusters across different environments and deleting the infrastructure managed by Terraform.
 
 For Simpl there are two steps for the deprovisioning: One for the application and the second for the overall infrastructure to shut down Simpl completely.
 
-###  28.1. <a name='Step1:ApplicationDeprovisioning'></a>Step 1: Application Deprovisioning
+###  29.1. <a name='Step1:ApplicationDeprovisioning'></a>Step 1: Application Deprovisioning
 
 The application deployed via ArgoCD can be removed by deleting the relevant application resource. This can be achieved using the ArgoCD CLI or the ArgoCD API.
 
 Please note that this process has to be repeated for every instance of the application running on different Kubernetes clusters within each environment.
 
-###  28.2. <a name='Step2:InfrastructureDeprovisioning'></a>Step 2: Infrastructure Deprovisioning
+###  29.2. <a name='Step2:InfrastructureDeprovisioning'></a>Step 2: Infrastructure Deprovisioning
 
 Terraform maintains an up-to-date state file that reflects the current state of the infrastructure. To deprovision the infrastructure, it needs to be destroyed using Terraform.
 
@@ -7101,11 +7094,11 @@ If the infrastructure including the DevSecOps-Tools-Cluster is destroyed, also t
 
 # Annexes
 
-##  29. <a name='Annex1-Architecturebuildingblocks'></a>Annex 1 - Architecture building blocks
+##  30. <a name='Annex1-Architecturebuildingblocks'></a>Annex 1 - Architecture building blocks
 
 This Annex provides detailed descriptions of each of the building blocks that form Simpl-Open High Level Architecture.
 
-###  29.1. <a name='Integrationlayerarchitecture-1'></a>Integration layer architecture
+###  30.1. <a name='Integrationlayerarchitecture-1'></a>Integration layer architecture
 
 | | | |
 | --- | --- | --- |
@@ -7130,7 +7123,7 @@ This Annex provides detailed descriptions of each of the building blocks that fo
 |  | Policy engine | This building blocks provides technical enabler capability for the Policy Enforcement building block. |
 |  | Service mesh | The service mesh building block provides a dedicated infrastructure layer for facilitating service-to-service communications between services or microservices using a proxy. It provides various benefits such as providing observability into communications, providing secure connections and automating retries for failed requests. |
 
-###  29.2. <a name='Datalayerarchitecture-1'></a>Data layer architecture
+###  30.2. <a name='Datalayerarchitecture-1'></a>Data layer architecture
 
 | | | |
 | --- | --- | --- |
@@ -7150,7 +7143,7 @@ This Annex provides detailed descriptions of each of the building blocks that fo
 | Distributed execution | Data distribution management | As Simpl-Open connects data, applications and infrastructure, it should enable a distributed execution of algorithms. This building block manages the distribution of the data assets in such process. |
 | Data orchestration | Data orchestration | The main building block for taking siloed data from multiple data storage locations, combining them and making them available to data consumer applications. |
 
-###  29.3. <a name='Infrastructurelayerarchitecture-1'></a>Infrastructure layer architecture
+###  30.3. <a name='Infrastructurelayerarchitecture-1'></a>Infrastructure layer architecture
 
 ||||
 | --- | --- | --- |
@@ -7171,7 +7164,7 @@ This Annex provides detailed descriptions of each of the building blocks that fo
 | Distributed execution | Infrastructure management | The infrastructure management runs and clusters the underlying networked computers from different providers to create the impression that a single and reliable machine is processing the computations. It allows computations to be executed close to where the data is located. |
 | Infrastructure orchestration | Infrastructure orchestration | This building block is responsible for automating the provisioning of the infrastructure resources needed for the computations conducted on Simpl-Open. It allows the various infrastructure providers to interconnect and exposes them via a standard interface. |
 
-###  29.4. <a name='Administrationlayerarchitecture-1'></a>Administration layer architecture
+###  30.4. <a name='Administrationlayerarchitecture-1'></a>Administration layer architecture
 ||||
 | --- | --- | --- |
 | Contracts | Licenseasset management | Administrates any topic related to recommended licenses by both Simpl-Open and the Members States, compatibility and harmonisation between the different Data Spaces. |
@@ -7193,7 +7186,7 @@ This Annex provides detailed descriptions of each of the building blocks that fo
 | Logging | Logging | Record and manage events related to the state of the Simpl-Open agent, the usage of a resource and business events. |
 | Audit | Audit | The administrator can investigate the activities taking part in each of the layers of Simpl-Open to further develop a reporting about issues or non-compliant conditions of the resource at data or infrastructure stages. This building block gathers the information of auditing actions performed in Simpl-Open context, allowing to undertake organisational or legal measures that ensure the compliant functioning of Simpl-Open. |
 
-###  29.5. <a name='Governancelayerarchitecture-1'></a>Governance layer architecture
+###  30.5. <a name='Governancelayerarchitecture-1'></a>Governance layer architecture
 
 ||||
 | --- | --- | --- |
@@ -7203,13 +7196,13 @@ This Annex provides detailed descriptions of each of the building blocks that fo
 | CSIRT | Incident response | Coordination at the administration layer will give a response to security incidents with proper procedures to restore full Simpl-Open functionality as soon as possible. |
 |  | Threat monitori ng | Proactive threat monitoring and follow-up of possible malicious activities affecting Simpl-Open to avoid potential security breaches before they happen. |
 
-##  30. <a name='Annex2-Mappingbetweenfunctionalrequirementsandcomponents'></a>Annex 2 - Mapping between functional requirements and components
+##  31. <a name='Annex2-Mappingbetweenfunctionalrequirementsandcomponents'></a>Annex 2 - Mapping between functional requirements and components
 
 While L2 requirements are mapped to functional requirements through the use of components in Jira, the table below provides an extract from this mapping.
 
 ![](./media/image157.png)
 
-##  31. <a name='Annex3-Non-FunctionalRequirements'></a>Annex 3 - Non-Functional Requirements
+##  32. <a name='Annex3-Non-FunctionalRequirements'></a>Annex 3 - Non-Functional Requirements
 
 This section provides an initial list of requirements stemming from the Simpl-Open tender specifications and which could drive elicitation of Simpl-Open non-functional requirements.
 
