@@ -3893,21 +3893,75 @@ identity\_attribute
 
 ![](./media/image91.png)
 
-| DBML |  |
-| --- | --- |
-| DBML |  |
-| 12345678910 | Table contract_agreements { contract_agreement_id UUID [primary key]contract_definition_id uuid consumer_signature_date timestamptz provider_signature_date timestamptz status textcontract_negotiation_id text asset_id textprovider_id textconsumer_id text |
+DBML
+```DBML
+Table contract_agreements {
+    contract_agreement_id UUID [primary key]
+    contract_definition_id uuid 
+    consumer_signature_date timestamptz 
+    provider_signature_date timestamptz 
+    status text
+    contract_negotiation_id text 
+    asset_id text
+    provider_id text
+    consumer_id text
+}
+```
 
 ##### PDM - Infrastructure Provider Storage
 
 ![](./media/image92.jpeg)
 
+Infrastructure Provider - PDM
 ```sql
-**Table** script\_trigger { id **BIGINT** \[pk, increment\] decommissioned\_date\_time **TIMESTAMP** provisioned\_date\_time **TIMESTAMP** key\_user **VARCHAR**(255) key\_vault **VARCHAR**(255) requester\_email **VARCHAR**(255) requester\_unique\_id **VARCHAR**(255) resource\_status **VARCHAR**(255) status **VARCHAR**(255) script\_id **BIGINT** \[ref: &gt; deployment\_script.id\] volume\_id **VARCHAR**(255) datacenter\_id **VARCHAR**(255) error\_message TEXT }
+Table infrastructure_provider {
+    id BIGINT [pk]
+    name VARCHAR(255)
+}
 
-**Table** script\_identify { id **BIGINT** \[pk\] deployment\_script\_id **VARCHAR**(50) \[**unique**\] hash **VARCHAR**(255) }
+Table deployment_script {
+    id BIGINT [pk, increment]
+    valid BOOLEAN
+    creation_date DATE
+    description VARCHAR(255)
+    file OID
+    gitea_sha VARCHAR(255)
+    location VARCHAR(255)
+    original_file_name VARCHAR(255)
+    title VARCHAR(100)
+    update_date DATE
+    cloud_provider_id BIGINT [ref: > infrastructure_provider.id]
+    script_identify_id BIGINT [ref: > script_identify.id, unique]
+}
 
-**Table** config\_file { id **BIGINT** \[pk, increment\] file\_name **VARCHAR**(255) file TEXT script\_id **BIGINT** \[ref: &gt; deployment\_script.id\] }
+Table script_trigger {
+    id BIGINT [pk, increment]
+    decommissioned_date_time TIMESTAMP
+    provisioned_date_time TIMESTAMP
+    key_user VARCHAR(255)
+    key_vault VARCHAR(255)
+    requester_email VARCHAR(255)
+    requester_unique_id VARCHAR(255)
+    resource_status VARCHAR(255)
+    status VARCHAR(255)
+    script_id BIGINT [ref: > deployment_script.id]
+    volume_id VARCHAR(255)
+    datacenter_id VARCHAR(255)
+    error_message TEXT
+}
+
+Table script_identify {
+    id BIGINT [pk]
+    deployment_script_id VARCHAR(50) [unique]
+    hash VARCHAR(255)
+}
+
+Table config_file {
+    id BIGINT [pk, increment]
+    file_name VARCHAR(255)
+    file TEXT
+    script_id BIGINT [ref: > deployment_script.id]
+}
 ```
 
 # Simpl-Open Technology Architecture
