@@ -4884,7 +4884,7 @@ A subset of those attributes can be assigned to Tier 1 roles (see Tier 1 User Ro
 
 4. <https://datatracker.ietf.org/doc/html/rfc7519>
 
-![](./media/image111.png)identity\_attributes : \[ "DATA\_CONSUMER", "DATA\_ACCESS\_LEVL1"\]
+identity\_attributes : \[ "DATA\_CONSUMER", "DATA\_ACCESS\_LEVL1"\]
 
 this will also be included in every tier 1 access token with the claim name "**identity\_attributes**" of the JWT <span id="_bookmark91"
 class="anchor"></span>([rfc7519](https://datatracker.ietf.org/doc/html/rfc7519)<sup>95</sup>)
