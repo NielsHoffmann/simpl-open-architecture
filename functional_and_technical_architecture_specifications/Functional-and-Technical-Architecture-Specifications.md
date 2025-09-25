@@ -4899,7 +4899,7 @@ Here is the updated list of Roles that are used inside Simpl-Open:
 | --- | --- | --- | --- | --- | --- | --- |
 | Tier 2 authorisation manager | T2IAA_M | In the Dataspace Governance Authority is the one who is in charge of defining and changing the onboarding procedure itself, like setting up the mandatory documents and the rules that will be followed by the onboarding process. | true | Governance Authority |  | IAA-ONB-FEIAA-ONB-BE |
 | Tier 2 authorisation operator | NOTARY | tier 2 authorisation operator, the one who is in charge of taking care of onboarding requests and follow their process. It will ask for further documents, it will comment on the onboarding requests and reject/approve the requests | true | Governance Authority |  | IAA-ONB-FEIAA-ONB-BE |
-| Tier 2 setup administration role | ONBO ARDER_M | tier 2 setup administrator role, the one who is in charge of finalising the tier 2 setup of an agent installation. | true | All Participan t |  | IAA- U&amp;R-FEIAA- U&amp;R-BE |
+| Tier 2 setup administration role | ONBOARDER_M | tier 2 setup administrator role, the one who is in charge of finalising the tier 2 setup of an agent installation. | true | All Participan t |  | IAA- U&amp;R-FEIAA- U&amp;R-BE |
 
 1. <https://datatracker.ietf.org/doc/html/rfc7519>
 
@@ -6725,13 +6725,13 @@ This table shows the mapping between the basic roles and the internal roles with
 
 | Tool (with internal Roles)Basic Role | code.europe.eu | Argo CD (ADMIN, DEV, READ-ONLY) | Rancher (ADMIN,Project Member, Read-Only) | Vault (ADMIN, DEV, DENY-ALL) | Fortify (Security Lead (Admin),Developer, Lead Developer, Tester) | Sonar Qube (ADMIN, DEV) | Prometheus | Grafana | Loki | Aero kube Moon |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| everyon e on PMOmaster list (non- need for any specificDevSec Ops role) | DEVEL OPERon Simpl group level(subject to self- registra tion) | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a |
-| ADMIN | MAINTANER is set manuall y for DevSec Ops team | ADMINfor Argo CD | ADMIN | ADM IN | Security Lead (Admin) | ADMIN | ADMIN | ADM IN | ADM IN | ADMI N |
-| PSO | DEVEL OPERon Simpl group level(subject to self- registra tion) | READ- ONLY | READ- ONLY | DEN Y- ALL | n/a | Dev | n/a | VIE WER | n/a | n/a |
-| DEVELO PER | DEVEL OPERon Simpl group level(subject to self- registra tion) | Project Memb er(per project) | n/a | n/a | Develop er(per applicati on) | Dev | n/a | VIE WER | n/a | n/a |
-| LEAD DEVELO PER | DEVEL OPERon Simpl group levelCODEO WNERin reposit ory(subject to self- registra tion) | Project Memb er(per project) | n/a | n/a | Lead Develop er (includin g Develop er rights)(per applicati on) | Dev | n/a | VIE WER | n/a | n/a |
-| DEVELO PER OPS | DEVEL OPERon Simpl group level(subject to self- registra tion) | Project Memb er(per project) | Project Memb er(per project) | DEV(per proje ct) | Develop er(per applicati on) | Dev | n/a | VIE WER | n/a | n/a |
-| TESTER | DEVEL OPERon Simpl group level(subject to self- registra tion) | READ- ONLY | n/a | n/a | Tester | Dev | n/a | VIE WER | n/a | TEST ER |
+| everyon e on PMOmaster list (non- need for any specific DevSec Ops role) | DEVELOPER on Simpl group level(subject to self-registration) | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a |
+| ADMIN | MAINTANER is set manually for DevSec Ops team | ADMIN for Argo CD | ADMIN | ADMIN | Security Lead (Admin) | ADMIN | ADMIN | ADMIN | ADMIN | ADMIN |
+| PSO | DEVELOPER on Simpl group level(subject to self-registration) | READ-ONLY | READ-ONLY | DENY-ALL | n/a | Dev | n/a | VIEWER | n/a | n/a |
+| DEVELOPER | DEVELOPER on Simpl group level(subject to self-registration) | Project Member(per project) | n/a | n/a | Developer(per application) | Dev | n/a | VIEWER | n/a | n/a |
+| LEAD DEVELOPER | DEVELOPER on Simpl group level CODEOWNER in repository(subject to self- registration) | Project Member(per project) | n/a | n/a | Lead Develop er (including Develop er rights)(per application) | Dev | n/a | VIEWER | n/a | n/a |
+| DEVELOPER OPS | DEVELOPER on Simpl group level(subject to self-registration) | Project Member(per project) | Project Member(per project) | DEV(per project) | Developer(per application) | Dev | n/a | VIEWER | n/a | n/a |
+| TESTER | DEVELOPER on Simpl group level(subject to self-registration) | READ-ONLY | n/a | n/a | Tester | Dev | n/a | VIEWER | n/a | TESTER |
 
 Keycloak is used as a central instance for user management and providing the login mechanisms for the different tools:
 
