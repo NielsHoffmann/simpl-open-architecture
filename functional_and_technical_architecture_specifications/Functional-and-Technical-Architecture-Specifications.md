@@ -1011,8 +1011,9 @@ The following context diagram introduces the main actors that will interact with
 
 These actors are defined as follow:
 
-| Application Provider | The application providers cover all the Data Space actors offering applications to the consumers or any other type of participant. The term “application” is used in a rather broad sense in this document and it covers any sort of executables including applications, as well as algorithms, such as a trained AI model that users can leverage to analyse their data. Application providers can also define the access control policies regarding their resources and bill the users for their usage. |
+|Actor|Definition|
 | --- | --- |
+| Application Provider | The application providers cover all the Data Space actors offering applications to the consumers or any other type of participant. The term “application” is used in a rather broad sense in this document and it covers any sort of executables including applications, as well as algorithms, such as a trained AI model that users can leverage to analyse their data. Application providers can also define the access control policies regarding their resources and bill the users for their usage. |
 | Application Provider | The application providers cover all the Data Space actors offering applications to the consumers or any other type of participant. The term “application” is used in a rather broad sense in this document and it covers any sort of executables including applications, as well as algorithms, such as a trained AI model that users can leverage to analyse their data. Application providers can also define the access control policies regarding their resources and bill the users for their usage. |
 | Data Provider | This category covers all the Data Space actors offering data to the consumers. They can share one or more data sets and regulate the access and usage over the data with the help of policies. In order to compensate the data usage, the data providers can also bill the Data Space consumers. An example of a data provider can be an energy network operator sharing data on the energy grid load towards energy production facilities (who act as consumers) for production optimisation application. |
 | Infrastructure Provider | The infrastructure providers offer infrastructure resources and services to the consumers (or possibly to any other type of participant) to enable them to process the data provided by the data providers. They can, for example, launch virtual machines or containers and run applications, algorithms, or other executables on top of the underlying infrastructure. Similarly to the data providers, the infrastructure providers can define access control policies for the infrastructure resources and bill the middleware users for their usage. |
@@ -1141,16 +1142,11 @@ The table below summarises how the functional components implement the building 
 
 | Functional architecture component | High-level architecture building block implemented | Functional domain |
 | --- | --- | --- |
-| Functional architecture component | High-level architecture building block implemented | Functional domain |
 | Onboarding | Onboarding | Onboarding &amp; IAA |
 | IAA | Identity Provider Federation AuthorisationSecurity Attribute Provider FederationAuthentication Provider User Roles | Onboarding &amp; IAA |
 | Vocabulary Management | Metadata Description (partly) | Publish and consumer resources |
 | Schema Management | Metadata Description (partly) | Publish and consumer resources |
 | Resource Offering Editor | Metadata Description (partly) | Publish and consumer resources |
-
-| Functional architecture component | High-level architecture building block implemented | Functional domain |
-| --- | --- | --- |
-| Functional architecture component | High-level architecture building block implemented | Functional domain |
 | Federated Catalogue | Resource CatalogueSearch Engine building block (partly) | Publish and consumer resources |
 | Search | Search Engine | Publish and consumer resources |
 | Data Space Connector | Resource Catalogue (partly) Usage Contract (partly) Data Orchestration (partly)Simple Data Transfer (partly) | Publish and consumer resources |
@@ -1161,9 +1157,7 @@ The table below summarises how the functional components implement the building 
 
 A mapping between the functional requirements level 2 and the functional components presented above is provided in annex.
 
-[The business processes and the underlying functional requirements are available from the Simpl Programme website<sup>18</sup>.](https://simpl-programme.ec.europa.eu/book-page/simpl-requirements)
-
-[18 https://simpl-programme.ec.europa.eu/book-page/simpl-requirements](https://simpl-programme.ec.europa.eu/book-page/simpl-requirements)
+[The business processes and the underlying functional requirements are available from the Simpl Programme website.](https://simpl-programme.ec.europa.eu/book-page/simpl-requirements)
 
 # Simpl-Open Application Architecture
 
@@ -1173,7 +1167,7 @@ It identifies architecture components through following views:
 
 | View | Description |
 | --- | --- |
-| View | Description |
+|Application Services Static View|Provide a view per business domain of the application services implementing the domain.|
 | Application Components Static View | Provide a view per business domain of the application "Solution", with all the main components and interactions. |
 | Application Components Dynamic View | Provide a dynamic view per business process (or sub- process) on how application components are used to satisfy different workflows. |
 
@@ -2574,13 +2568,8 @@ The following table presents a mapping between the components from the functiona
 
 | Functional Component | Application Component |
 | --- | --- |
-| Functional Component | Application Component |
 | Onboarding | Onboarding |
 | IAA | Authorisation |
-
-| Functional Component | Application Component |
-| --- | --- |
-| Functional Component | Application Component |
 |  | Tier 1 Authentication Provider |
 |  | Tier 2 Authentication Provider |
 |  | Identity Provider |
@@ -2599,10 +2588,6 @@ The following table presents a mapping between the components from the functiona
 | Data Space Connector | Connector |
 | Contract Management | Contract Manager Orchestrator |
 |  | Contract Manager Backend |
-
-| Functional Component | Application Component |
-| --- | --- |
-| Functional Component | Application Component |
 |  | Contract Template Datastore |
 | Data Transfer | Connector |
 | Infrastructure Management | Triggering Module |
@@ -7186,15 +7171,144 @@ This Annex provides detailed descriptions of each of the building blocks that fo
 
 While L2 requirements are mapped to functional requirements through the use of components in Jira, the table below provides an extract from this mapping.
 
-![](./media/image157.png)
+| Requirement ID | Summary | Component/s |
+| --- | --- | --- |
+| SIMPL-402 | Create usage policy | Resource Offering Editor |
+| SIMPL-409 | Assign usage policy | Resource Offering Editor |
+| SIMPL-415 | Enforce usage policies | Contract Management, Data Space Connector |
+| SIMPL-469 | Quick Search | Federated Catalogue, Search |
+| SIMPL-500 | Semantic Validation | Federated Catalogue, Vocabulary Management |
+| SIMPL-503 | Access policy publication | Resource Offering Editor |
+| SIMPL-514 | Assign Contract Template | Contract Management, Resource Offering Editor |
+| SIMPL-1610 | Defining preconfigured attributes | IAA |
+| SIMPL-1612 | Tier 2 identity attributes configuration | IAA |
+| SIMPL-1613 | Tier 2 attributes management - services | Onboarding, IAA |
+| SIMPL-1616 | Authentication between participant agents | IAA |
+| SIMPL-1619 | Handling different versions of application | Federated Catalogue, Resource Offering Editor |
+| SIMPL-1629 | Unified Orchestration Mechanism | Infrastructure Management |
+| SIMPL-1630 | Cross-Platform Service Management | Infrastructure Management |
+| SIMPL-1655 | Participant offboard operations | Onboarding, IAA |
+| SIMPL-1658 | Implement monitoring actions | Observability |
+| SIMPL-1672 | View the onboarding process documentation and initiate the onboarding | Onboarding |
+| SIMPL-1673 | Register onboarding application | Onboarding |
+| SIMPL-1674 | Onboarding request - tracking by applicant | Onboarding, IAA |
+| SIMPL-1675 | Onboarding requests - automated tracking and monitoring | Onboarding |
+| SIMPL-1676 | Onboarding requests - verification support | Onboarding, IAA |
+| SIMPL-1677 | Onboarding requests - manual approval support | Onboarding, IAA |
+| SIMPL-1679 | Onboarding requests - rejection support | Onboarding, IAA |
+| SIMPL-1681 | Attribute selection | Onboarding, IAA |
+| SIMPL-1682 | Create credential request | Onboarding, IAA |
+| SIMPL-1683 | Credential creation | Onboarding, IAA |
+| SIMPL-1684 | Credential request - tracking by participant | Onboarding, IAA |
+| SIMPL-1685 | Credential request - notification of completion | Onboarding |
+| SIMPL-1686 | Credentials installation and review - services | Onboarding, IAA |
+| SIMPL-1687 | Credentials installation and review - status and information | Onboarding, IAA |
+| SIMPL-1688 | Credentials installation and review - identity attributes check | Onboarding, IAA |
+| SIMPL-1689 | Users and roles configuration | Onboarding, IAA |
+| SIMPL-1696 | Mandatory quality rules | Federated Catalogue |
+| SIMPL-1698 | Validation of a resource description - feedback to the provider | Federated Catalogue, Schema Management |
+| SIMPL-1699 | Syntax Validation | Federated Catalogue, Schema Management |
+| SIMPL-1704 | Creating a resource description | Resource Offering Editor |
+| SIMPL-1705 | Uploading a resource description | Federated Catalogue, Resource Offering Editor |
+| SIMPL-1715 | Access policy definition | Resource Offering Editor |
+| SIMPL-1719 | Advanced Search | Federated Catalogue, Search |
+| SIMPL-1728 | Attributes of a self-description for a dataset | Federated Catalogue |
+| SIMPL-1729 | Attributes of a self-description for an application | Federated Catalogue |
+| SIMPL-1730 | Support for sharing across the Federated Dataspace | Federated Catalogue |
+| SIMPL-1731 | Adding a vocabulary | Vocabulary Management |
+| SIMPL-1734 | Advance search - Search parameters compliant with constraints and vocabularies | Schema Management, Vocabulary Management |
+| SIMPL-1739 | Triggering Mechanism | Data Space Connector, Infrastructure Management |
+| SIMPL-1740 | data space IAA Tier 2 customization | IAA |
+| SIMPL-1741 | End user authentication process - services | IAA |
+| SIMPL-1743 | Identity provider federation initialisation | IAA |
+| SIMPL-1744 | Ensure RBAC compliance | IAA |
+| SIMPL-1745 | Roles management operations | IAA |
+| SIMPL-1746 | Identity provider federation configuration | IAA |
+| SIMPL-1747 | Identity provider federation APIs | IAA |
+| SIMPL-1748 | End user authentication process - api | IAA |
+| SIMPL-1749 | Adding attributes of a self-description for a dataset/application/infrastructure | Federated Catalogue, Vocabulary Management |
+| SIMPL-1751 | Update vocabulary | Vocabulary Management |
+| SIMPL-1752 | Remove vocabulary | Vocabulary Management |
+| SIMPL-1753 | Updating attributes of a self-description for a dataset/application/infrastructure | Schema Management |
+| SIMPL-1754 | Selecting shared entries | Federated Catalogue |
+| SIMPL-1755 | Selecting dataspaces for catalogue sharing | Federated Catalogue |
+| SIMPL-1756 | Publishing shared entries to  selected dataspace | Federated Catalogue |
+| SIMPL-1757 | Quality dimension and Quality Rules | Federated Catalogue, Resource Offering Editor |
+| SIMPL-1758 | Calculation of Quality Score | Federated Catalogue |
+| SIMPL-1772 | Storing results | Search |
+| SIMPL-1784 | Data sharing | Data Space Connector, Data Transfer |
+| SIMPL-1787 | Duplication of source before applying data processing | Data Transfer |
+| SIMPL-1788 | Template and Policy Engine for VM | Infrastructure Management |
+| SIMPL-1789 | Integration with Cloud APIs through Crossplane | Infrastructure Management |
+| SIMPL-2882 | Log infrastructure consumption metrics in the provider agent | Observability |
+| SIMPL-2884 | Metrics to log during Infrastructure resource consumption | Observability |
+| SIMPL-2889 | Monitoring infrastructure consumption | Observability |
+| SIMPL-2894 | Simpl shall log metrics when data is transferred through the Simpl-Open agent | Observability |
+| SIMPL-2902 | Monitoring data consumption | Observability |
+| SIMPL-2904 | Log all the metrics in a central repository per agent | Observability |
+| SIMPL-2906 | Logging amount and type of data transferred through Simpl-Open agent | Observability |
+| SIMPL-2907 | Logging the reason for transferring data | Observability |
+| SIMPL-2914 | Logs and traces compliant with EU regulations and with the rules set for the audit process | Observability |
+| SIMPL-2916 | Pre-configured monitoring dashboard | Observability |
+| SIMPL-2917 | Participant to configure custom dashboards | Observability |
+| SIMPL-2919 | Monitoring Simpl-Open agent software components technical logs | Observability |
+| SIMPL-2921 | Monitoring Simpl-Open agent infrastructure metrics | Observability |
+| SIMPL-2924 | Healthcheck endpoint for all of application components | Observability |
+| SIMPL-2926 | Application healthchecks in the monitoring dashboard | Observability |
+| SIMPL-2929 | Send alert when a component is unhealthy | Observability |
+| SIMPL-2930 | Store the alerts | Observability |
+| SIMPL-2932 | Make all logged information retrievable in real time from a reporting module | Observability |
+| SIMPL-2941 | Simpl shall store technical logs of agent (software) components in a log repository | Observability |
+| SIMPL-2945 | Store technical logs of the infrastructure on which Simpl-Open is deployed in a log repository | Observability |
+| SIMPL-2946 | Log Simpl agent infrastructure metrics | Observability |
+| SIMPL-2949 | Simpl shall log all business actions in the central logs repository | Observability |
+| SIMPL-2966 | Simpl shall log  the usage of data/application resource on a provider's infrastructure by a consumer | Observability |
+| SIMPL-2969 | Simpl shall log all Tier I accesses to the agent | Observability |
+| SIMPL-2970 | Simpl shall log all security events generated by its components | Observability |
+| SIMPL-3180 | Alert thresholds definition | Observability |
+| SIMPL-3182 | Alert triggering | Observability |
+| SIMPL-3382 | The Usage Contract Agreement stored  in human  readable format | Contract Management |
+| SIMPL-3835 | Monitoring Simpl-Open agent Tier II transactions | Observability |
+| SIMPL-3886 | Monitoring Simpl business logs | Observability |
+| SIMPL-3995 | Define the onboarding process documentation | Onboarding |
+| SIMPL-4417 | Automated deployment of Simpl-Open pre-configured monitoring dashboard | Observability |
+| SIMPL-4421 | Simpl shall log all Tier II transactions | Observability |
+| SIMPL-4422 | Monitoring Simpl-Open agent infrastructure technical logs | Observability |
+| SIMPL-4423 | Monitoring Simpl-Open agent Tier I accesses | Observability |
+| SIMPL-4424 | Monitoring Simpl-Open agent security events | Observability |
+| SIMPL-4428 | Monitor Simpl agent infrastructure components health | Observability |
+| SIMPL-4494 | Sorting search results | Search |
+| SIMPL-4495 | Filter search result based on access policy | Federated Catalogue, Search |
+| SIMPL-4889 | Publishing a resource description | Federated Catalogue, Resource Offering Editor |
+| SIMPL-5396 | Request a data resource | Data Space Connector, Data Transfer |
+| SIMPL-6100 | Requesting an infrastructure resource | Infrastructure Management |
+| SIMPL-6109 | Access policy enforcement | Data Space Connector |
+| SIMPL-6122 | Data Visualization | Data Transfer, Infrastructure Management |
+| SIMPL-10173 | Configure a ruleset for the automatic validation of onboarding request documents | Onboarding |
+| SIMPL-10174 | Define identity attributes for an Onboarding Procedure Template | Onboarding, IAA |
+| SIMPL-10489 | Onboarding request automated document validation | Onboarding |
+| SIMPL-10572 | Governance Authority - Credentials actions | IAA |
+| SIMPL-10594 | Participant - Credential Renewal and Deployment | IAA |
+| SIMPL-11315 | Governance Authority ‚Äì retrieving schemas and schema versions | Schema Management |
+| SIMPL-11316 | Governance Authority ‚Äì creating a new schema for a new resource type | Schema Management |
+| SIMPL-11318 | Governance Authority ‚Äì creating a new version of an existing schema for a resource type | Schema Management |
+| SIMPL-11320 | Governance Authority ‚Äì revoking a schema | Schema Management |
+| SIMPL-11321 | Governance Authority ‚Äì retaining a revoked schema for existing resource descriptions | Resource Offering Editor, Schema Management |
+| SIMPL-11322 | Governance Authority ‚Äì ensuring that a revoked schema is not available for publishing a new resource description | Resource Offering Editor, Schema Management |
+| SIMPL-11323 | Governance Authority ‚Äì validating a schema‚Äôs syntax, semantics, and default properties | Schema Management |
+| SIMPL-11328 | Governance Authority - publishing a validated schema | Schema Management |
+| SIMPL-11333 | Governance Authority ‚Äì notifying Providers about schema changes | Schema Management |
+| SIMPL-12197 | Governance Authority - Identity attributes assignment to participants | IAA |
+| SIMPL-12898 | A Provider consults an overview of its Resource descriptions | Federated Catalogue, Search |
+| SIMPL-12903 | A Provider consults the details of one of its own resource descriptions | Federated Catalogue, Search |
+| SIMPL-12904 | A Provider consults the version history of one of its own resource descriptions | Resource Offering Editor |
 
 ##  32. <a name='Annex3-Non-FunctionalRequirements'></a>Annex 3 - Non-Functional Requirements
 
 This section provides an initial list of requirements stemming from the Simpl-Open tender specifications and which could drive elicitation of Simpl-Open non-functional requirements.
 
-|  |  |
-| --- | --- |
 | Req ID | CFN.001 |
+| --- | --- |
 | Short Title | Interoperability with existing solutions |
 | Description | Simpl shall provide the mechanisms to interoperate with existing solutions, such as the EOSC middleware functionalities, CEF BBs, specific Data Space solutions, and other artefacts. |
 | Priority | M |
@@ -7203,9 +7317,8 @@ This section provides an initial list of requirements stemming from the Simpl-Op
 | Baseline technologies | API |
 | Baseline component | New |
 
-|  |  |
-| --- | --- |
 | Req ID | CFN.006 |
+| --- | --- |
 | Short Title | Business continuity and disaster recovery |
 | Description | Simpl shall offer the appropriate mechanisms to ensure its business continuity. Based on the monitored values of the status of the services where it is deployed, as well as the health of its components at all times, Simpl shall take the appropriate actions to provide (semi-automatic) self- healing mechanisms. In the event that automatic self-healing mechanisms cannot be launched, an alarm shall be raised. |
 | Priority | M |
@@ -7214,9 +7327,8 @@ This section provides an initial list of requirements stemming from the Simpl-Op
 | Baseline technologies | AI techniques to detect anomalies and concept drifts. Decision Support Systems for the decision-making on the self-healing mechanisms are to be applied. |
 | Baseline component | Orchestrator (Kubernetes, OpenNebula or similar) |
 
-|  |  |
-| --- | --- |
 | Req ID | CFN.009 |
+| --- | --- |
 | Short Title | Infrastructure agnostic |
 | Short Title | Infrastructure agnostic |
 | Description | Simpl shall be deployable on multiple types of deployment models (public, private, hybrid) and providers (e.g., OVH, hyperscalers, other providers). |
@@ -7226,9 +7338,8 @@ This section provides an initial list of requirements stemming from the Simpl-Op
 | Baseline technologies | IaC (e.g., Ansible, Terraform) |
 | Baseline component | - |
 
-|  |  |
-| --- | --- |
 | Req ID | CFN.020 |
+| --- | --- |
 | Short Title | Encryption mechanisms |
 | Description | Simpl shall encrypt data at rest and data in motion following state of the art encryption protocols. |
 | Priority | M |
