@@ -1,6 +1,7 @@
 <archimate:TriggeringRelationship
     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
     xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Manage Templates"
     id="id-6374f6f4486f4475a4be233b2ec26b6c">
   <source
       xsi:type="archimate:BusinessActor"
