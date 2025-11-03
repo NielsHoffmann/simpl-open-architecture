@@ -6,6 +6,6 @@
       xsi:type="archimate:Grouping"
       href="Grouping_id-4692dc076e84439f976b95d69b385d3e.xml#id-4692dc076e84439f976b95d69b385d3e"/>
   <target
-      xsi:type="archimate:ApplicationComponent"
-      href="ApplicationComponent_id-7e6a684ae917476a86aaffcb797a17c6.xml#id-7e6a684ae917476a86aaffcb797a17c6"/>
+      xsi:type="archimate:DataObject"
+      href="DataObject_id-6659e0e2539d4b89b544951ed9165a41.xml#id-6659e0e2539d4b89b544951ed9165a41"/>
 </archimate:CompositionRelationship>
