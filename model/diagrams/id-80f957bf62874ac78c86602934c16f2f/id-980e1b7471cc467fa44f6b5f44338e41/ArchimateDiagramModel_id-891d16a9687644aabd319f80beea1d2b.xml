@@ -164,7 +164,7 @@
       <children
           xsi:type="archimate:DiagramModelArchimateObject"
           id="id-50b287fadb2c4cf5b714305f411521d3"
-          fillColor="#ff7d78">
+          fillColor="#b5ffff">
         <sourceConnections
             xsi:type="archimate:DiagramModelArchimateConnection"
             id="id-0c1d8ea873fc4acf8177a96976b45074"
@@ -459,7 +459,7 @@
           xsi:type="archimate:DiagramModelArchimateObject"
           id="id-8b87908c9b264377b2e0365a43440d95"
           targetConnections="id-f93d41a7f6e14006b5a5ef6a47ecdac8"
-          fillColor="#ff7d78">
+          fillColor="#b5ffff">
         <bounds
             x="119"
             y="252"
