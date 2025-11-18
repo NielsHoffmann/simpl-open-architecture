@@ -1963,7 +1963,7 @@
       <children
           xsi:type="archimate:DiagramModelArchimateObject"
           id="id-6f231a7af0e449b587b2ddee08d350f8"
-          targetConnections="id-e605763e348443bcb07cb103aba65099 id-f26c76a1814b4420ad557e7a8a33a857 id-682839cd3ff146dcb97264351ad33e86 id-d926df3f9c724866a2fdb2d517bde3d6">
+          targetConnections="id-e605763e348443bcb07cb103aba65099 id-f26c76a1814b4420ad557e7a8a33a857 id-d926df3f9c724866a2fdb2d517bde3d6 id-682839cd3ff146dcb97264351ad33e86">
         <sourceConnections
             xsi:type="archimate:DiagramModelArchimateConnection"
             id="id-dde8665552d74f379b70f3d31d784178"
@@ -6897,8 +6897,8 @@
             startY="-605"
             endY="228"/>
         <archimateRelationship
-            xsi:type="archimate:FlowRelationship"
-            href="FlowRelationship_id-3912193bb1714e3e9bfdc00e8b181cd8.xml#id-3912193bb1714e3e9bfdc00e8b181cd8"/>
+            xsi:type="archimate:AssociationRelationship"
+            href="AssociationRelationship_id-7aa23b1bf0df459eac6da4e29b10a9d5.xml#id-7aa23b1bf0df459eac6da4e29b10a9d5"/>
       </sourceConnections>
       <bounds
           x="180"
@@ -6906,8 +6906,8 @@
           width="168"
           height="60"/>
       <archimateElement
-          xsi:type="archimate:ApplicationComponent"
-          href="ApplicationComponent_id-7e6a684ae917476a86aaffcb797a17c6.xml#id-7e6a684ae917476a86aaffcb797a17c6"/>
+          xsi:type="archimate:DataObject"
+          href="DataObject_id-6659e0e2539d4b89b544951ed9165a41.xml#id-6659e0e2539d4b89b544951ed9165a41"/>
     </children>
     <children
         xsi:type="archimate:DiagramModelArchimateObject"
@@ -7295,8 +7295,8 @@
             width="130"
             height="25"/>
         <archimateElement
-            xsi:type="archimate:ApplicationCollaboration"
-            href="ApplicationCollaboration_id-5eba6797fadb43be9464fe2f3ac36453.xml#id-5eba6797fadb43be9464fe2f3ac36453"/>
+            xsi:type="archimate:ApplicationService"
+            href="ApplicationService_id-8ad0e6b853ea42e2afa041ee53887e3d.xml#id-8ad0e6b853ea42e2afa041ee53887e3d"/>
       </children>
       <archimateElement
           xsi:type="archimate:ApplicationComponent"

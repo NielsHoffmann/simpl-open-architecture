@@ -341,8 +341,8 @@
             width="130"
             height="25"/>
         <archimateElement
-            xsi:type="archimate:ApplicationCollaboration"
-            href="ApplicationCollaboration_id-5eba6797fadb43be9464fe2f3ac36453.xml#id-5eba6797fadb43be9464fe2f3ac36453"/>
+            xsi:type="archimate:ApplicationService"
+            href="ApplicationService_id-8ad0e6b853ea42e2afa041ee53887e3d.xml#id-8ad0e6b853ea42e2afa041ee53887e3d"/>
       </children>
       <archimateElement
           xsi:type="archimate:ApplicationComponent"
