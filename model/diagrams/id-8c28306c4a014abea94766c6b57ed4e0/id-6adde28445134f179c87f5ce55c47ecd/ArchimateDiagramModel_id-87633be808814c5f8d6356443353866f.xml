@@ -2,8 +2,7 @@
     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
     xmlns:archimate="http://www.archimatetool.com/archimate"
     name="Infrastructure provisioning service"
-    id="id-87633be808814c5f8d6356443353866f"
-    viewpoint="application_usage">
+    id="id-87633be808814c5f8d6356443353866f">
   <children
       xsi:type="archimate:DiagramModelArchimateObject"
       id="id-0a8e620765f847a98a19048f7d1f9163"

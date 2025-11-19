@@ -3,9 +3,9 @@
     xmlns:archimate="http://www.archimatetool.com/archimate"
     id="id-8aab3349c79149a29649ba99d02f9a59">
   <source
-      xsi:type="archimate:ApplicationFunction"
-      href="ApplicationFunction_id-d4a6faf3f39447bcae0bc08658022626.xml#id-d4a6faf3f39447bcae0bc08658022626"/>
+      xsi:type="archimate:ApplicationComponent"
+      href="ApplicationComponent_id-978275ff52594b87bccc78661a1ccea4.xml#id-978275ff52594b87bccc78661a1ccea4"/>
   <target
-      xsi:type="archimate:ApplicationInterface"
-      href="ApplicationInterface_id-5e585cb59af54106b292afff38c4f0cc.xml#id-5e585cb59af54106b292afff38c4f0cc"/>
+      xsi:type="archimate:ApplicationService"
+      href="ApplicationService_id-52fae2c539514928bf1db1575a24c3d3.xml#id-52fae2c539514928bf1db1575a24c3d3"/>
 </archimate:TriggeringRelationship>
