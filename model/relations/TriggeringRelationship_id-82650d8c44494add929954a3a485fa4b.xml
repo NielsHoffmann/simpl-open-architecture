@@ -1,0 +1,13 @@
+<archimate:TriggeringRelationship
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="fetches participant data (participant and credential ID)"
+    id="id-82650d8c44494add929954a3a485fa4b"
+    documentation="Fetches the participant information to populate the Tier1 JWT token">
+  <source
+      xsi:type="archimate:ApplicationService"
+      href="ApplicationService_id-259cb86d9bd743dea2daac7cd56ec9fc.xml#id-259cb86d9bd743dea2daac7cd56ec9fc"/>
+  <target
+      xsi:type="archimate:ApplicationService"
+      href="ApplicationService_id-cdc60dd2f6f0425fa6a9b7b60f99eca0.xml#id-cdc60dd2f6f0425fa6a9b7b60f99eca0"/>
+</archimate:TriggeringRelationship>
