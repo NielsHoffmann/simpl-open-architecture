@@ -663,6 +663,15 @@
           xsi:type="archimate:CompositionRelationship"
           href="CompositionRelationship_id-e88a51dee83946459a774ca0f6bcf34c.xml#id-e88a51dee83946459a774ca0f6bcf34c"/>
     </sourceConnections>
+    <sourceConnections
+        xsi:type="archimate:DiagramModelArchimateConnection"
+        id="id-c3de3f0e5b4a4e13adfc42a66f67f762"
+        source="id-3b68a48779f14d1e846f14f328bd029d"
+        target="id-daaf77d7372943349598460045e4ea0a">
+      <archimateRelationship
+          xsi:type="archimate:FlowRelationship"
+          href="FlowRelationship_id-da54dc91dd054919a4a7a9b0c1f38fd3.xml#id-da54dc91dd054919a4a7a9b0c1f38fd3"/>
+    </sourceConnections>
     <bounds
         x="1032"
         y="-72"
@@ -871,7 +880,7 @@
     <children
         xsi:type="archimate:DiagramModelArchimateObject"
         id="id-c9bc61ab46704341b5bed54e736da2c7"
-        targetConnections="id-f3e4b9a1eec846fa9633a9eb35dac570">
+        targetConnections="id-f3e4b9a1eec846fa9633a9eb35dac570 id-907240f314754470bfcf22bae7aff9d8">
       <sourceConnections
           xsi:type="archimate:DiagramModelArchimateConnection"
           id="id-18ddd3d68d5540b09556b00f156ba4ae"
@@ -919,7 +928,7 @@
     <children
         xsi:type="archimate:DiagramModelArchimateObject"
         id="id-daaf77d7372943349598460045e4ea0a"
-        targetConnections="id-259bac12aec64942a4084d3850e4e663 id-4dd452746fc2476f8019a956f18c4d60">
+        targetConnections="id-259bac12aec64942a4084d3850e4e663 id-4dd452746fc2476f8019a956f18c4d60 id-c3de3f0e5b4a4e13adfc42a66f67f762">
       <sourceConnections
           xsi:type="archimate:DiagramModelArchimateConnection"
           id="id-b80a41e4870f4147a69db85ad4f3ebb7"
@@ -928,6 +937,18 @@
         <archimateRelationship
             xsi:type="archimate:AccessRelationship"
             href="AccessRelationship_id-90d554b0271545a3b0fc97905321a4bb.xml#id-90d554b0271545a3b0fc97905321a4bb"/>
+      </sourceConnections>
+      <sourceConnections
+          xsi:type="archimate:DiagramModelArchimateConnection"
+          id="id-907240f314754470bfcf22bae7aff9d8"
+          source="id-daaf77d7372943349598460045e4ea0a"
+          target="id-c9bc61ab46704341b5bed54e736da2c7">
+        <bendpoints
+            startX="246"
+            endY="-360"/>
+        <archimateRelationship
+            xsi:type="archimate:FlowRelationship"
+            href="FlowRelationship_id-dba7e57157fb4a83b439966f21609fed.xml#id-dba7e57157fb4a83b439966f21609fed"/>
       </sourceConnections>
       <bounds
           x="48"
