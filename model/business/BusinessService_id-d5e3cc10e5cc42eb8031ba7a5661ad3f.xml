@@ -1,0 +1,5 @@
+<archimate:BusinessService
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Policy Decision Point"
+    id="id-d5e3cc10e5cc42eb8031ba7a5661ad3f"
+    documentation="Evaluates policies against attributes, contracts, and consent to render decisions (grant/deny/obligation). Takes attributes from PIP adapters and usage context from PEP. "/>

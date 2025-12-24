@@ -1,0 +1,5 @@
+<archimate:BusinessService
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Data Streaming"
+    id="id-7dab397f3ab149ae9c8c5863f9836a83"
+    documentation="Publishes and subscribes to real‑time event flows with ordering, retention, and replay. "/>

@@ -1,0 +1,5 @@
+<archimate:BusinessService
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Data Lineage"
+    id="id-b441968165fc470990018eb5de4af6ae"
+    documentation="Records end‑to‑end provenance to enable impact analysis, compliance evidence, and reproducibility. &#xA;&#xA;https://confluence.simplprogramme.eu/display/SIMPL/Annex+6+-+Architecture+building+blocks&#xA;"/>

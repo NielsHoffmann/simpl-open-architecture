@@ -1,0 +1,5 @@
+<archimate:BusinessService
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Search Engine"
+    id="id-0a5ef78095844f5490b82ca485b73fcf"
+    documentation="Indexes and queries resources with fine‑grained policy‑aware filtering. "/>

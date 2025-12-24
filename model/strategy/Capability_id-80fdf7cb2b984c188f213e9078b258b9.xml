@@ -1,0 +1,5 @@
+<archimate:Capability
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="HPC"
+    id="id-80fdf7cb2b984c188f213e9078b258b9"
+    documentation="The HPC capability enables the execution of high-performance computing workloads where demanding analytical or AI-driven computations are needed, leveraging shared or external infrastructure resources"/>

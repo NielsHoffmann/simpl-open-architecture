@@ -1,0 +1,5 @@
+<archimate:BusinessService
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="User Roles"
+    id="id-d7dd7941f64949d9954e53d124f3ab9c"
+    documentation="Defines and assigns roles and responsibilities with least‑privilege defaults. "/>

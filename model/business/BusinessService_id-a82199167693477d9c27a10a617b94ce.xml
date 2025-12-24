@@ -1,0 +1,5 @@
+<archimate:BusinessService
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Infrastructure Orchestration"
+    id="id-a82199167693477d9c27a10a617b94ce"
+    documentation="Automates deployment and day‑2 operations via declarative control and runbooks. "/>

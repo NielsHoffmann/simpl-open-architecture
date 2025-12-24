@@ -1,0 +1,5 @@
+<archimate:Capability
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Resource discovery"
+    id="id-681301dccab44c238ade56b3c4db8416"
+    documentation="The Resource discovery capability supports consumers in finding available resources securely and efficiently through catalogues. &#xA;https://confluence.simplprogramme.eu/display/SIMPL/Annex+6+-+Architecture+building+blocks"/>

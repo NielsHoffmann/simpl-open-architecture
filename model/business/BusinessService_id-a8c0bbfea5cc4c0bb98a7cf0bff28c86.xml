@@ -1,0 +1,5 @@
+<archimate:BusinessService
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Vocabulary hub &amp; Ontology management"
+    id="id-a8c0bbfea5cc4c0bb98a7cf0bff28c86"
+    documentation="Manages, versions, and publishes controlled vocabularies (SKOS, DCAT, schema.org, domain-specific ontologies). Enables cross-domain data understanding. Authors, aligns, and publishes ontologies (OWL, RDF) for domain modeling (e.g., manufacturing, healthcare). Enables semantic queries and reasoning. "/>

@@ -1,0 +1,5 @@
+<archimate:BusinessService
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Authorisation"
+    id="id-33768d135a284bc1bf3167ed6f942615"
+    documentation="Enforces fine‑grained, policy‑based access decisions for data, services, and apps. "/>

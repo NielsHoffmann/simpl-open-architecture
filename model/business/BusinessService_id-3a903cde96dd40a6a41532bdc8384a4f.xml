@@ -1,0 +1,5 @@
+<archimate:BusinessService
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Security Attribute Provider Federation"
+    id="id-3a903cde96dd40a6a41532bdc8384a4f"
+    documentation="Aggregates and validates assurance attributes to support trust decisions. "/>

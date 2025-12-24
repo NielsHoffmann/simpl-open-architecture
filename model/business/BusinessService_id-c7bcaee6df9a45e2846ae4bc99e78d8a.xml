@@ -1,0 +1,5 @@
+<archimate:BusinessService
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Ticketing System"
+    id="id-c7bcaee6df9a45e2846ae4bc99e78d8a"
+    documentation="Orchestrates issue lifecycle with SLAs, prioritization, and handoffs across resolver groups. "/>

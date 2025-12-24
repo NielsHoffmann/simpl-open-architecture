@@ -1,0 +1,5 @@
+<archimate:Capability
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Data processing"
+    id="id-a36b03cdb4ac4736bc277564da6de098"
+    documentation="The Data processing capability provides the means to transform, aggregate and visualise datasets across multiple sources. "/>

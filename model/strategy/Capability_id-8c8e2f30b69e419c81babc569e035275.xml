@@ -1,0 +1,5 @@
+<archimate:Capability
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Credential Management"
+    id="id-8c8e2f30b69e419c81babc569e035275"
+    documentation="Covers the implementation of  digital signatures to guarantee data confidentiality, integrity, and authenticity, along with the storage of these credentials and signatures in the digital wallet. "/>

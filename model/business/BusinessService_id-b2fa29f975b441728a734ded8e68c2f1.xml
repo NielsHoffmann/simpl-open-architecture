@@ -1,0 +1,5 @@
+<archimate:BusinessService
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Contract enforcement"
+    id="id-b2fa29f975b441728a734ded8e68c2f1"
+    documentation="Applies and monitors contractual terms programmatically across interactions."/>

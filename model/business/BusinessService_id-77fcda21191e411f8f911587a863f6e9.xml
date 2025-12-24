@@ -1,0 +1,5 @@
+<archimate:BusinessService
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Billing"
+    id="id-77fcda21191e411f8f911587a863f6e9"
+    documentation="Calculates and issues invoices based on usage, entitlements, or fixed agreements. "/>

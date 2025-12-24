@@ -1,0 +1,5 @@
+<archimate:BusinessService
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Distribution Execution"
+    id="id-b508af3930104269bb88c11820c704ab"
+    documentation="Runs data jobs elastically across clusters with placement, scaling, and fault tolerance."/>

@@ -1,0 +1,5 @@
+<archimate:BusinessService
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Anonymisation and pseudonymisation"
+    id="id-bf354104a4a14713b6a6aac54d0d6094"
+    documentation="Applies masking, pseudonymisation, and differential privacy patterns to protect personal data. &#xA;&#xA;https://confluence.simplprogramme.eu/display/SIMPL/Annex+6+-+Architecture+building+blocks&#xD;&#xA;"/>

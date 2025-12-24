@@ -1,0 +1,5 @@
+<archimate:BusinessService
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Simple Data Transfer"
+    id="id-35c8286f275d4296a9f98a20b67c2809"
+    documentation="Provides lightweight pull or push exchanges for small files and APIs. "/>

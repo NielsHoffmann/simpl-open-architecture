@@ -1,0 +1,5 @@
+<archimate:BusinessService
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Encryption"
+    id="id-6b0e588472aa45d28ad71663e4766e60"
+    documentation="Protects data in transit and at rest using modern, configurable cryptography. "/>

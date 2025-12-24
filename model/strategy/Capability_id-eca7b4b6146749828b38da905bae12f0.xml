@@ -1,0 +1,5 @@
+<archimate:Capability
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Notification and messaging"
+    id="id-eca7b4b6146749828b38da905bae12f0"
+    documentation="The notification and messaging capability provides asynchronous, event-driven notifications to users and admins for key workflows like onboarding requests and governance actions&#x9;"/>

@@ -1,0 +1,5 @@
+<archimate:BusinessService
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Infrastructure provisioning"
+    id="id-18a913d3e19e42719c4537c815686479"
+    documentation="Allocates, configures, and lifecycles compute, storage, and network resources. "/>

@@ -1,0 +1,5 @@
+<archimate:BusinessService
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="VC issuance/verification"
+    id="id-df78a278317b4612b8da3290fb8cc78b"
+    documentation="Issues, verifies, and manages W3C-compliant verifiable credentials for organization identity, user attributes, and data provenance. Includes VC issuance, verification, and trust anchor registry "/>

@@ -1,0 +1,5 @@
+<archimate:BusinessService
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Schema management"
+    id="id-839861882e3e4896a83fc2ed927a1b5f"
+    documentation="Stores, versions, and governs data schemas (JSON Schema, Avro, Parquet metadata) linked to vocabularies. Supports Metadata description service (Governance) in enforcing DCAT-AP compliance"/>

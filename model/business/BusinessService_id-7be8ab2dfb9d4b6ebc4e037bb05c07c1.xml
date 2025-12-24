@@ -1,0 +1,5 @@
+<archimate:BusinessService
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Notification"
+    id="id-7be8ab2dfb9d4b6ebc4e037bb05c07c1"
+    documentation="enables timely, reliable communication of critical business events to participants across federated data spaces"/>

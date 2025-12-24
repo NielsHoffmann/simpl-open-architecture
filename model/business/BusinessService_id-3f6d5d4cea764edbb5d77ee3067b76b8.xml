@@ -1,0 +1,5 @@
+<archimate:BusinessService
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Reporting"
+    id="id-3f6d5d4cea764edbb5d77ee3067b76b8"
+    documentation="Generates scheduled and on-demand reports aggregating operational data, compliance evidence, and business metrics. Supports customizable report templates, multi-format exports (PDF, CSV, JSON), and role-based access to reporting views. Enables stakeholders to track resource consumption, policy adherence, SLA compliance, and data space activity over time."/>

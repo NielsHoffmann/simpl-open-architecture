@@ -1,0 +1,5 @@
+<archimate:BusinessService
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Data Visualisation"
+    id="id-7852e1cb0ff84962aec727835299bd5f"
+    documentation="Delivers charts and exploratory views to communicate insights and monitor KPIs. &#xA;&#xA;https://confluence.simplprogramme.eu/display/SIMPL/Annex+6+-+Architecture+building+blocks&#xD;&#xA;"/>

@@ -1,0 +1,5 @@
+<archimate:BusinessService
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Signing"
+    id="id-418897be876e43439f17a781b591f4b3"
+    documentation="Generates digital signatures using cryptographic keys, verifies signatures to confirm authenticity and integrity.  Ensures Non-repudiation: The signer cannot later deny they signed something. Provides Tamper detection: Any change to signed data invalidates the signature "/>

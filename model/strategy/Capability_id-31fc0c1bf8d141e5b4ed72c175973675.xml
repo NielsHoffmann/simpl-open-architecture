@@ -1,0 +1,5 @@
+<archimate:Capability
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Provisioning"
+    id="id-31fc0c1bf8d141e5b4ed72c175973675"
+    documentation="the Provisioning capability handles allocation, lifecycle, and orchestration of infrastructure resources required by participants and data services."/>

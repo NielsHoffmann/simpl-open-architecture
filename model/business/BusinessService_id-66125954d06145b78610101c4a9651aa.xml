@@ -1,0 +1,5 @@
+<archimate:BusinessService
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Resource sharing runtime"
+    id="id-66125954d06145b78610101c4a9651aa"
+    documentation="The resource sharing runtime service will embed all services related to implementing the DSP"/>

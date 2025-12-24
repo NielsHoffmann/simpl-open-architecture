@@ -1,0 +1,5 @@
+<archimate:BusinessService
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Calculation Algorithm"
+    id="id-eecab23f3dc0452297b0dcde27c4530a"
+    documentation="Exposes deterministic computational functions for remote execution. "/>

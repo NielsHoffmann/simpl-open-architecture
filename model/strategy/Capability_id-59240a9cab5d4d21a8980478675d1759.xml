@@ -1,0 +1,5 @@
+<archimate:Capability
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Resource sharing"
+    id="id-59240a9cab5d4d21a8980478675d1759"
+    documentation="The Resource sharing service will embed all services related to generic resource sharing, specifically focused on the implementation of the connector protocol."/>

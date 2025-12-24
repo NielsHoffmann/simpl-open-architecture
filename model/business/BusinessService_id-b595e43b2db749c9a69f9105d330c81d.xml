@@ -1,0 +1,5 @@
+<archimate:BusinessService
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Policy Enforcement Point"
+    id="id-b595e43b2db749c9a69f9105d330c81d"
+    documentation="Enforces access and usage policies at integration interfaces (API gateways, connectors, catalogues, data/application sharing endpoints) "/>

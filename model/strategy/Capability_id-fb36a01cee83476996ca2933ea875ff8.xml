@@ -1,0 +1,5 @@
+<archimate:Capability
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Policy enforcement"
+    id="id-fb36a01cee83476996ca2933ea875ff8"
+    documentation="The Policy enforcement capability enforces access and usage policies at runtime integration points where policy decisions are applied. "/>

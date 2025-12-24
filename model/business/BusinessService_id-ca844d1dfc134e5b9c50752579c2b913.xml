@@ -1,0 +1,5 @@
+<archimate:BusinessService
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="SLA Management"
+    id="id-ca844d1dfc134e5b9c50752579c2b913"
+    documentation="Tracks service commitments and penalties with evidence and notifications. "/>

@@ -1,0 +1,5 @@
+<archimate:BusinessService
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Contract establishment"
+    id="id-b3881a0426564575bc35a8c6f24bb593"
+    documentation="Establishes (and invalidates) contract agreements."/>

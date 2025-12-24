@@ -1,0 +1,5 @@
+<archimate:Capability
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Semantics &amp; Vocabulary"
+    id="id-32df24b338924755b09c39e5dde3863f"
+    documentation="The Semantics &amp; Vocabulary ensures semantic interoperability across the Data Space by providing standardized vocabularies, ontologies, and schema management. It enables participants to understand and interpret shared data consistently through formal knowledge representation and mapping services."/>

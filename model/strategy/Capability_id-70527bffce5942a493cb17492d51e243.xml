@@ -1,0 +1,5 @@
+<archimate:Capability
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Observability"
+    id="id-70527bffce5942a493cb17492d51e243"
+    documentation="The Observability capability monitors system health, usage, and performance across the data space, providing insights and dashboards for operational oversight."/>

@@ -1,0 +1,5 @@
+<archimate:Capability
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Support"
+    id="id-01665f527d9347509821d145893ead38"
+    documentation="The Support capability provides operational assistance to participants and end-users through helpdesk services, ticketing systems, and status pages. It enables troubleshooting, issue tracking, and knowledge sharing to ensure smooth installation, configuration, and ongoing use of Simpl-Open components."/>

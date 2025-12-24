@@ -1,0 +1,5 @@
+<archimate:Capability
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Participant management"
+    id="id-6efd5501d5a7446fa9c4e9d79b17a06d"
+    documentation="The Participant management capability handles onboarding, identity validation, and lifecycle management including offboarding of all participants in the ecosystem."/>

@@ -1,0 +1,5 @@
+<archimate:BusinessService
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Logging"
+    id="id-7168e314461545d4b20e1721c1f4350a"
+    documentation="Centralizes, indexes, and retains logs with correlation to traces and metrics for efficient troubleshooting. "/>

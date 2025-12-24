@@ -1,0 +1,5 @@
+<archimate:BusinessService
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Data Quality Rules"
+    id="id-44063215d3ba467e80ca5227c884999f"
+    documentation="Defines and evaluates quality checks with reporting and remediation workflows. &#xA;&#xA;https://confluence.simplprogramme.eu/display/SIMPL/Annex+6+-+Architecture+building+blocks&#xD;&#xA;"/>

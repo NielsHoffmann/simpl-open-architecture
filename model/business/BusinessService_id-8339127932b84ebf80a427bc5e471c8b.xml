@@ -1,0 +1,5 @@
+<archimate:BusinessService
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Exporting"
+    id="id-8339127932b84ebf80a427bc5e471c8b"
+    documentation="Enables scheduled or ad‑hoc export of metrics and logs to external observability or compliance systems. "/>

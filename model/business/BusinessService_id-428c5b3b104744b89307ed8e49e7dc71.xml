@@ -1,0 +1,5 @@
+<archimate:BusinessService
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Energy Metrics &amp; Alerts"
+    id="id-428c5b3b104744b89307ed8e49e7dc71"
+    documentation="Captures energy usage KPIs and triggers notifications to optimize sustainability targets."/>

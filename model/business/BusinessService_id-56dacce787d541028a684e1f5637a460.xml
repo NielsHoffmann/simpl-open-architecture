@@ -1,0 +1,5 @@
+<archimate:BusinessService
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Resource address management"
+    id="id-56dacce787d541028a684e1f5637a460"
+    documentation="Manages the resolution and lifecycle of resource identifiers across the Data Space. Provides persistent addressing schemes that enable resources to be uniquely identified and located regardless of their physical location or deployment changes. Integrates with the Resource Catalogue service to maintain synchronized resource metadata and enable consumers to locate resources through both catalog searches and direct URI-based addressing."/>

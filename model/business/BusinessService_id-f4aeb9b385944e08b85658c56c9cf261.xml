@@ -1,0 +1,5 @@
+<archimate:BusinessService
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Authentication Provider Federation"
+    id="id-f4aeb9b385944e08b85658c56c9cf261"
+    documentation="Federates external IdPs to enable single sign‑on across domains. "/>

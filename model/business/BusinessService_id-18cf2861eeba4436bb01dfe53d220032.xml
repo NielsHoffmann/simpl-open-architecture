@@ -1,0 +1,5 @@
+<archimate:BusinessService
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="HPC"
+    id="id-18cf2861eeba4436bb01dfe53d220032"
+    documentation="Provides access to high‑performance compute resources for large‑scale simulations and AI workloads. "/>

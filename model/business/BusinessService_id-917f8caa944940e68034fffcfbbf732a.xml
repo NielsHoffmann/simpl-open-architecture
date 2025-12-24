@@ -1,0 +1,5 @@
+<archimate:BusinessService
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Federation Orchestration"
+    id="id-917f8caa944940e68034fffcfbbf732a"
+    documentation="Coordinates cross-domain identity federation, trust framework establishment, and catalogue synchronization across multiple autonomous data spaces. Manages trust anchors, maintains federation metadata, and orchestrates authentication and authorization flows that span organizational boundaries. Enables seamless interoperability while preserving sovereignty of individual data space instances. "/>

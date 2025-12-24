@@ -1,0 +1,5 @@
+<archimate:BusinessService
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Threat Monitoring"
+    id="id-a662ab20cd6942879fd7cd0bcb319df5"
+    documentation="Continuously monitors for indicators of compromise and emerging vulnerabilities. "/>

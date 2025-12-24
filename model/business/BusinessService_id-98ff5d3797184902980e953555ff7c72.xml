@@ -1,0 +1,5 @@
+<archimate:BusinessService
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Wallet"
+    id="id-98ff5d3797184902980e953555ff7c72"
+    documentation="The wallet service manages the storage, signing, and lifecycle of resource descriptions, verifiable credentials, and usage contracts for dataspace participants"/>

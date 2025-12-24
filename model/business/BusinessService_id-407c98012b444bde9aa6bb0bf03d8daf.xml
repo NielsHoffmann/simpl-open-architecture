@@ -1,0 +1,5 @@
+<archimate:BusinessService
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Data Profiling"
+    id="id-407c98012b444bde9aa6bb0bf03d8daf"
+    documentation="Analyzes datasets for structure, distributions, and anomalies to inform governance decisions. &#xA;&#xA;https://confluence.simplprogramme.eu/display/SIMPL/Annex+6+-+Architecture+building+blocks&#xA;"/>

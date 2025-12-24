@@ -1,0 +1,5 @@
+<archimate:BusinessService
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Semantic mapping"
+    id="id-c25a9efabcbc46e1960cd226db57cce8"
+    documentation="Discovers and documents schema/ontology mappings across domains. Supports semantic interoperability and cross-domain discovery. "/>

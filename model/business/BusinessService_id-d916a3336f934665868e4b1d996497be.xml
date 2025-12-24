@@ -1,0 +1,5 @@
+<archimate:BusinessService
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Data Orchestration"
+    id="id-d916a3336f934665868e4b1d996497be"
+    documentation="Coordinates multi‑step pipelines with dependencies, retries, and policy‑aware scheduling.&#xA;"/>

@@ -1,0 +1,5 @@
+<archimate:BusinessService
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Audit"
+    id="id-a478d8c416fa4e1ba7caa3122249ec05"
+    documentation="Collects immutable evidence, signatures, and trails to support compliance and assurance. "/>

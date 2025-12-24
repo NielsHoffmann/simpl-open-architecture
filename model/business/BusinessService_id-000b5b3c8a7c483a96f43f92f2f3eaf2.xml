@@ -1,0 +1,5 @@
+<archimate:BusinessService
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Resource usage"
+    id="id-000b5b3c8a7c483a96f43f92f2f3eaf2"
+    documentation="Provides visibility into consumption of compute, storage, and network resources to support capacity planning and chargeback"/>

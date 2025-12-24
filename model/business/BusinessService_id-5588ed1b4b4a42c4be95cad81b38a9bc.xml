@@ -1,0 +1,5 @@
+<archimate:BusinessService
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Machine Learning Model"
+    id="id-5588ed1b4b4a42c4be95cad81b38a9bc"
+    documentation="Serves trained models with versioning, inference endpoints, and monitoring. "/>

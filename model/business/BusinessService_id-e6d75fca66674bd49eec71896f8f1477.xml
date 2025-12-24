@@ -1,0 +1,5 @@
+<archimate:BusinessService
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Distributed Management"
+    id="id-e6d75fca66674bd49eec71896f8f1477"
+    documentation="Manages multi‑site topologies, synchronization, and drift remediation. "/>

@@ -1,0 +1,5 @@
+<archimate:Capability
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Federation management"
+    id="id-f7f7b8440eac4b51b962ec372cdf1e8d"
+    documentation="The Federated Management capability manages identity federation, catalogue federation, trust anchoring, and cross-domain access across multiple data spaces. &#xA;"/>

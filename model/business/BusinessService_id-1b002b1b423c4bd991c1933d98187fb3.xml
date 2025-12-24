@@ -1,0 +1,5 @@
+<archimate:BusinessService
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="QoS Metrics &amp; Alerts"
+    id="id-1b002b1b423c4bd991c1933d98187fb3"
+    documentation="Tracks SLOs and emits alerts on threshold breaches to enable timely operational responses. "/>

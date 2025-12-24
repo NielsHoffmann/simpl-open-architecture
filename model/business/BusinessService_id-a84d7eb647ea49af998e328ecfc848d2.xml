@@ -1,0 +1,5 @@
+<archimate:BusinessService
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="License Asset Management"
+    id="id-a84d7eb647ea49af998e328ecfc848d2"
+    documentation="Manages software and content licenses, entitlements, and renewals. "/>

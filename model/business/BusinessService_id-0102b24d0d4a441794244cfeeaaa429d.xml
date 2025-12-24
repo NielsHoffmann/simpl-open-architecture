@@ -1,0 +1,5 @@
+<archimate:BusinessService
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Bulk Data Transfer"
+    id="id-0102b24d0d4a441794244cfeeaaa429d"
+    documentation="Moves large datasets reliably with checkpointing, integrity checks, and resume support."/>

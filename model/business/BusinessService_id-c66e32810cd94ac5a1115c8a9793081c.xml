@@ -1,0 +1,5 @@
+<archimate:BusinessService
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Guaranteed Autenticity / Integrity"
+    id="id-c66e32810cd94ac5a1115c8a9793081c"
+    documentation="Uses signatures and checksums to ensure tamper detection and provenance. "/>

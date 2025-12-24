@@ -1,0 +1,5 @@
+<archimate:BusinessService
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Data Analytics"
+    id="id-c1c641a1e15a4dc9a17e34a3592b422c"
+    documentation="Provides batch and interactive analytics for descriptive, diagnostic, and predictive insights.&#xA;&#xA;https://confluence.simplprogramme.eu/display/SIMPL/Annex+6+-+Architecture+building+blocks&#xD;&#xA;"/>

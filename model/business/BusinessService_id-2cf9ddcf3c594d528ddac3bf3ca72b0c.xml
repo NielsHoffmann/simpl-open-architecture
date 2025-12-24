@@ -1,0 +1,5 @@
+<archimate:BusinessService
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Policy Information Point"
+    id="id-2cf9ddcf3c594d528ddac3bf3ca72b0c"
+    documentation="Adapts attributes from external sources (participant registry, consent store, contract service, catalogue) to feed PDP decisions. Bridges organizational context to policy evaluation "/>

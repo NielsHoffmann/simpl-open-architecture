@@ -1,0 +1,5 @@
+<archimate:BusinessService
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    name="Performance Monitoring"
+    id="id-3e2ae56cb6fe48c5b1c0d2d6bdb77d10"
+    documentation="Measures latency, throughput, and error rates to detect regressions and bottlenecks early."/>
